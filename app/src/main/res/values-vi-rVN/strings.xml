@@ -139,6 +139,7 @@ tiếp tục xảy ra hãy \"Xóa dữ liệu ứng dụng\"</string>
     <string name="dialog_title_set_ringtone">Cài làm nhạc chuông</string>
     <string name="disc_hint">Số đĩa</string>
     <string name="do_you_want_to_clear_the_blacklist">Bạn có muốn xóa danh sách đen?</string>
+    <string name="do_you_want_to_remove_from_forced_scan"><![CDATA[Bạn có muốn dừng hiển thị bài hát từ <b>%1$s</b> không?]]></string>
     <string name="do_you_want_to_remove_from_the_blacklist"><![CDATA[Bạn có muốn gỡ <b>%1$s</b> khỏi danh sách đen?]]></string>
     <string name="donate">Ủng hộ</string>
     <string name="donate_summary">Nếu bạn nghĩ rằng tôi xứng đáng được thưởng cho công việc này, bạn có thể để lại một số tiền ở đây. Cảm ơn bạn! :D</string>
@@ -161,6 +162,11 @@ tiếp tục xảy ra hãy \"Xóa dữ liệu ứng dụng\"</string>
     <string name="flat">Phẳng</string>
     <string name="folders">Thư mục</string>
     <string name="follow_system">Theo hệ thống</string>
+    <string name="forced_scan_empty">Chưa có thư mục nào được thêm. Nhấn Thêm để chọn một thư mục.</string>
+    <string name="forced_scan_grant_failed">Không thể truy cập thư mục đó</string>
+    <string name="forced_scan_read_only">Chỉ đọc</string>
+    <string name="forced_scan_unavailable">Không khả dụng cho các bài hát từ thư mục quét bắt buộc</string>
+    <string name="forced_scan_write_failed">Không thể ghi thẻ. Hãy xóa thư mục khỏi “Buộc quét thư mục” rồi thêm lại.</string>
     <string name="for_you">Dành cho bạn</string>
     <string name="full">Toàn bộ</string>
     <string name="full_card">Thẻ đầy đủ</string>
@@ -284,6 +290,7 @@ tiếp tục xảy ra hãy \"Xóa dữ liệu ứng dụng\"</string>
     <string name="pref_header_audio">Âm thanh</string>
     <string name="pref_header_blacklist">Danh sách đen</string>
     <string name="pref_header_controls">Điều khiển</string>
+    <string name="pref_header_forced_scan">Buộc quét thư mục</string>
     <string name="pref_header_general">Chủ đề</string>
     <string name="pref_header_images">Hình ảnh</string>
     <string name="pref_header_library">Thư viện</string>
@@ -311,6 +318,7 @@ tiếp tục xảy ra hãy \"Xóa dữ liệu ứng dụng\"</string>
     <string name="pref_summary_expand_now_playing_panel">Nhấn vào thông báo sẽ hiển thị màn hình phát nhạc thay vì màn hình chính</string>
     <string name="pref_summary_extra_controls">Thêm điều khiển bổ sung cho trình phát mini</string>
     <string name="pref_summary_extra_song_info">Hiển thị thêm thông tin Bài hát, như là định dạng, tốc độ bit và tần số</string>
+    <string name="pref_summary_forced_scan">Bài hát trong các thư mục này vẫn được hiển thị ngay cả khi thư mục chứa tệp .nomedia.</string>
     <string name="pref_summary_home_banner">Hiện hoặc ẩn banner màn hình chính</string>
     <string name="pref_summary_ignore_media_store_artwork">Có thể tăng chất lượng hiển thị ảnh bìa album, nhưng sẽ làm thời gian tải hình ảnh chậm hơn. Chỉ bật tính năng này nếu bạn không thích chất lượng ảnh gốc</string>
     <string name="pref_summary_library_categories">Khả năng hiển thị và thứ tự của các danh mục trong thư viện.</string>
@@ -381,6 +389,7 @@ tiếp tục xảy ra hãy \"Xóa dữ liệu ứng dụng\"</string>
     <string name="remove_action">Loại bỏ</string>
     <string name="remove_cover">Xoá ảnh bìa</string>
     <string name="remove_from_blacklist">Xóa khỏi danh sách đen</string>
+    <string name="remove_from_forced_scan">Dừng quét bắt buộc</string>
     <string name="remove_image">Bỏ ảnh</string>
     <string name="remove_song_from_playlist_title">Xoá bài hát khỏi danh sách phát</string>
     <string name="remove_song_x_from_playlist"><![CDATA[Xoá bài hát <b>%1$s</b> khỏi danh sách phát?]]></string>

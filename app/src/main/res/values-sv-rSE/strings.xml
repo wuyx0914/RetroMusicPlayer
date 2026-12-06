@@ -140,6 +140,7 @@
     <string name="dialog_title_set_ringtone">Ställ in ringsignal</string>
     <string name="disc_hint">Disc Number</string>
     <string name="do_you_want_to_clear_the_blacklist">Vill du rensa svartlistan?</string>
+    <string name="do_you_want_to_remove_from_forced_scan"><![CDATA[Vill du sluta visa låtar från <b>%1$s</b>?]]></string>
     <string name="do_you_want_to_remove_from_the_blacklist"><![CDATA[Vill du ta bort <b>%1$s</b> från svartlistan?]]></string>
     <string name="donate">Donera</string>
     <string name="donate_summary">Om du tycker att jag förtjänar någon ersättning för mitt arbete, kan du gärna donera lite pengar här</string>
@@ -162,6 +163,11 @@
     <string name="flat">Platt</string>
     <string name="folders">Mappar</string>
     <string name="follow_system">Följ systemet</string>
+    <string name="forced_scan_empty">Inga mappar har lagts till. Tryck på Lägg till för att välja en.</string>
+    <string name="forced_scan_grant_failed">Det gick inte att få åtkomst till den mappen</string>
+    <string name="forced_scan_read_only">Skrivskyddad</string>
+    <string name="forced_scan_unavailable">Inte tillgängligt för låtar från mappar med tvingad skanning</string>
+    <string name="forced_scan_write_failed">Taggarna kunde inte skrivas. Ta bort mappen från ”Tvinga mappskanning” och lägg till den igen.</string>
     <string name="for_you">För dig</string>
     <string name="full">Full</string>
     <string name="full_card">Fullt kort</string>
@@ -285,6 +291,7 @@
     <string name="pref_header_audio">Audio</string>
     <string name="pref_header_blacklist">Svartlista</string>
     <string name="pref_header_controls">Kontroller</string>
+    <string name="pref_header_forced_scan">Tvinga mappskanning</string>
     <string name="pref_header_general">Tema</string>
     <string name="pref_header_images">Bilder</string>
     <string name="pref_header_library">Bibliotek</string>
@@ -312,6 +319,7 @@
     <string name="pref_summary_expand_now_playing_panel">När du klickar på notisen visas spelarskärmen istället för hemskärmen</string>
     <string name="pref_summary_extra_controls">Lägg till extra kontroller för minispelaren</string>
     <string name="pref_summary_extra_song_info">Visa extra låtinformation, till exempel filformat, bitrate och frekvens</string>
+    <string name="pref_summary_forced_scan">Låtar i dessa mappar visas även om mappen innehåller en .nomedia-fil.</string>
     <string name="pref_summary_home_banner">Visar en banner på hemfliken</string>
     <string name="pref_summary_ignore_media_store_artwork">Kan öka albumomslagens kvalitet, men orsakar långsammare laddningstider för bilder. Aktivera endast om du har problem med lågupplösta bilder</string>
     <string name="pref_summary_library_categories">Konfigurera synlighet och ordning för bibliotekskategorier.</string>
@@ -382,6 +390,7 @@
     <string name="remove_action">Ta bort</string>
     <string name="remove_cover">Ta bort omslag</string>
     <string name="remove_from_blacklist">Ta bort från svartlistan</string>
+    <string name="remove_from_forced_scan">Sluta tvinga skanning</string>
     <string name="remove_image">Remove Image</string>
     <string name="remove_song_from_playlist_title">Ta bort låten från spellistan</string>
     <string name="remove_song_x_from_playlist"><![CDATA[Ta bort låten <b>%1$s</b> från spellistan?]]></string>

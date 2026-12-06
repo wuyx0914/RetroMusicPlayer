@@ -140,6 +140,7 @@
     <string name="dialog_title_set_ringtone">Definir toque</string>
     <string name="disc_hint">Número do disco</string>
     <string name="do_you_want_to_clear_the_blacklist">Quer limpar a lista negra?</string>
+    <string name="do_you_want_to_remove_from_forced_scan"><![CDATA[Quer parar de apresentar as músicas de <b>%1$s</b>?]]></string>
     <string name="do_you_want_to_remove_from_the_blacklist"><![CDATA[Quer remover <b>%1$s</b> da lista negra?]]></string>
     <string name="donate">Doar</string>
     <string name="donate_summary">Se achar que eu mereço ser pago pelo meu trabalho, pode fazê-lo aqui</string>
@@ -162,6 +163,11 @@
     <string name="flat">Plano</string>
     <string name="folders">Pastas</string>
     <string name="follow_system">Seguir o sistema</string>
+    <string name="forced_scan_empty">Nenhuma pasta adicionada. Toque em Adicionar para escolher uma.</string>
+    <string name="forced_scan_grant_failed">Não foi possível obter acesso a essa pasta</string>
+    <string name="forced_scan_read_only">Apenas leitura</string>
+    <string name="forced_scan_unavailable">Indisponível para músicas de pastas com verificação forçada</string>
+    <string name="forced_scan_write_failed">Não foi possível gravar as tags. Remova a pasta de «Forçar verificação de pastas» e adicione-a novamente.</string>
     <string name="for_you">Para si</string>
     <string name="full">Inteiro</string>
     <string name="full_card">Cartão inteiro</string>
@@ -285,6 +291,7 @@
     <string name="pref_header_audio">Áudio</string>
     <string name="pref_header_blacklist">Lista negra</string>
     <string name="pref_header_controls">Controlos</string>
+    <string name="pref_header_forced_scan">Forçar verificação de pastas</string>
     <string name="pref_header_general">Temas</string>
     <string name="pref_header_images">Imagens</string>
     <string name="pref_header_library">Biblioteca</string>
@@ -312,6 +319,7 @@
     <string name="pref_summary_expand_now_playing_panel">Tocar na notificação vai mostrar o ecrã A reproduzir em vez do ecrã inicial</string>
     <string name="pref_summary_extra_controls">Adicionar controlos extras para o mini leitor</string>
     <string name="pref_summary_extra_song_info">Mostrar info. extras da música, como o formato, taxa de bits e frequência</string>
+    <string name="pref_summary_forced_scan">As músicas destas pastas são apresentadas mesmo que a pasta contenha um ficheiro .nomedia.</string>
     <string name="pref_summary_home_banner">Mostrar ou ocultar o banner inicial</string>
     <string name="pref_summary_ignore_media_store_artwork">Pode aumentar a qualidade da capa do álbum, mas aumenta o tempo de carregamento. Ligue apenas se tiver problemas com capas de baixa resolução</string>
     <string name="pref_summary_library_categories">Configurar visibilidade e ordem das categorias.</string>
@@ -382,6 +390,7 @@
     <string name="remove_action">Remover</string>
     <string name="remove_cover">Remover capa</string>
     <string name="remove_from_blacklist">Remover da lista negra</string>
+    <string name="remove_from_forced_scan">Parar verificação forçada</string>
     <string name="remove_image">Remover imagem</string>
     <string name="remove_song_from_playlist_title">Remover música da lista de reprodução</string>
     <string name="remove_song_x_from_playlist"><![CDATA[Remover a música <b>%1$s</b> da lista de reprodução?]]></string>

@@ -140,6 +140,7 @@
     <string name="dialog_title_set_ringtone">تنظیم آهنگ زنگ</string>
     <string name="disc_hint">شماره دیسک</string>
     <string name="do_you_want_to_clear_the_blacklist">ایا می‌خواهید بلک لیست را پاک کنید؟</string>
+    <string name="do_you_want_to_remove_from_forced_scan"><![CDATA[آیا می‌خواهید نمایش آهنگ‌های <b>%1$s</b> متوقف شود؟]]></string>
     <string name="do_you_want_to_remove_from_the_blacklist"><![CDATA[آیا شما میخواهید آهنگ X را از لیست سیاه حذف کنید؟]]></string>
     <string name="donate">کمک مالی</string>
     <string name="donate_summary">اگر فکر میکنید شایسته ی دریافت کمک مالی هستم، می توانید مقداری پول اینجا بگذارید</string>
@@ -162,6 +163,11 @@
     <string name="flat">تخت</string>
     <string name="folders">پوشه ها</string>
     <string name="follow_system">پیروی از سیستم</string>
+    <string name="forced_scan_empty">پوشه‌ای اضافه نشده است. برای انتخاب یک پوشه، ﺍﻓﺰﻭﺩﻥ را لمس کنید.</string>
+    <string name="forced_scan_grant_failed">دسترسی به آن پوشه ممکن نشد</string>
+    <string name="forced_scan_read_only">فقط خواندنی</string>
+    <string name="forced_scan_unavailable">برای آهنگ‌های پوشه‌های با اسکن اجباری در دسترس نیست</string>
+    <string name="forced_scan_write_failed">نوشتن برچسب‌ها ممکن نشد. پوشه را از «اسکن اجباری پوشه‌ها» حذف و دوباره اضافه کنید.</string>
     <string name="for_you">برای شما</string>
     <string name="full">کامل</string>
     <string name="full_card">کارت کامل</string>
@@ -285,6 +291,7 @@
     <string name="pref_header_audio">صدا</string>
     <string name="pref_header_blacklist">لیست سیاه</string>
     <string name="pref_header_controls">کنترل ها</string>
+    <string name="pref_header_forced_scan">اسکن اجباری پوشه‌ها</string>
     <string name="pref_header_general">تم</string>
     <string name="pref_header_images">تصاویر</string>
     <string name="pref_header_library">کتابخانه</string>
@@ -312,6 +319,7 @@
     <string name="pref_summary_expand_now_playing_panel">با کلیک بر روی اعلان، به جای صفحه اصلی، صفحه در حال پخش نمایش داده می شود</string>
     <string name="pref_summary_extra_controls">اضافه کردن کنترل های اضافی برای پخش‌کننده کوچک</string>
     <string name="pref_summary_extra_song_info">نمایش اطلاعات اضافی آهنگ، مانند فرمت فایل، میزان بیت و فرکانس</string>
+    <string name="pref_summary_forced_scan">آهنگ‌های این پوشه‌ها حتی اگر پوشه حاوی فایل .nomedia باشد نمایش داده می‌شوند.</string>
     <string name="pref_summary_home_banner">نمایش یا عدم نمایش نوار</string>
     <string name="pref_summary_ignore_media_store_artwork">می تواند کیفیت جلد آلبوم را افزایش دهد، اما باعث کندی بارگذاری تصویر می شود. فقط اگر با آثار هنری با وضوح پایین مشکل دارید این را فعال کنید</string>
     <string name="pref_summary_library_categories">قابلیت مشاهده و ترتیب دسته‌های کتابخانه را پیکربندی کنید.</string>
@@ -382,6 +390,7 @@
     <string name="remove_action">حذف</string>
     <string name="remove_cover">حذف پوشش</string>
     <string name="remove_from_blacklist">حذف از لیست سیاه</string>
+    <string name="remove_from_forced_scan">توقف اسکن اجباری</string>
     <string name="remove_image">حذف تصویر</string>
     <string name="remove_song_from_playlist_title">حذف آهنگ از لیست پخش</string>
     <string name="remove_song_x_from_playlist"><![CDATA[آهنگ <b>%1$s</b> از لیست پخش حذف شود?]]></string>

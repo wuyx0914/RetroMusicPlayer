@@ -138,6 +138,7 @@
     <string name="dialog_title_set_ringtone">Ringtone ထားခြင်း</string>
     <string name="disc_hint">Disc Number</string>
     <string name="do_you_want_to_clear_the_blacklist">Blacklist ကိုရှင်းလင်းလိုပါသလား</string>
+    <string name="do_you_want_to_remove_from_forced_scan"><![CDATA[<b>%1$s</b> မှ သီချင်းများကို ပြသမှု ရပ်လိုပါသလား?]]></string>
     <string name="do_you_want_to_remove_from_the_blacklist"><![CDATA[Blacklist မှ <b>%1$s</b> ကိုဖယ်ရှားလိုပါသလား]]></string>
     <string name="donate">လှူဒါန်းမည်</string>
     <string name="donate_summary">ကျွန်တော့်ရဲ့လက်ရာအတွက် မုန့်ဖိုးရဖို့ထိုက်တန်တယ်လို့ထင်ရင် ဒီမှာပေးသွားလိုက်ပါ။</string>
@@ -160,6 +161,11 @@
     <string name="flat">အပြားပုံစံ</string>
     <string name="folders">Folders</string>
     <string name="follow_system">System အတိုင်း</string>
+    <string name="forced_scan_empty">ဖိုလ်ဒါများ မထည့်ရသေးပါ။ တစ်ခုရွေးရန် ထည့်မည် ကိုနှိပ်ပါ။</string>
+    <string name="forced_scan_grant_failed">ထိုဖိုလ်ဒါသို့ ဝင်ရောက်ခွင့်မရနိုင်ခဲ့ပါ</string>
+    <string name="forced_scan_read_only">ဖတ်ရန်သာ</string>
+    <string name="forced_scan_unavailable">အတင်းစကင်(န်)ပြုလုပ်ထားသော ဖိုလ်ဒါများမှ သီချင်းများအတွက် အသုံးမပြုနိုင်ပါ</string>
+    <string name="forced_scan_write_failed">တက်ဂများကို ရေးမရခဲ့ပါ။ ဖိုလ်ဒါကို «ဖိုလ်ဒါများကို အတင်းစကင်(န်)ပြုလုပ်ရန်» မှ ဖယ်ရှားပြီး ထပ်မံထည့်ပါ။</string>
     <string name="for_you">သင့်အတွက်</string>
     <string name="full">အပြည့်</string>
     <string name="full_card">ကတ်အပြည့်ပုံစံ</string>
@@ -283,6 +289,7 @@
     <string name="pref_header_audio">အသံပိုင်းဆိုင်ရာ</string>
     <string name="pref_header_blacklist">လစ်လျူရှုမည့်စာရင်း</string>
     <string name="pref_header_controls">ထိန်းချုပ်မှုဆိုင်ရာ</string>
+    <string name="pref_header_forced_scan">ဖိုလ်ဒါများကို အတင်းစကင်(န်)ပြုလုပ်ရန်</string>
     <string name="pref_header_general">Theme</string>
     <string name="pref_header_images">Images</string>
     <string name="pref_header_library">Library</string>
@@ -310,6 +317,7 @@
     <string name="pref_summary_expand_now_playing_panel">Notification ကိုနှိပ်သည့်အခါ Home screen သို့ရောက်မည့်အစား Now Playing screen သို့တိုက်ရိုက်ရောက်သွားမည်</string>
     <string name="pref_summary_extra_controls">Mini player တွင် ထိန်းချုပ်ခလုတ်အပိုများထပ်ပေါင်းမည်</string>
     <string name="pref_summary_extra_song_info">သီချင်းဖိုင်၏အသေးစိတ်အချက်အလက်များ ပြသမည်၊ ဥပမာ - ဖိုင်အမျိုးအစား၊ bitrate နှင့် ကြိမ်နှုန်း</string>
+    <string name="pref_summary_forced_scan">ထိုဖိုလ်ဒါတွင် .nomedia ဖိုင်ရှိနေလည်း ဤဖိုလ်ဒါများထဲရှိ သီချင်းများကို ပြသပါ။</string>
     <string name="pref_summary_home_banner">Home banner အား ပြသခြင်း၊ ဖျောက်ထားခြင်း</string>
     <string name="pref_summary_ignore_media_store_artwork">Album cover အရည်အသွေးပိုမိုကောင်းမွန်လာနိုင်သော်လည်း Loading time ပိုကြာနိုင်သည်။ အရည်အသွေးနိမ့်သောပုံများနှင့်အဆင်မပြေမှသာလျှင် ဤခလုတ်ကိုဖွင့်ပါ။</string>
     <string name="pref_summary_library_categories">Library category များ ဖော်ခြင်း၊ ဖျောက်ခြင်းနှင့် အထားအသိုများ ချိန်ညှိမည်</string>
@@ -380,6 +388,7 @@
     <string name="remove_action">ပယ်ဖျက်မည်</string>
     <string name="remove_cover">Cover ကိုဖျက်မည်</string>
     <string name="remove_from_blacklist">Blacklist မှဖျက်မည်</string>
+    <string name="remove_from_forced_scan">အတင်းစကင်(န်)ပြုလုပ်မှုကို ရပ်ဆိုင်ရန်</string>
     <string name="remove_image">Remove Image</string>
     <string name="remove_song_from_playlist_title">Playlist မှဖျက်မည်</string>
     <string name="remove_song_x_from_playlist"><![CDATA[<b>%1$s</b> ကို Playlist ကဖျက်မှာလား]]></string>

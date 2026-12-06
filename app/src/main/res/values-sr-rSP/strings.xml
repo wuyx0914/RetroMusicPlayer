@@ -142,6 +142,7 @@
     <string name="dialog_title_set_ringtone">Set ringtone</string>
     <string name="disc_hint">Disc Number</string>
     <string name="do_you_want_to_clear_the_blacklist">Da li zelite da ispraznite listu za ignorisanje foldera?</string>
+    <string name="do_you_want_to_remove_from_forced_scan"><![CDATA[Желите ли да престанете да приказујете песме из <b>%1$s</b>?]]></string>
     <string name="do_you_want_to_remove_from_the_blacklist"><![CDATA[Da li zelite da izbrisete <b>%1$s</b> sa liste za ignorisanje foldera?]]></string>
     <string name="donate">Doniraj</string>
     <string name="donate_summary">Ako mislis da zasluzujem da budem placen za ovaj posao, mozes mi poslati par dolara</string>
@@ -164,6 +165,11 @@
     <string name="flat">Ravno</string>
     <string name="folders">Folderi</string>
     <string name="follow_system">Follow system</string>
+    <string name="forced_scan_empty">Нема додатих фасцикли. Додирните Додај да изаберете фасциклу.</string>
+    <string name="forced_scan_grant_failed">Није могуће приступити тој фасцикли</string>
+    <string name="forced_scan_read_only">Само за читање</string>
+    <string name="forced_scan_unavailable">Није доступно за песме из фасцикли са принудним скенирањем</string>
+    <string name="forced_scan_write_failed">Ознаке нису могле бити уписане. Уклоните фасциклу из „Принудно скенирање фасцикли“ и додајте је поново.</string>
     <string name="for_you">Za tebe</string>
     <string name="full">Ispunjen</string>
     <string name="full_card">Full card</string>
@@ -287,6 +293,7 @@
     <string name="pref_header_audio">Zvuk</string>
     <string name="pref_header_blacklist">Ne trazi muziku u...</string>
     <string name="pref_header_controls">Контроле</string>
+    <string name="pref_header_forced_scan">Принудно скенирање фасцикли</string>
     <string name="pref_header_general">Тема</string>
     <string name="pref_header_images">Slike</string>
     <string name="pref_header_library">Библиотека</string>
@@ -314,6 +321,7 @@
     <string name="pref_summary_expand_now_playing_panel">Clicking on the notification will show now playing screen instead of the home screen</string>
     <string name="pref_summary_extra_controls">Add extra controls for mini player</string>
     <string name="pref_summary_extra_song_info">Show extra Song information, such as file format, bitrate and frequency</string>
+    <string name="pref_summary_forced_scan">Песме у овим фасциклама приказују се чак и ако фасцикла садржи .nomedia фајл.</string>
     <string name="pref_summary_home_banner">Show or hide the home banner</string>
     <string name="pref_summary_ignore_media_store_artwork">oze poboljsati kvalitet omota albuma ali uzrokuje njegovo sporije ucitavanje. Omoguci ovo samo ukoliko imas problema sa losim kvalitetom slike omota albuma.</string>
     <string name="pref_summary_library_categories">Configure visibility and order of library categories.</string>
@@ -384,6 +392,7 @@
     <string name="remove_action">Izbrisi</string>
     <string name="remove_cover">Izbrisi omot albuma</string>
     <string name="remove_from_blacklist">Izbrisi sa liste za ignorisanje foldera</string>
+    <string name="remove_from_forced_scan">Заустави принудно скенирање</string>
     <string name="remove_image">Remove Image</string>
     <string name="remove_song_from_playlist_title">Izbrisi pesmu sa plejliste</string>
     <string name="remove_song_x_from_playlist"><![CDATA[Obrisi <b>%1$s</b> sa plejliste?]]></string>

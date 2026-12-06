@@ -142,6 +142,7 @@
     <string name="dialog_title_set_ringtone">Iestatīt zvana signālu</string>
     <string name="disc_hint">Diska numurs</string>
     <string name="do_you_want_to_clear_the_blacklist">Do you want to clear the blacklist?</string>
+    <string name="do_you_want_to_remove_from_forced_scan"><![CDATA[Vai vēlaties pārtraukt rādīt dziesmas no <b>%1$s</b>?]]></string>
     <string name="do_you_want_to_remove_from_the_blacklist"><![CDATA[Do you want to remove <b>%1$s</b> from the blacklist?]]></string>
     <string name="donate">Ziedot</string>
     <string name="donate_summary">If you think I deserve to get paid for my work, you can leave some money here</string>
@@ -164,6 +165,11 @@
     <string name="flat">Flat</string>
     <string name="folders">Mapes</string>
     <string name="follow_system">Pielāgot sistēmai</string>
+    <string name="forced_scan_empty">Nav pievienotu mapju. Pieskarieties Pievienot, lai izvēlētos vienu.</string>
+    <string name="forced_scan_grant_failed">Neizdevās iegūt piekļuvi šai mapei</string>
+    <string name="forced_scan_read_only">Tikai lasīšanai</string>
+    <string name="forced_scan_unavailable">Nav pieejams dziesmām no mapēm ar piespiedu skenēšanu</string>
+    <string name="forced_scan_write_failed">Birkas neizdevās ierakstīt. Noņemiet mapi no „Piespiedu mapju skenēšana“ un pievienojiet to vēlreiz.</string>
     <string name="for_you">Tikai jums</string>
     <string name="full">Full</string>
     <string name="full_card">Full card</string>
@@ -287,6 +293,7 @@
     <string name="pref_header_audio">Audio</string>
     <string name="pref_header_blacklist">Pevienot melnajam sarakstam</string>
     <string name="pref_header_controls">Vadība</string>
+    <string name="pref_header_forced_scan">Piespiedu mapju skenēšana</string>
     <string name="pref_header_general">Motīvs</string>
     <string name="pref_header_images">Attēli</string>
     <string name="pref_header_library">Library</string>
@@ -314,6 +321,7 @@
     <string name="pref_summary_expand_now_playing_panel">Uzspiežot uz paziņojumatiks rādīts tas, kas pašreiz tiek atskaņots, nevis sākuma ekrāns</string>
     <string name="pref_summary_extra_controls">Add extra controls for mini player</string>
     <string name="pref_summary_extra_song_info">Show extra Song information, such as file format, bitrate and frequency</string>
+    <string name="pref_summary_forced_scan">Dziesmas šajās mapēs tiek rādītas arī tad, ja mapē ir .nomedia fails.</string>
     <string name="pref_summary_home_banner">Rādīt vai slēpt sākuma baneri</string>
     <string name="pref_summary_ignore_media_store_artwork">Can increase the album cover quality, but causes slower image loading times. Only enable this if you have problems with low resolution artworks</string>
     <string name="pref_summary_library_categories">Configure visibility and order of library categories.</string>
@@ -384,6 +392,7 @@
     <string name="remove_action">Noņemt</string>
     <string name="remove_cover">Noņemt albuma vāku</string>
     <string name="remove_from_blacklist">Izņemt no melnā saraksta</string>
+    <string name="remove_from_forced_scan">Pārtraukt piespiedu skenēšanu</string>
     <string name="remove_image">Noņemt attēlu</string>
     <string name="remove_song_from_playlist_title">Izņemt dziesmu no atskaņošanas saraksta</string>
     <string name="remove_song_x_from_playlist"><![CDATA[Izņemt dziesmu <b>%1$s</b> no atskaņošanas saraksta?]]></string>

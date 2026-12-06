@@ -140,6 +140,7 @@
     <string name="dialog_title_set_ringtone">Définir comme sonnerie</string>
     <string name="disc_hint">Numéro de disque</string>
     <string name="do_you_want_to_clear_the_blacklist">Voulez-vous vraiment vider la liste noire ?</string>
+    <string name="do_you_want_to_remove_from_forced_scan"><![CDATA[Voulez-vous cesser d\'afficher les chansons de <b>%1$s</b> ?]]></string>
     <string name="do_you_want_to_remove_from_the_blacklist"><![CDATA[Voulez-vous vraiment retirer <b>%1$s</b> de la liste noire ?]]></string>
     <string name="donate">Faire un don</string>
     <string name="donate_summary">Si vous pensez que je mérite d\'être payé pour mon travail, vous pouvez me donner quelques dollars ici</string>
@@ -162,6 +163,11 @@
     <string name="flat">Plat</string>
     <string name="folders">Dossiers</string>
     <string name="follow_system">Suivre les paramètres du système</string>
+    <string name="forced_scan_empty">Aucun dossier ajouté. Appuyez sur Ajouter pour en choisir un.</string>
+    <string name="forced_scan_grant_failed">Impossible d\'accéder à ce dossier</string>
+    <string name="forced_scan_read_only">Lecture seule</string>
+    <string name="forced_scan_unavailable">Indisponible pour les chansons des dossiers analysés de force</string>
+    <string name="forced_scan_write_failed">Impossible d\'écrire les tags. Retirez le dossier de « Forcer l\'analyse des dossiers » et ajoutez-le à nouveau.</string>
     <string name="for_you">Pour vous</string>
     <string name="full">Plein</string>
     <string name="full_card">Carte complète</string>
@@ -285,6 +291,7 @@
     <string name="pref_header_audio">Audio</string>
     <string name="pref_header_blacklist">Liste noir</string>
     <string name="pref_header_controls">Contrôle</string>
+    <string name="pref_header_forced_scan">Forcer l\'analyse des dossiers</string>
     <string name="pref_header_general">Thème</string>
     <string name="pref_header_images">Illustration</string>
     <string name="pref_header_library">Bibliothèque</string>
@@ -312,6 +319,7 @@
     <string name="pref_summary_expand_now_playing_panel">Toucher la notification affichera l\'écran de lecture en cours au lieu de l\'écran d\'accueil</string>
     <string name="pref_summary_extra_controls">Ajouter des contrôles supplémentaires pour le mini lecteur</string>
     <string name="pref_summary_extra_song_info">Afficher les informations supplémentaires du morceau, comme le format de fichier, le débit et la fréquence</string>
+    <string name="pref_summary_forced_scan">Les chansons de ces dossiers sont affichées même si le dossier contient un fichier .nomedia.</string>
     <string name="pref_summary_home_banner">Montrer ou cacher la bannière d\'accueil</string>
     <string name="pref_summary_ignore_media_store_artwork">Peut améliorer la qualité de la pochette de l\'album, mais ralenti le chargement des images. N\'activez ceci que si vous avez des problèmes avec les images basse résolution</string>
     <string name="pref_summary_library_categories">Configurer la visibilité et l\'ordre des catégories de la librairie.</string>
@@ -382,6 +390,7 @@
     <string name="remove_action">Supprimer</string>
     <string name="remove_cover">Supprimer la pochette</string>
     <string name="remove_from_blacklist">Supprimer de la liste noire</string>
+    <string name="remove_from_forced_scan">Arrêter l\'analyse forcée</string>
     <string name="remove_image">Supprimer l\'image</string>
     <string name="remove_song_from_playlist_title">Supprimer le titre de la playlist</string>
     <string name="remove_song_x_from_playlist"><![CDATA[Supprimer le titre <b>%1$s</b> de la playlist ?]]></string>

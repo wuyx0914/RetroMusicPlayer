@@ -119,6 +119,7 @@
     <string name="dialog_message_set_ringtone">Allow Retro Music to modify audio settings</string>
     <string name="dialog_title_set_ringtone">Set ringtone</string>
     <string name="do_you_want_to_clear_the_blacklist">Zerrenda beltza garbitu nahi duzu?</string>
+    <string name="do_you_want_to_remove_from_forced_scan"><![CDATA[<b>%1$s</b> karpetako abestiak erakusteari utzi nahi diozu?]]></string>
     <string name="do_you_want_to_remove_from_the_blacklist"><![CDATA[<b>%1$s</b> zerrenda beltzetik ezabatu nahi duzu?]]></string>
     <string name="donate">Lagundu diruz</string>
     <string name="donate_summary">Nire lanagatik ordaindua izan behar dudala pentsatzen baduzu, diru apur bat utzi dezakezu hemen</string>
@@ -132,6 +133,11 @@
     <string name="flat">Laua</string>
     <string name="folders">Karpetak</string>
     <string name="follow_system">Follow system</string>
+    <string name="forced_scan_empty">Ez da karpeta gehitu. Sakatu Gehitu bat aukeratzeko.</string>
+    <string name="forced_scan_grant_failed">Ezin izan da karpeta horretara sartu</string>
+    <string name="forced_scan_read_only">Irakurtzeko soilik</string>
+    <string name="forced_scan_unavailable">Ez dago erabilgarri behartuta eskaneatutako karpetetako abestietarako</string>
+    <string name="forced_scan_write_failed">Etiketak ezin izan dira idatzi. Kendu karpeta «Karpakak eskaneatzea behartu» aukeratik eta gehitu berriro.</string>
     <string name="for_you">Zuretzako</string>
     <string name="full">Beteta</string>
     <string name="full_card">Txartel betea</string>
@@ -228,6 +234,7 @@
     <string name="pref_header_audio">Audioa</string>
     <string name="pref_header_blacklist">Blacklist</string>
     <string name="pref_header_controls">Controls</string>
+    <string name="pref_header_forced_scan">Karpakak eskaneatzea behartu</string>
     <string name="pref_header_general">Gaia</string>
     <string name="pref_header_images">Irudiak</string>
     <string name="pref_header_library">Library</string>
@@ -250,6 +257,7 @@
     <string name="pref_summary_expand_now_playing_panel">Clicking on the notification will show now playing screen instead of the home screen</string>
     <string name="pref_summary_extra_controls">Gehitu kontrol gehigarriak erreproduzitzaile txikirako</string>
     <string name="pref_summary_extra_song_info">Show extra Song information, such as file format, bitrate and frequency</string>
+    <string name="pref_summary_forced_scan">Karpeta hauetako abestiak erakutsi egiten dira, karpetak .nomedia fitxategia badu ere.</string>
     <string name="pref_summary_home_banner">Txandakatu hasierako banner estiloa</string>
     <string name="pref_summary_ignore_media_store_artwork">Album azalaren kalitatea hobetu dezake, baina irudien kargatze-denbora moteltzen du. Soilik bereizmen baxuko azalekin arazoa baduzu aktibatu</string>
     <string name="pref_summary_library_categories">Configure visibility and order of library categories.</string>
@@ -293,6 +301,7 @@
     <string name="remove_action">Kendu</string>
     <string name="remove_cover">Azala kendu</string>
     <string name="remove_from_blacklist">Zerrenda beltzetik kendu</string>
+    <string name="remove_from_forced_scan">Utzi behartuz eskaneatzeari</string>
     <string name="remove_song_from_playlist_title">Abestia erreprodukzio zerrendatik kendu</string>
     <string name="remove_song_x_from_playlist"><![CDATA[<b>%1$s</b> abestia erreprodukzio zerrendatik kendu?]]></string>
     <string name="remove_songs_from_playlist_title">Abestiak erreprodukzio zerrendatik kendu</string>

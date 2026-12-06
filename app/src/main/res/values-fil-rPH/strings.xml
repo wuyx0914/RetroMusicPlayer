@@ -140,6 +140,7 @@
     <string name="dialog_title_set_ringtone">Itakda ang ringtone</string>
     <string name="disc_hint">Disc Number</string>
     <string name="do_you_want_to_clear_the_blacklist">Gusto mo bang burahin ang blacklist?</string>
+    <string name="do_you_want_to_remove_from_forced_scan"><![CDATA[Gusto mo bang huminto sa pagpapakita ng mga kanta mula sa <b>%1$s</b>?]]></string>
     <string name="do_you_want_to_remove_from_the_blacklist"><![CDATA[Gusto mo bang alisin ang <b>%1$s</b> sa blacklist?]]></string>
     <string name="donate">Mag Donate</string>
     <string name="donate_summary">Kung sa tingin mo ay karapat-dapat akong mabayaran para sa aking trabaho, maaari kang mag-iwan ng pera dito</string>
@@ -162,6 +163,11 @@
     <string name="flat">Patag</string>
     <string name="folders">Mga Folder</string>
     <string name="follow_system">Follow system</string>
+    <string name="forced_scan_empty">Walang naidagdag na folder. I-tap ang Magdagdag para pumili ng isa.</string>
+    <string name="forced_scan_grant_failed">Hindi makakuha ng access sa folder na iyon</string>
+    <string name="forced_scan_read_only">Read-only</string>
+    <string name="forced_scan_unavailable">Hindi available para sa mga kanta mula sa mga folder na puwersang na-scan</string>
+    <string name="forced_scan_write_failed">Hindi masulat ang mga tag. Alisin ang folder sa “I-puwersa ang pag-scan ng mga folder” at idagdag itong muli.</string>
     <string name="for_you">Para sa\'yo</string>
     <string name="full">Full</string>
     <string name="full_card">Full Kard</string>
@@ -285,6 +291,7 @@
     <string name="pref_header_audio">Tunog</string>
     <string name="pref_header_blacklist">Blacklist</string>
     <string name="pref_header_controls">Mga kontrol</string>
+    <string name="pref_header_forced_scan">I-puwersa ang pag-scan ng mga folder</string>
     <string name="pref_header_general">Theme</string>
     <string name="pref_header_images">Mga larawan</string>
     <string name="pref_header_library">Librerya</string>
@@ -312,6 +319,7 @@
     <string name="pref_summary_expand_now_playing_panel">Ang pag-click sa notification ay deretso sa nagpe-play ngayon ng screen sa halip na sa home screen</string>
     <string name="pref_summary_extra_controls">Magdagdag ng mga karagdagang kontrol para sa mini player</string>
     <string name="pref_summary_extra_song_info">Magpakita ng karagdagang impormasyon ng Kanta, gaya ng format file, bitrate at dalas</string>
+    <string name="pref_summary_forced_scan">Ipinapakita ang mga kanta sa mga folder na ito kahit may .nomedia file ang folder.</string>
     <string name="pref_summary_home_banner">Ipakita o itago ang home banner</string>
     <string name="pref_summary_ignore_media_store_artwork">Maaaring pataasin ang kalidad ng album cover, ngunit nagiging sanhi ng mas mabagal na oras ng paglo-load ng larawan. Paganahin lamang ito kung mayroon kang mga problema sa mga likhang sining na may mababang resolusyon</string>
     <string name="pref_summary_library_categories">I-configure ang visibility at pagkakasunud-sunod ng mga kategorya ng librerya.</string>
@@ -382,6 +390,7 @@
     <string name="remove_action">Alisin</string>
     <string name="remove_cover">Alisin ang cover</string>
     <string name="remove_from_blacklist">Alisin sa blacklist</string>
+    <string name="remove_from_forced_scan">Ihinto ang puwersang pag-scan</string>
     <string name="remove_image">Remove Image</string>
     <string name="remove_song_from_playlist_title">Alisin ang kanta sa playlist</string>
     <string name="remove_song_x_from_playlist"><![CDATA[Alisin ang kantang <b>%1$s</b> mula sa playlist?]]></string>

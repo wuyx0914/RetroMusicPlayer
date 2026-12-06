@@ -140,6 +140,7 @@
     <string name="dialog_title_set_ringtone">Csengőhang beállítás</string>
     <string name="disc_hint">Lemez száma</string>
     <string name="do_you_want_to_clear_the_blacklist">Szeretné kiüríteni a feketelistát?</string>
+    <string name="do_you_want_to_remove_from_forced_scan"><![CDATA[Szeretné abba hagyni a(z) <b>%1$s</b> mappában lévő dalok megjelenítését?]]></string>
     <string name="do_you_want_to_remove_from_the_blacklist"><![CDATA[Szeretné eltávolítani a <b>%1$s</b> elemet a feketelistáról?]]></string>
     <string name="donate">Támogatás</string>
     <string name="donate_summary">Ha úgy gondolod, hogy megérdemlem, hogy fizess a munkámért, hagyhatsz egy kis pénzt itt</string>
@@ -162,6 +163,11 @@
     <string name="flat">Lapos</string>
     <string name="folders">Mappák</string>
     <string name="follow_system">Kövesse a rendszert</string>
+    <string name="forced_scan_empty">Nincsenek hozzáadott mappák. Koppints a Hozzáad gombra egy kiválasztásához.</string>
+    <string name="forced_scan_grant_failed">Nem sikerült hozzáférni ahhoz a mappához</string>
+    <string name="forced_scan_read_only">Írásvédett</string>
+    <string name="forced_scan_unavailable">Nem érhető el a kényszerítetten vizsgált mappákban lévő dalokhoz</string>
+    <string name="forced_scan_write_failed">A címkéket nem sikerült írni. Távolítsa el a mappát a „Mappák kényszerített vizsgálata” listából, és adja hozzá újra.</string>
     <string name="for_you">Neked</string>
     <string name="full">Teljes</string>
     <string name="full_card">Teljes kártya</string>
@@ -285,6 +291,7 @@
     <string name="pref_header_audio">Hang</string>
     <string name="pref_header_blacklist">Feketelista</string>
     <string name="pref_header_controls">Vezérlők</string>
+    <string name="pref_header_forced_scan">Mappák kényszerített vizsgálata</string>
     <string name="pref_header_general">Téma</string>
     <string name="pref_header_images">Képek</string>
     <string name="pref_header_library">Könyvtár</string>
@@ -312,6 +319,7 @@
     <string name="pref_summary_expand_now_playing_panel">Az értesítésre kattintva a kezdőképernyő helyett a lejátszási képernyő jelenik meg</string>
     <string name="pref_summary_extra_controls">Extra vezérlők hozzáadása a mini lejátszóhoz</string>
     <string name="pref_summary_extra_song_info">Mutasson további dalinformációkat, például a fájl formátumát, bitrátáját és frekvenciáját</string>
+    <string name="pref_summary_forced_scan">E mappákban lévő dalok akkor is megjelennek, ha a mappa tartalmaz egy .nomedia fájlt.</string>
     <string name="pref_summary_home_banner">Kezdőlap banner mutatása/elrejtése</string>
     <string name="pref_summary_ignore_media_store_artwork">Növelheti az albumborító minőségét, de lassabb kép betöltési időt eredményez. Csak akkor engedélyezze ezt, ha problémái vannak az alacsony felbontású borítókkal kapcsolatban.</string>
     <string name="pref_summary_library_categories">A könyvtári kategóriák sorrendjének és láthatóságának beállítása.</string>
@@ -382,6 +390,7 @@
     <string name="remove_action">Eltávolítás</string>
     <string name="remove_cover">Borító eltávolítása</string>
     <string name="remove_from_blacklist">Eltávolítás a feketelistáról</string>
+    <string name="remove_from_forced_scan">Kényszerített vizsgálat leállítása</string>
     <string name="remove_image">Kép eltávolítása</string>
     <string name="remove_song_from_playlist_title">Távolítsa el a dalt a lejátszási listáról</string>
     <string name="remove_song_x_from_playlist"><![CDATA[Eltávolítja a <b>%1$s</b> dalt a lejátszási listából?]]></string>

@@ -150,6 +150,7 @@
     <string name="dialog_title_set_ringtone">ك نغمة رنين</string>
     <string name="disc_hint">رقم القرص</string>
     <string name="do_you_want_to_clear_the_blacklist">هل تريد إزالة القائمة السوداء؟</string>
+    <string name="do_you_want_to_remove_from_forced_scan"><![CDATA[هل تريد إيقاف عرض الأغاني من <b>%1$s</b>؟]]></string>
     <string name="do_you_want_to_remove_from_the_blacklist"><![CDATA[هل تريد إزالة <b>%1$s</b> من القائمة السوداء]]></string>
     <string name="donate">تبرع</string>
     <string name="donate_summary">إذا كنت تعتقد أنني أستحق الحصول على المال مقابل عملي ،
@@ -173,6 +174,11 @@
     <string name="flat">مسطح</string>
     <string name="folders">المجلدات</string>
     <string name="follow_system">اتبع النظام</string>
+    <string name="forced_scan_empty">لم تتم إضافة أي مجلدات. انقر على إضافة لاختيار مجلد.</string>
+    <string name="forced_scan_grant_failed">تعذّر الحصول على إمكانية الوصول إلى ذلك المجلد</string>
+    <string name="forced_scan_read_only">للقراءة فقط</string>
+    <string name="forced_scan_unavailable">غير متاح للأغاني من المجلدات المفحوصة قسريًا</string>
+    <string name="forced_scan_write_failed">تعذّر كتابة الوسوم. أزل المجلد من «فرض فحص المجلدات» ثم أضفه مرة أخرى.</string>
     <string name="for_you">لأجلك</string>
     <string name="full">كامل</string>
     <string name="full_card">بطاقة كاملة</string>
@@ -296,6 +302,7 @@
     <string name="pref_header_audio">الصوت</string>
     <string name="pref_header_blacklist">القائمة السوداء</string>
     <string name="pref_header_controls">التحكم</string>
+    <string name="pref_header_forced_scan">فرض فحص المجلدات</string>
     <string name="pref_header_general">الثيم</string>
     <string name="pref_header_images">الصور</string>
     <string name="pref_header_library">المكتبة</string>
@@ -323,6 +330,7 @@
     <string name="pref_summary_expand_now_playing_panel">النقر على الإشعار سيظهر الآن مايتم تشغيله بدلاً من الشاشة الرئيسية لتطبيق</string>
     <string name="pref_summary_extra_controls">اضافة المزيد من التحكم في المشغل المصغر</string>
     <string name="pref_summary_extra_song_info">إظهار معلومات الأغنية الإضافية، مثل تنسيق الملف، معدل البت، والتواتر</string>
+    <string name="pref_summary_forced_scan">تظهر الأغاني في هذه المجلدات حتى إذا كان المجلد يحتوي على ملف .nomedia.</string>
     <string name="pref_summary_home_banner">تفعيل وضع البانر في الشاشة الرئيسية</string>
     <string name="pref_summary_ignore_media_store_artwork">يمكنك أن تزيد من جودة غلاف الألبوم ، لكنه يسبب بطئ في التحميل للصور. قم بتمكين هذا فقط إذا كنت تواجه مشاكل مع صور ألبومات منخفضة الدقة</string>
     <string name="pref_summary_library_categories">تكوين وعرض وترتيب فئات المكتبة.</string>
@@ -393,6 +401,7 @@
     <string name="remove_action">حذف</string>
     <string name="remove_cover">حذف الغطاء</string>
     <string name="remove_from_blacklist">حذف من القائمة السوداء</string>
+    <string name="remove_from_forced_scan">إيقاف الفحص القسري</string>
     <string name="remove_image">إزالة الصورة</string>
     <string name="remove_song_from_playlist_title">حذف الأغنية من قائمة التشغيل</string>
     <string name="remove_song_x_from_playlist"><![CDATA[حذف الاغنية <b>%1$s</b> من قائمة التشغيل ?]]></string>

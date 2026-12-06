@@ -140,6 +140,7 @@
     <string name="dialog_title_set_ringtone">Stel in als beltoon</string>
     <string name="disc_hint">Schijfnummer</string>
     <string name="do_you_want_to_clear_the_blacklist">Wil je de zwarte lijst leegmaken?</string>
+    <string name="do_you_want_to_remove_from_forced_scan"><![CDATA[Wil je stoppen met het weergeven van nummers uit <b>%1$s</b>?]]></string>
     <string name="do_you_want_to_remove_from_the_blacklist"><![CDATA[Wil je <b>%1$s</b> verwijderen van de zwarte lijst?]]></string>
     <string name="donate">Doneren</string>
     <string name="donate_summary">Als je vindt dat ik het verdien om geld te krijgen voor mijn werk, dan kun je hier een paar euro\'s doneren.</string>
@@ -162,6 +163,11 @@
     <string name="flat">Plat</string>
     <string name="folders">Mappen</string>
     <string name="follow_system">Volg systeem</string>
+    <string name="forced_scan_empty">Geen mappen toegevoegd. Tik op Toevoegen om er een te kiezen.</string>
+    <string name="forced_scan_grant_failed">Geen toegang tot die map gekregen</string>
+    <string name="forced_scan_read_only">Alleen-lezen</string>
+    <string name="forced_scan_unavailable">Niet beschikbaar voor nummers uit geforceerd gescande mappen</string>
+    <string name="forced_scan_write_failed">Tags konden niet worden geschreven. Verwijder de map uit ‘Mappen geforceerd scannen’ en voeg hem opnieuw toe.</string>
     <string name="for_you">Voor jou</string>
     <string name="full">Vol</string>
     <string name="full_card">Volledige kaart</string>
@@ -285,6 +291,7 @@
     <string name="pref_header_audio">Geluid</string>
     <string name="pref_header_blacklist">Zwarte lijst</string>
     <string name="pref_header_controls">Bedieningselementen</string>
+    <string name="pref_header_forced_scan">Mappen geforceerd scannen</string>
     <string name="pref_header_general">Thema</string>
     <string name="pref_header_images">Afbeeldingen</string>
     <string name="pref_header_library">Bibliotheek</string>
@@ -312,6 +319,7 @@
     <string name="pref_summary_expand_now_playing_panel">Clicking on the notification will show now playing screen instead of the home screen</string>
     <string name="pref_summary_extra_controls">Extra besturingselementen voor mini speler toevoegen</string>
     <string name="pref_summary_extra_song_info">Show extra Song information, such as file format, bitrate and frequency</string>
+    <string name="pref_summary_forced_scan">Nummers in deze mappen worden weergegeven, zelfs als de map een .nomedia-bestand bevat.</string>
     <string name="pref_summary_home_banner">Show or hide the home banner</string>
     <string name="pref_summary_ignore_media_store_artwork">Kan album cover kwaliteit verbeteren, maar veroorzaakt langere laadtijden. Alleen aanzetten als je problemen hebt met lage resolutie artworks</string>
     <string name="pref_summary_library_categories">Configure visibility and order of library categories.</string>
@@ -382,6 +390,7 @@
     <string name="remove_action">Verwijderen</string>
     <string name="remove_cover">Verwijder cover</string>
     <string name="remove_from_blacklist">Verwijder van zwarte lijst</string>
+    <string name="remove_from_forced_scan">Geforceerd scannen stoppen</string>
     <string name="remove_image">Verwijder afbeelding</string>
     <string name="remove_song_from_playlist_title">Verwijder liedje van afspeellijst</string>
     <string name="remove_song_x_from_playlist"><![CDATA[Verwijder liedje <b>%1$s</b> van de afspeellijst?]]></string>

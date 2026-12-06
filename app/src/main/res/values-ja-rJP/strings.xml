@@ -138,6 +138,7 @@
     <string name="dialog_title_set_ringtone">着信音に設定</string>
     <string name="disc_hint">ディスクナンバー</string>
     <string name="do_you_want_to_clear_the_blacklist">ブラックリストを削除しますか?</string>
+    <string name="do_you_want_to_remove_from_forced_scan"><![CDATA[<b>%1$s</b> の曲の表示を停止しますか？]]></string>
     <string name="do_you_want_to_remove_from_the_blacklist"><![CDATA[<b>%1$s</b> をブラックリストから削除しますか?]]></string>
     <string name="donate">寄付する</string>
     <string name="donate_summary">もし私の活動に価値を感じていただけたら、こちらからご支援いただけると嬉しいです</string>
@@ -160,6 +161,11 @@
     <string name="flat">フラット</string>
     <string name="folders">フォルダ</string>
     <string name="follow_system">システムに従う</string>
+    <string name="forced_scan_empty">フォルダが追加されていません。「追加」をタップして選択してください。</string>
+    <string name="forced_scan_grant_failed">そのフォルダへのアクセス権を取得できませんでした</string>
+    <string name="forced_scan_read_only">読み取り専用</string>
+    <string name="forced_scan_unavailable">強制スキャンしたフォルダの曲では使用できません</string>
+    <string name="forced_scan_write_failed">タグを書き込めませんでした。「フォルダを強制スキャン」からフォルダを一度削除して、再度追加してください。</string>
     <string name="for_you">おすすめ</string>
     <string name="full">フル</string>
     <string name="full_card">全体のカード</string>
@@ -283,6 +289,7 @@
     <string name="pref_header_audio">オーディオ</string>
     <string name="pref_header_blacklist">ブラックリスト</string>
     <string name="pref_header_controls">コントロール</string>
+    <string name="pref_header_forced_scan">フォルダを強制スキャン</string>
     <string name="pref_header_general">テーマ</string>
     <string name="pref_header_images">画像</string>
     <string name="pref_header_library">ライブラリ</string>
@@ -311,6 +318,7 @@
     <string name="pref_summary_expand_now_playing_panel">通知をタップすることでアプリのトップ画面ではなく、再生画面を表示するようにする</string>
     <string name="pref_summary_extra_controls">ミニプレイヤー専用のコントロールボタンを追加する</string>
     <string name="pref_summary_extra_song_info">ファイル形式、ビットレート、サンプリング周波数などの曲のメタデータを再生画面に表示する</string>
+    <string name="pref_summary_forced_scan">フォルダに .nomedia ファイルがあっても、これらのフォルダ内の曲を表示します。</string>
     <string name="pref_summary_home_banner">ホーム画面を切り替える</string>
     <string name="pref_summary_ignore_media_store_artwork">アルバムジャケットのクオリティを上げますが、読み込みに時間がかかる場合があります。低解像度の画像で問題がある場合に有効です。</string>
     <string name="pref_summary_library_categories">ライブラリに表示される項目と、順番を変更する</string>
@@ -381,6 +389,7 @@
     <string name="remove_action">削除</string>
     <string name="remove_cover">ジャケットを削除</string>
     <string name="remove_from_blacklist">ブラックリストから削除</string>
+    <string name="remove_from_forced_scan">強制スキャンを停止</string>
     <string name="remove_image">画像を削除する</string>
     <string name="remove_song_from_playlist_title">プレイリストから曲を削除</string>
     <string name="remove_song_x_from_playlist"><![CDATA[ <b>%1$s</b> をプレイリストから削除しますか？]]></string>

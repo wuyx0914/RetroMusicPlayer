@@ -144,6 +144,7 @@
     <string name="dialog_title_set_ringtone">Nastavit tón vyzvánění</string>
     <string name="disc_hint">Číslo Disku</string>
     <string name="do_you_want_to_clear_the_blacklist">Chcete vyčistit černou listinu?</string>
+    <string name="do_you_want_to_remove_from_forced_scan"><![CDATA[Chcete přestat zobrazovat skladby z <b>%1$s</b>?]]></string>
     <string name="do_you_want_to_remove_from_the_blacklist"><![CDATA[Chcete odstranit <b>%1$s</b> z černé listiny?]]></string>
     <string name="donate">Přispět</string>
     <string name="donate_summary">Pokud si myslíte, že si zasloužím odměnu za svou práci, můžete mi nechat pár dolarů</string>
@@ -166,6 +167,11 @@
     <string name="flat">Plochý</string>
     <string name="folders">Složky</string>
     <string name="follow_system">Podle systému</string>
+    <string name="forced_scan_empty">Nebyly přidány žádné složky. Klepnutím na Přidat vyberete složku.</string>
+    <string name="forced_scan_grant_failed">K této složce se nepodařilo získat přístup</string>
+    <string name="forced_scan_read_only">Jen pro čtení</string>
+    <string name="forced_scan_unavailable">Nedostupné pro skladby ze složek s vynuceným skenováním</string>
+    <string name="forced_scan_write_failed">Nepodařilo se zapsat štítky. Odeberte složku ze „Vynutit skenování složek“ a znovu ji přidejte.</string>
     <string name="for_you">Pro vás</string>
     <string name="full">Plné</string>
     <string name="full_card">Celá karta</string>
@@ -289,6 +295,7 @@
     <string name="pref_header_audio">Zvuk</string>
     <string name="pref_header_blacklist">Černá listina</string>
     <string name="pref_header_controls">Ovládání</string>
+    <string name="pref_header_forced_scan">Vynutit skenování složek</string>
     <string name="pref_header_general">Motiv</string>
     <string name="pref_header_images">Obrázky</string>
     <string name="pref_header_library">Knihovna</string>
@@ -316,6 +323,7 @@
     <string name="pref_summary_expand_now_playing_panel">Clicking on the notification will show now playing screen instead of the home screen</string>
     <string name="pref_summary_extra_controls">Add extra controls for mini player</string>
     <string name="pref_summary_extra_song_info">Show extra Song information, such as file format, bitrate and frequency</string>
+    <string name="pref_summary_forced_scan">Skladby v těchto složkách se zobrazí, i když složka obsahuje soubor .nomedia.</string>
     <string name="pref_summary_home_banner">Show or hide the home banner</string>
     <string name="pref_summary_ignore_media_store_artwork">Může zvýšit kvalitu obalu alba, ale způsobí pomalejší načítání snímků. Tuto možnost povolte pouze v případě potíží s uměleckými díly s nízkým rozlišením.</string>
     <string name="pref_summary_library_categories">Configure visibility and order of library categories.</string>
@@ -386,6 +394,7 @@
     <string name="remove_action">Odstranit</string>
     <string name="remove_cover">Odstranit obal</string>
     <string name="remove_from_blacklist">Odstranit z černé listiny</string>
+    <string name="remove_from_forced_scan">Zastavit vynucené skenování</string>
     <string name="remove_image">Odstranit obrázek</string>
     <string name="remove_song_from_playlist_title">Smazat skladbu ze seznamu skladeb</string>
     <string name="remove_song_x_from_playlist"><![CDATA[Odstranit skladbu <b>%1$s</b> ze seznamu skladeb?]]></string>

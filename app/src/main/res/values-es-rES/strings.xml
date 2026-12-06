@@ -140,6 +140,7 @@
     <string name="dialog_title_set_ringtone">Establecer tono de llamada</string>
     <string name="disc_hint">Número de disco</string>
     <string name="do_you_want_to_clear_the_blacklist">¿Quieres limpiar la lista negra?</string>
+    <string name="do_you_want_to_remove_from_forced_scan"><![CDATA[¿Quieres dejar de mostrar las canciones de <b>%1$s</b>?]]></string>
     <string name="do_you_want_to_remove_from_the_blacklist"><![CDATA[¿Quiere eliminar <b>%1$s</b> de la lista negra?]]></string>
     <string name="donate">Donar</string>
     <string name="donate_summary">Si crees que merezco que me paguen por mi trabajo, puedes dejar algo de dinero aquí</string>
@@ -162,6 +163,11 @@
     <string name="flat">Plano</string>
     <string name="folders">Carpetas</string>
     <string name="follow_system">Seguir al sistema</string>
+    <string name="forced_scan_empty">No se han añadido carpetas. Toca Agregar para elegir una.</string>
+    <string name="forced_scan_grant_failed">No se ha podido obtener acceso a esa carpeta</string>
+    <string name="forced_scan_read_only">Solo lectura</string>
+    <string name="forced_scan_unavailable">No disponible para canciones de carpetas con escaneo forzado</string>
+    <string name="forced_scan_write_failed">No se pudieron escribir las etiquetas. Quita la carpeta de «Forzar el escaneo de carpetas» y vuelve a añadirla.</string>
     <string name="for_you">Para ti</string>
     <string name="full">Completa</string>
     <string name="full_card">Tarjeta completa</string>
@@ -285,6 +291,7 @@
     <string name="pref_header_audio">Audio</string>
     <string name="pref_header_blacklist">Lista negra</string>
     <string name="pref_header_controls">Controles</string>
+    <string name="pref_header_forced_scan">Forzar el escaneo de carpetas</string>
     <string name="pref_header_general">Tema</string>
     <string name="pref_header_images">Imágenes</string>
     <string name="pref_header_library">Biblioteca</string>
@@ -312,6 +319,7 @@
     <string name="pref_summary_expand_now_playing_panel">Al hacer clic en la notificación se mostrará la pantalla de reproducción en lugar de la pantalla de inicio</string>
     <string name="pref_summary_extra_controls">Añadir controles extra al mini reproductor</string>
     <string name="pref_summary_extra_song_info">Mostrar información extra de canciones, como el formato de archivo, tasa de bits y frecuencia</string>
+    <string name="pref_summary_forced_scan">Las canciones de estas carpetas se muestran aunque la carpeta contenga un archivo .nomedia.</string>
     <string name="pref_summary_home_banner">Mostrar u ocultar el banner de inicio</string>
     <string name="pref_summary_ignore_media_store_artwork">Puede aumentar la calidad de la portada del álbum, pero provoca tiempos de carga de imágenes más lentos. Solo habilite esto si tiene problemas con portadas de baja resolución</string>
     <string name="pref_summary_library_categories">Configure la visibilidad y el orden de las categorías de la biblioteca.</string>
@@ -382,6 +390,7 @@
     <string name="remove_action">Eliminar</string>
     <string name="remove_cover">Eliminar portada</string>
     <string name="remove_from_blacklist">Eliminar de la lista negra</string>
+    <string name="remove_from_forced_scan">Dejar de forzar el escaneo</string>
     <string name="remove_image">Quitar imagen</string>
     <string name="remove_song_from_playlist_title">Eliminar canción de la lista de reproducción</string>
     <string name="remove_song_x_from_playlist"><![CDATA[¿Eliminar la canción <b>%1$s</b> de la lista de reproducción?]]></string>

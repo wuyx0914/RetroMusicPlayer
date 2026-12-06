@@ -142,6 +142,7 @@
     <string name="dialog_title_set_ringtone">Setare ton apel</string>
     <string name="disc_hint">Număr disc</string>
     <string name="do_you_want_to_clear_the_blacklist">Doriți să ștergeți lista neagră?</string>
+    <string name="do_you_want_to_remove_from_forced_scan"><![CDATA[Vrei să oprești afișarea melodiilor din <b>%1$s</b>?]]></string>
     <string name="do_you_want_to_remove_from_the_blacklist"><![CDATA[Doriți să ștergeți <b>%1$s</b> din lista neagră?]]></string>
     <string name="donate">Donează</string>
     <string name="donate_summary">Dacă ești de părere că merit să fiu plătit pentru munca mea,  poți să donezi aici.</string>
@@ -164,6 +165,11 @@
     <string name="flat">Uniform</string>
     <string name="folders">Mape</string>
     <string name="follow_system">Urmărește sistemul</string>
+    <string name="forced_scan_empty">Nu au fost adăugate dosare. Atinge Adaugă pentru a alege unul.</string>
+    <string name="forced_scan_grant_failed">Nu s-a putut obține accesul la acel dosar</string>
+    <string name="forced_scan_read_only">Doar citire</string>
+    <string name="forced_scan_unavailable">Indisponibil pentru melodiile din dosarele cu scanare forțată</string>
+    <string name="forced_scan_write_failed">Etichetele nu au putut fi scrise. Elimină dosarul din „Forțează scanarea dosarelor” și adaugă-l din nou.</string>
     <string name="for_you">Pentru dvs.</string>
     <string name="full">Plin</string>
     <string name="full_card">Card complet</string>
@@ -287,6 +293,7 @@
     <string name="pref_header_audio">Audio</string>
     <string name="pref_header_blacklist">Lista neagră</string>
     <string name="pref_header_controls">Comenzi</string>
+    <string name="pref_header_forced_scan">Forțează scanarea dosarelor</string>
     <string name="pref_header_general">General</string>
     <string name="pref_header_images">Imagini</string>
     <string name="pref_header_library">Bibliotecă</string>
@@ -314,6 +321,7 @@
     <string name="pref_summary_expand_now_playing_panel">Apăsând pe notificare se va afișa ecranul cu actuala melodia redată, în locul ecranului principal</string>
     <string name="pref_summary_extra_controls">Adaugă controale suplementare pentru mini player</string>
     <string name="pref_summary_extra_song_info">Afișează informații suplimentare despre piesă, cum ar fi formatul fișierului, rata de biți și frecvența</string>
+    <string name="pref_summary_forced_scan">Melodiile din aceste dosare sunt afișate chiar dacă dosarul conține un fișier .nomedia.</string>
     <string name="pref_summary_home_banner">Arată sau ascunde banner-ul acasă</string>
     <string name="pref_summary_ignore_media_store_artwork">Poate mări calitatea copertei de album, dar cauzează încărcarea mai lentă a imaginilor. Activați această opțiune doar dacă aveți probleme cu coperta de album cu rezoluție mică.</string>
     <string name="pref_summary_library_categories">Configurează vizibilitatea și ordinea categoriilor de librării.</string>
@@ -384,6 +392,7 @@
     <string name="remove_action">Eliminare</string>
     <string name="remove_cover">Eliminare copertă</string>
     <string name="remove_from_blacklist">Eliminare din lista neagră</string>
+    <string name="remove_from_forced_scan">Oprește scanarea forțată</string>
     <string name="remove_image">Ștergeți imaginea</string>
     <string name="remove_song_from_playlist_title">Eliminați melodia din lista de redare</string>
     <string name="remove_song_x_from_playlist"><![CDATA[Eliminaţi melodia <b>%1$s</b> din lista de redare?]]></string>

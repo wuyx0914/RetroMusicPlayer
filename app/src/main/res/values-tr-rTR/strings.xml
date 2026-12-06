@@ -140,6 +140,7 @@
     <string name="dialog_title_set_ringtone">Zil sesini ayarla</string>
     <string name="disc_hint">Disk numarası</string>
     <string name="do_you_want_to_clear_the_blacklist">Kara listeyi temizlemek istiyor musunuz?</string>
+    <string name="do_you_want_to_remove_from_forced_scan"><![CDATA[<b>%1$s</b> klasöründeki şarkıları göstermeyi bırakmak istiyor musunuz?]]></string>
     <string name="do_you_want_to_remove_from_the_blacklist"><![CDATA[Kara listeden <b>%1$s</b>\'i kaldırmak istiyor musunuz?]]></string>
     <string name="donate">Bağış yapın</string>
     <string name="donate_summary">Çalışmalarımın karşılığı olarak para hakettiğimi düşünüyorsanız bana biraz bahşiş bırakabilirsiniz</string>
@@ -162,6 +163,11 @@
     <string name="flat">Düz</string>
     <string name="folders">Klasörler</string>
     <string name="follow_system">Sistemi izle</string>
+    <string name="forced_scan_empty">Klasör eklenmedi. Bir klasör seçmek için Ekle seçeneğine dokunun.</string>
+    <string name="forced_scan_grant_failed">Bu klasöre erişim sağlanamadı</string>
+    <string name="forced_scan_read_only">Salt okunur</string>
+    <string name="forced_scan_unavailable">Zorla taranan klasörlerdeki şarkılar için kullanılamaz</string>
+    <string name="forced_scan_write_failed">Etiketler yazılamadı. Klasörü “Klasörleri zorla tara” seçeneğinden kaldırıp yeniden ekleyin.</string>
     <string name="for_you">Sizin için</string>
     <string name="full">Dolu</string>
     <string name="full_card">Dolu kart</string>
@@ -285,6 +291,7 @@
     <string name="pref_header_audio">Ses</string>
     <string name="pref_header_blacklist">Kara liste</string>
     <string name="pref_header_controls">Kontroller</string>
+    <string name="pref_header_forced_scan">Klasörleri zorla tara</string>
     <string name="pref_header_general">Tema</string>
     <string name="pref_header_images">Görüntüler</string>
     <string name="pref_header_library">Kütüphane</string>
@@ -312,6 +319,7 @@
     <string name="pref_summary_expand_now_playing_panel">Bildirime tıklamak ana ekran yerine şimdi oynatılıyor ekranını gösterecek</string>
     <string name="pref_summary_extra_controls">Mini oynatıcı için ekstra kontroller ekle</string>
     <string name="pref_summary_extra_song_info">Dosya formatı, bit hızı ve frekans gibi fazladan şarkı bilgilerini göster</string>
+    <string name="pref_summary_forced_scan">Klasörde .nomedia dosyası olsa bile bu klasörlerdeki şarkılar gösterilir.</string>
     <string name="pref_summary_home_banner">Ana sayfa afişini etkinleştir</string>
     <string name="pref_summary_ignore_media_store_artwork">Albüm kapağı kalitesini artırabilir, ancak fotoğrafın yavaş yüklenmesine neden olur. Bunu, yalnızca düşük çözünürlüklü resimlerle ilgili sorunlarınız varsa etkinleştirin.</string>
     <string name="pref_summary_library_categories">Kütüphane kategorilerinin görünürlük ve sırasını yapılandırın</string>
@@ -382,6 +390,7 @@
     <string name="remove_action">Kaldır</string>
     <string name="remove_cover">Kapağı kaldır</string>
     <string name="remove_from_blacklist">Kara listeden kaldır</string>
+    <string name="remove_from_forced_scan">Zorla taramayı durdur</string>
     <string name="remove_image">Resmi Kaldır</string>
     <string name="remove_song_from_playlist_title">Şarkıyı oynatma listesinden kaldır</string>
     <string name="remove_song_x_from_playlist"><![CDATA[<b>%1$s</b> adlı şarkı oynatma listesinden kaldırılsın mı?]]></string>

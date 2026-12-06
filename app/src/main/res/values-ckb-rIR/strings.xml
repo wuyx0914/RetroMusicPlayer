@@ -140,6 +140,7 @@
     <string name="dialog_title_set_ringtone">Set ringtone</string>
     <string name="disc_hint">Disc Number</string>
     <string name="do_you_want_to_clear_the_blacklist">Do you want to clear the blacklist?</string>
+    <string name="do_you_want_to_remove_from_forced_scan"><![CDATA[دەتەوێت پیشاندانی گۆرانییەکانی <b>%1$s</b> ڕابگرێیت؟]]></string>
     <string name="do_you_want_to_remove_from_the_blacklist"><![CDATA[Do you want to remove <b>%1$s</b> from the blacklist?]]></string>
     <string name="donate">Donate</string>
     <string name="donate_summary">If you think I deserve to get paid for my work, you can leave some money here</string>
@@ -162,6 +163,11 @@
     <string name="flat">Flat</string>
     <string name="folders">Folders</string>
     <string name="follow_system">Follow system</string>
+    <string name="forced_scan_empty">هیچ پوشەیەک زیاد نەکراوە. بۆ هەڵبژاردنی پوشەیەک لەسەر ﺍﻓﺰﻭﺩﻥ دابنێ.</string>
+    <string name="forced_scan_grant_failed">ناتوانرێت دەستگەیشتن بەو پوشەیە بەدەست بهێنرێت</string>
+    <string name="forced_scan_read_only">تەنها بۆ خوێندنەوە</string>
+    <string name="forced_scan_unavailable">بۆ گۆرانییەکانی پوشە سکەندراوەکان بەردەست نییە</string>
+    <string name="forced_scan_write_failed">نووسینی تاگەکان سەرکەوتوو نەبوو. پوشە لە «سکاندنی بە زۆرەیی پوشەکان» لاببە و دووبارە زیادی بکە.</string>
     <string name="for_you">For you</string>
     <string name="full">Full</string>
     <string name="full_card">Full card</string>
@@ -285,6 +291,7 @@
     <string name="pref_header_audio">دەنگ</string>
     <string name="pref_header_blacklist">Blacklist</string>
     <string name="pref_header_controls">دوگمەکان</string>
+    <string name="pref_header_forced_scan">سکاندنی بە زۆرەیی پوشەکان</string>
     <string name="pref_header_general">ڕووکار</string>
     <string name="pref_header_images">Images</string>
     <string name="pref_header_library">Library</string>
@@ -312,6 +319,7 @@
     <string name="pref_summary_expand_now_playing_panel">Clicking on the notification will show now playing screen instead of the home screen</string>
     <string name="pref_summary_extra_controls">Add extra controls for mini player</string>
     <string name="pref_summary_extra_song_info">Show extra Song information, such as file format, bitrate and frequency</string>
+    <string name="pref_summary_forced_scan">گۆرانییەکانی ئەم پوشانە پیشان دەدرێن تەنانەت ئەگەر پوشەکە فایلی .nomedia تێدا بێت.</string>
     <string name="pref_summary_home_banner">Show or hide the home banner</string>
     <string name="pref_summary_ignore_media_store_artwork">Can increase the album cover quality, but causes slower image loading times. Only enable this if you have problems with low resolution artworks</string>
     <string name="pref_summary_library_categories">Configure visibility and order of library categories.</string>
@@ -382,6 +390,7 @@
     <string name="remove_action">Remove</string>
     <string name="remove_cover">Remove cover</string>
     <string name="remove_from_blacklist">Remove from blacklist</string>
+    <string name="remove_from_forced_scan">وازھێنان لە سکاندنی بە زۆرەیی</string>
     <string name="remove_image">Remove Image</string>
     <string name="remove_song_from_playlist_title">Remove song from playlist</string>
     <string name="remove_song_x_from_playlist"><![CDATA[Remove the song <b>%1$s</b> from the playlist?]]></string>

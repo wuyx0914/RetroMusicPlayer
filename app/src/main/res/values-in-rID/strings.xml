@@ -138,6 +138,7 @@
     <string name="dialog_title_set_ringtone">Setel nada dering</string>
     <string name="disc_hint">Nomor disk</string>
     <string name="do_you_want_to_clear_the_blacklist">Apakah Anda ingin menghapus daftar hitam?</string>
+    <string name="do_you_want_to_remove_from_forced_scan"><![CDATA[Ingin berhenti menampilkan lagu dari <b>%1$s</b>?]]></string>
     <string name="do_you_want_to_remove_from_the_blacklist"><![CDATA[Apakah Anda ingin menghapus <b>%1$s</b> dari daftar hitam?]]></string>
     <string name="donate">Donasi</string>
     <string name="donate_summary">Jika Anda pikir saya pantas dibayar untuk pekerjaan saya, Anda dapat meninggalkan sejumlah uang di sini</string>
@@ -160,6 +161,11 @@
     <string name="flat">Datar</string>
     <string name="folders">Folder</string>
     <string name="follow_system">Ikuti sistem</string>
+    <string name="forced_scan_empty">Belum ada folder yang ditambahkan. Ketuk Tambah untuk memilihnya.</string>
+    <string name="forced_scan_grant_failed">Tidak bisa mendapatkan akses ke folder tersebut</string>
+    <string name="forced_scan_read_only">Hanya-baca</string>
+    <string name="forced_scan_unavailable">Tidak tersedia untuk lagu dari folder dengan pemindaian paksa</string>
+    <string name="forced_scan_write_failed">Tag tidak dapat ditulis. Hapus folder dari “Paksa pemindaian folder” lalu tambahkan kembali.</string>
     <string name="for_you">Untukmu</string>
     <string name="full">Penuh</string>
     <string name="full_card">Kartu penuh</string>
@@ -283,6 +289,7 @@
     <string name="pref_header_audio">Audio</string>
     <string name="pref_header_blacklist">Daftar hitam</string>
     <string name="pref_header_controls">Kontrol</string>
+    <string name="pref_header_forced_scan">Paksa pemindaian folder</string>
     <string name="pref_header_general">Tema</string>
     <string name="pref_header_images">Gambar</string>
     <string name="pref_header_library">Pustaka</string>
@@ -310,6 +317,7 @@
     <string name="pref_summary_expand_now_playing_panel">Menekan notifikasi akan menampilkan layar putar sekarang daripada layar beranda</string>
     <string name="pref_summary_extra_controls">Tambahkan kontrol ekstra untuk pemutar mini</string>
     <string name="pref_summary_extra_song_info">Tampilkan informasi Lagu tambahan seperti format berkas, kecepatan bit, dan frekuensi</string>
+    <string name="pref_summary_forced_scan">Lagu di folder ini tetap ditampilkan meskipun folder berisi file .nomedia.</string>
     <string name="pref_summary_home_banner">Tampilkan atau sembunyikan spanduk beranda</string>
     <string name="pref_summary_ignore_media_store_artwork">Dapat meningkatkan kualitas sampul album, namun menyebabkan waktu pemuatan lebih lambat. Aktifkan jika Anda bermasalah dengan resolusi gambar album yang rendah</string>
     <string name="pref_summary_library_categories">Mengkonfigurasi visibilitas dan susunan kategori perpustakaan.</string>
@@ -380,6 +388,7 @@
     <string name="remove_action">Hapus</string>
     <string name="remove_cover">Hapus sampul</string>
     <string name="remove_from_blacklist">Hapus dari daftar hitam</string>
+    <string name="remove_from_forced_scan">Hentikan pemindaian paksa</string>
     <string name="remove_image">Hapus Gambar</string>
     <string name="remove_song_from_playlist_title">Hapus lagu dari daftar putar</string>
     <string name="remove_song_x_from_playlist"><![CDATA[Hapus lagu <b>%1$s</b> dari daftar putar?]]></string>

@@ -144,6 +144,7 @@
     <string name="dialog_title_set_ringtone">Встановити як мелодію дзвінка</string>
     <string name="disc_hint">Номер диску</string>
     <string name="do_you_want_to_clear_the_blacklist">Ви хочете очистити чорний список?</string>
+    <string name="do_you_want_to_remove_from_forced_scan"><![CDATA[Припинити показ пісень із <b>%1$s</b>?]]></string>
     <string name="do_you_want_to_remove_from_the_blacklist"><![CDATA[Вилучити <b>%1$s</b> з чорного списку?]]></string>
     <string name="donate">Підтримати</string>
     <string name="donate_summary">Якщо ви вважаєте, що я заслуговую на оплату своєї праці, ви можете залишити гроші тут</string>
@@ -166,6 +167,11 @@
     <string name="flat">Плоский</string>
     <string name="folders">Папки</string>
     <string name="follow_system">Наслідувати систему</string>
+    <string name="forced_scan_empty">Папки не додано. Натисніть «Додати», щоб вибрати папку.</string>
+    <string name="forced_scan_grant_failed">Не вдалося отримати доступ до цієї папки</string>
+    <string name="forced_scan_read_only">Лише читання</string>
+    <string name="forced_scan_unavailable">Недоступно для пісень із папок із примусовим скануванням</string>
+    <string name="forced_scan_write_failed">Не вдалося записати теги. Видаліть папку з «Примусове сканування папок» і додайте її знову.</string>
     <string name="for_you">Для Вас</string>
     <string name="full">Повний</string>
     <string name="full_card">Повна картка</string>
@@ -289,6 +295,7 @@
     <string name="pref_header_audio">Аудіо</string>
     <string name="pref_header_blacklist">Чорний список</string>
     <string name="pref_header_controls">Елементи керування</string>
+    <string name="pref_header_forced_scan">Примусове сканування папок</string>
     <string name="pref_header_general">Тема</string>
     <string name="pref_header_images">Зображення</string>
     <string name="pref_header_library">Бібліотека</string>
@@ -316,6 +323,7 @@
     <string name="pref_summary_expand_now_playing_panel">При натисканні на сповіщення буде показано екран відтворення замість домашнього екрану</string>
     <string name="pref_summary_extra_controls">Додати додаткові елементи керування до мініпрогравача</string>
     <string name="pref_summary_extra_song_info">Показати додаткову інформацію про пісню, таку як формат файлів, бітрейт та частоту</string>
+    <string name="pref_summary_forced_scan">Пісні в цих папках відображаються, навіть якщо папка містить файл .nomedia.</string>
     <string name="pref_summary_home_banner">Сховати головний банер</string>
     <string name="pref_summary_ignore_media_store_artwork">Може збільшити якість обкладинки альбому, але збільшує час завантаження зображення. Використовуйте тільки якщо у вас проблеми з обкладинками низької роздільної здатності</string>
     <string name="pref_summary_library_categories">Налаштувати видимість та порядок категорій бібліотеки.</string>
@@ -386,6 +394,7 @@
     <string name="remove_action">Вилучити</string>
     <string name="remove_cover">Видалити обкладинку</string>
     <string name="remove_from_blacklist">Видалити з чорного списку</string>
+    <string name="remove_from_forced_scan">Зупинити примусове сканування</string>
     <string name="remove_image">Видалити зображення</string>
     <string name="remove_song_from_playlist_title">Видалити пісню зі списку відтворення</string>
     <string name="remove_song_x_from_playlist"><![CDATA[Видалити пісню <b>%1$s</b> зі списку відтворення?]]></string>

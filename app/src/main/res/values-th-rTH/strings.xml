@@ -138,6 +138,7 @@
     <string name="dialog_title_set_ringtone">กำหนดริงโทน</string>
     <string name="disc_hint">Disc Number</string>
     <string name="do_you_want_to_clear_the_blacklist">คุณต้องการล้างรายชื่อแบล็คลิสต์ใช่ไหม?</string>
+    <string name="do_you_want_to_remove_from_forced_scan"><![CDATA[ต้องการหยุดแสดงเพลงจาก <b>%1$s</b> หรือไม่]]></string>
     <string name="do_you_want_to_remove_from_the_blacklist"><![CDATA[คุณต้องการลบ <b>%1$s</b> จากรายชื่อแบล็คลิสต์ใช่ไหม?]]></string>
     <string name="donate">Donate</string>
     <string name="donate_summary">หากคุณพึงพอใจในการใช้งาน สามารถให้ Donate ได้ที่นี่</string>
@@ -160,6 +161,11 @@
     <string name="flat">Flat</string>
     <string name="folders">โฟลเดอร์</string>
     <string name="follow_system">ตามการตั้งค่าจากเครื่อง</string>
+    <string name="forced_scan_empty">ยังไม่ได้เพิ่มโฟลเดอร์ แตะเพิ่มเพื่อเลือกโฟลเดอร์</string>
+    <string name="forced_scan_grant_failed">ไม่สามารถเข้าถึงโฟลเดอร์นั้นได้</string>
+    <string name="forced_scan_read_only">อ่านอย่างเดียว</string>
+    <string name="forced_scan_unavailable">ไม่พร้อมใช้งานสำหรับเพลงจากโฟลเดอร์ที่บังคับสแกน</string>
+    <string name="forced_scan_write_failed">เขียนแท็กไม่สำเร็จ โปรดนำโฟลเดอร์ออกจาก “บังคับสแกนโฟลเดอร์” แล้วเพิ่มใหม่อีกครั้ง</string>
     <string name="for_you">สำหรับคุณ</string>
     <string name="full">Full</string>
     <string name="full_card">Full card</string>
@@ -283,6 +289,7 @@
     <string name="pref_header_audio">เสียง</string>
     <string name="pref_header_blacklist">แบล็คลิสต์</string>
     <string name="pref_header_controls">การควบคุม</string>
+    <string name="pref_header_forced_scan">บังคับสแกนโฟลเดอร์</string>
     <string name="pref_header_general">ธีม</string>
     <string name="pref_header_images">รูป</string>
     <string name="pref_header_library">คลังเพลง</string>
@@ -310,6 +317,7 @@
     <string name="pref_summary_expand_now_playing_panel">คลิกที่การแจ้งเตือนจะแสดงหน้าจอ Now Playing แทนที่จะแสดงหน้าแรก</string>
     <string name="pref_summary_extra_controls">เพิ่มปุ่มควบคุมเพิ่มเติมใน mini player</string>
     <string name="pref_summary_extra_song_info">แสดงข้อมูลเพลงเพิ่มเติม เช่น ประเภทไฟล์, ความถี่ และ บิตเรท</string>
+    <string name="pref_summary_forced_scan">เพลงในโฟลเดอร์เหล่านี้จะแสดงแม้ว่าโฟลเดอร์จะมีไฟล์ .nomedia ก็ตาม</string>
     <string name="pref_summary_home_banner">แสดงหรือซ่อนแบนเนอร์หน้าแรก</string>
     <string name="pref_summary_ignore_media_store_artwork">เพิ่มคุณภาพของรูปปกอัลบัม แต่จะส่งผลให้โหลดรูปภาพช้าขึ้น</string>
     <string name="pref_summary_library_categories">ตั้งค่าการแสดงผลและจัดเรียงของหมวดหมู่คลังเพลง</string>
@@ -380,6 +388,7 @@
     <string name="remove_action">ลบ</string>
     <string name="remove_cover">ลบรูปปก</string>
     <string name="remove_from_blacklist">ลบออกจากรายชื่อแบล็คลิสต์</string>
+    <string name="remove_from_forced_scan">หยุดการสแกนแบบบังคับ</string>
     <string name="remove_image">Remove Image</string>
     <string name="remove_song_from_playlist_title">ลบเพลงออกจากเพลย์ลิสต์</string>
     <string name="remove_song_x_from_playlist"><![CDATA[ลบเพลง <b>%1$s</b> ออกจากเพลย์ลิสต์?]]></string>

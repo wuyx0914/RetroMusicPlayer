@@ -140,6 +140,7 @@
     <string name="dialog_title_set_ringtone">ರಿಂಗ್‌ಟೋನ್ ಹೊಂದಿಸಿ</string>
     <string name="disc_hint">ಡಿಸ್ಕ್ ಸಂಖ್ಯೆ</string>
     <string name="do_you_want_to_clear_the_blacklist">ನೀವು ಕಪ್ಪುಪಟ್ಟಿಯನ್ನು ತೆರವುಗೊಳಿಸಲು ಬಯಸುವಿರಾ?</string>
+    <string name="do_you_want_to_remove_from_forced_scan"><![CDATA[<b>%1$s</b> ನ ಹಾಡುಗಳನ್ನು ತೋರಿಸುವುದನ್ನು ನಿಲ್ಲಿಸಲು ನೀವು ಬಯಸುವಿರಾ?]]></string>
     <string name="do_you_want_to_remove_from_the_blacklist"><![CDATA[ನೀವು ಕಪ್ಪುಪಟ್ಟಿಯಿಂದ <b>%1$s</b> ಅನ್ನು ತೆಗೆದುಹಾಕಲು ಬಯಸುವಿರಾ?]]></string>
     <string name="donate">ಕಾಣಿಕೆನೀಡಿ</string>
     <string name="donate_summary">ನನ್ನ ಕೆಲಸಕ್ಕೆ ಹಣ ಪಡೆಯಲು ಅರ್ಹನೆಂದು ನೀವು ಭಾವಿಸಿದರೆ, ನೀವು ಸ್ವಲ್ಪ ಹಣವನ್ನು ಇಲ್ಲಿ ಬಿಡಬಹುದು</string>
@@ -162,6 +163,11 @@
     <string name="flat">ಫ್ಲಾಟ್</string>
     <string name="folders">ಫೋಲ್ಡರ್‌ಗಳು</string>
     <string name="follow_system">ಸಿಸ್ಟಮ್ ಸಂಯೋಜನೆಗಳನ್ನು ಅನುಸರಿಸಿ</string>
+    <string name="forced_scan_empty">ಯಾವುದೇ ಫೋಲ್ಡರ್‌ಗಳನ್ನು ಸೇರಿಸಿಲ್ಲ. ಒಂದನ್ನು ಆಯ್ಕೆಮಾಡಲು ಸೇರಿಸಿ ಅನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿ.</string>
+    <string name="forced_scan_grant_failed">ಆ ಫೋಲ್ಡರ್‌ಗೆ ಪ್ರವೇಶ ಪಡೆಯಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ</string>
+    <string name="forced_scan_read_only">ಓದಲು ಮಾತ್ರ</string>
+    <string name="forced_scan_unavailable">ಒತ್ತಾಯಪೂರ್ವಕ ಸ್ಕ್ಯಾನ್ ಮಾಡಿದ ಫೋಲ್ಡರ್‌ಗಳ ಹಾಡುಗಳಿಗೆ ಲಭ್ಯವಿಲ್ಲ</string>
+    <string name="forced_scan_write_failed">ಟ್ಯಾಗ್‌ಗಳನ್ನು ಬರೆಯಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ಫೋಲ್ಡರ್ ಅನ್ನು “ಫೋಲ್ಡರ್‌ಗಳನ್ನು ಒತ್ತಾಯಪೂರ್ವಕ ಸ್ಕ್ಯಾನ್ ಮಾಡಿ” ಯಿಂದ ತೆಗೆದು ಮತ್ತೆ ಸೇರಿಸಿ.</string>
     <string name="for_you">ನಿಮಗಾಗಿ</string>
     <string name="full">ಪೂರ್ಣ</string>
     <string name="full_card">ಫುಲ್ ಕಾರ್ಡ್</string>
@@ -286,6 +292,7 @@
     <string name="pref_header_audio">ಆಡಿಯೋ</string>
     <string name="pref_header_blacklist">ಕಪ್ಪುಪಟ್ಟಿ</string>
     <string name="pref_header_controls">ನಿಯಂತ್ರಣಗಳು</string>
+    <string name="pref_header_forced_scan">ಫೋಲ್ಡರ್‌ಗಳನ್ನು ಒತ್ತಾಯಪೂರ್ವಕ ಸ್ಕ್ಯಾನ್ ಮಾಡಿ</string>
     <string name="pref_header_general">ಥೀಮ್</string>
     <string name="pref_header_images">ಚಿತ್ರಗಳು</string>
     <string name="pref_header_library">ಸಂಗ್ರಹಣೆ</string>
@@ -313,6 +320,7 @@
     <string name="pref_summary_expand_now_playing_panel">ಅಧಿಸೂಚನೆಯ ಮೇಲೆ ಕ್ಲಿಕ್ ಮಾಡುವುದರಿಂದ ಹೋಮ್ ಸ್ಕ್ರೀನ್ ಬದಲಿಗೆ ಪ್ಲೇಯಿಂಗ್ ಸ್ಕ್ರೀನ್ ಅನ್ನು ತೋರಿಸುತ್ತದೆ</string>
     <string name="pref_summary_extra_controls">ಮಿನಿ ಪ್ಲೇಯರ್‌ಗೆ ಹೆಚ್ಚುವರಿ ನಿಯಂತ್ರಣಗಳನ್ನು ಸೇರಿಸಿ</string>
     <string name="pref_summary_extra_song_info">ಫೈಲ್ ಫಾರ್ಮ್ಯಾಟ್, ಬಿಟ್ರೇಟ್ ಮತ್ತು ಆವರ್ತನದಂತಹ ಹೆಚ್ಚುವರಿ ಸಾಂಗ್ ಮಾಹಿತಿಯನ್ನು ತೋರಿಸಿ</string>
+    <string name="pref_summary_forced_scan">ಫೋಲ್ಡರ್‌ನಲ್ಲಿ .nomedia ಫೈಲ್ ಇದ್ದರೂ ಸಹ ಈ ಫೋಲ್ಡರ್‌ಗಳಲ್ಲಿನ ಹಾಡುಗಳನ್ನು ತೋರಿಸಲಾಗುತ್ತದೆ.</string>
     <string name="pref_summary_home_banner">ಹೋಮ್ ಬ್ಯಾನರ್ ಅನ್ನು ತೋರಿಸಿ ಅಥವಾ ಮರೆಮಾಡಿ</string>
     <string name="pref_summary_ignore_media_store_artwork">ಆಲ್ಬಮ್ ಕವರ್ ಗುಣಮಟ್ಟವನ್ನು ಹೆಚ್ಚಿಸಬಹುದು, ಆದರೆ ಚಿತ್ರಗಳ ಲೋಡಿಂಗ್ ಸಮಯವನ್ನು ಹೆಚ್ಚು ಮಾಡುತ್ತದೆ. ಕಡಿಮೆ ರೆಸಲ್ಯೂಶನ್ ಕಲಾಕೃತಿಯಲ್ಲಿ ನಿಮಗೆ ಸಮಸ್ಯೆಗಳಿದ್ದರೆ ಮಾತ್ರ ಇದನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ</string>
     <string name="pref_summary_library_categories">ಸಂಗ್ರಹಣೆಯ ವರ್ಗಗಳ ಗೋಚರತೆ ಮತ್ತು ಕ್ರಮವನ್ನು ಕಾನ್ಫಿಗರ್ ಮಾಡಿ.</string>
@@ -383,6 +391,7 @@
     <string name="remove_action">ತೆಗೆದುಹಾಕಿ</string>
     <string name="remove_cover">ಕವರ್ ತೆಗೆದುಹಾಕಿ</string>
     <string name="remove_from_blacklist">ಕಪ್ಪುಪಟ್ಟಿಯಿಂದ ತೆಗೆದುಹಾಕಿ</string>
+    <string name="remove_from_forced_scan">ಒತ್ತಾಯಪೂರ್ವಕ ಸ್ಕ್ಯಾನ್ ನಿಲ್ಲಿಸಿ</string>
     <string name="remove_image">ಚಿತ್ರವನ್ನು ತೆಗೆದುಹಾಕಿ</string>
     <string name="remove_song_from_playlist_title">ಹಾಡನ್ನು ಪ್ಲೇಲಿಸ್ಟ್ ನಿಂದ ತೆಗೆದುಹಾಕಿ</string>
     <string name="remove_song_x_from_playlist"><![CDATA[ಪ್ಲೇಲಿಸ್ಟ್ ಇಂದ <b>%1$s</b> ಹಾಡನ್ನು ತೆಗೆದುಹಾಕುವುದೇ?]]></string>

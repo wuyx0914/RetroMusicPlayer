@@ -144,6 +144,7 @@
     <string name="dialog_title_set_ringtone">Ustaw jako dzwonek</string>
     <string name="disc_hint">Numer płyty</string>
     <string name="do_you_want_to_clear_the_blacklist">Czy chcesz wyczyścić listę ignorowanych?</string>
+    <string name="do_you_want_to_remove_from_forced_scan"><![CDATA[Czy chcesz przestać wyświetlać utwory z <b>%1$s</b>?]]></string>
     <string name="do_you_want_to_remove_from_the_blacklist"><![CDATA[Czy chcesz usunąć <b>%1$s</b> z listy ignorowanych?]]></string>
     <string name="donate">Wesprzyj nas</string>
     <string name="donate_summary">Jeżeli uważasz, że zasługuje na zapłatę za moją pracę możesz zostawić tu drobną sumę</string>
@@ -166,6 +167,11 @@
     <string name="flat">Płaski</string>
     <string name="folders">Foldery</string>
     <string name="follow_system">Zgodnie z motywem systemu</string>
+    <string name="forced_scan_empty">Nie dodano żadnych folderów. Stuknij Dodaj, aby wybrać folder.</string>
+    <string name="forced_scan_grant_failed">Nie udało się uzyskać dostępu do tego folderu</string>
+    <string name="forced_scan_read_only">Tylko do odczytu</string>
+    <string name="forced_scan_unavailable">Niedostępne dla utworów z folderów skanowanych wymuszanie</string>
+    <string name="forced_scan_write_failed">Nie udało się zapisać tagów. Usuń folder z „Wymuś skanowanie folderów” i dodaj go ponownie.</string>
     <string name="for_you">Dla Ciebie</string>
     <string name="full">Pełne</string>
     <string name="full_card">Pełna karta</string>
@@ -289,6 +295,7 @@
     <string name="pref_header_audio">Dźwięk</string>
     <string name="pref_header_blacklist">Lista ignorowanych</string>
     <string name="pref_header_controls">Przyciski kontrolne</string>
+    <string name="pref_header_forced_scan">Wymuś skanowanie folderów</string>
     <string name="pref_header_general">Motyw</string>
     <string name="pref_header_images">Grafiki</string>
     <string name="pref_header_library">Biblioteka</string>
@@ -316,6 +323,7 @@
     <string name="pref_summary_expand_now_playing_panel">Kliknięcie powiadomienia pokaże odtwarzacz zamiast ekranu głównego</string>
     <string name="pref_summary_extra_controls">Dodaj dodatkowe przyciski do miniodtwarzacza</string>
     <string name="pref_summary_extra_song_info">Pokaż dodatkowe informacje o utworze, takie jak format pliku, próbkowanie i jakość</string>
+    <string name="pref_summary_forced_scan">Utwory z tych folderów są widoczne, nawet jeśli folder zawiera plik .nomedia.</string>
     <string name="pref_summary_home_banner">Pokaż lub ukryj baner ekranu głównego</string>
     <string name="pref_summary_ignore_media_store_artwork">Może zwiększyć jakość okładki albumu, ale powoduje spowolnienie ładowania obrazu. Włącz tę opcję tylko jeśli masz problemy z okładkami o niskiej rozdzielczości.</string>
     <string name="pref_summary_library_categories">Dostosuj widoczność i kolejność kategorii bibliotek.</string>
@@ -386,6 +394,7 @@
     <string name="remove_action">Usuń</string>
     <string name="remove_cover">Usuń okładkę</string>
     <string name="remove_from_blacklist">Usuń z listy ignorowanych</string>
+    <string name="remove_from_forced_scan">Zatrzymaj wymuszone skanowanie</string>
     <string name="remove_image">Usuń obraz</string>
     <string name="remove_song_from_playlist_title">Usuń utwór z playlisty</string>
     <string name="remove_song_x_from_playlist"><![CDATA[Usunąć utwór <b>%1$s</b> z playlisty?]]></string>

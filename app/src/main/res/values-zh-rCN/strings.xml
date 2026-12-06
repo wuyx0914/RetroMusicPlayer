@@ -138,6 +138,7 @@
     <string name="dialog_title_set_ringtone">设为铃声</string>
     <string name="disc_hint">盘片编号</string>
     <string name="do_you_want_to_clear_the_blacklist">您想清空黑名单吗？</string>
+    <string name="do_you_want_to_remove_from_forced_scan"><![CDATA[确定停止显示 <b>%1$s</b> 中的歌曲吗？]]></string>
     <string name="do_you_want_to_remove_from_the_blacklist"><![CDATA[确定从黑名单中移除 <b>%1$s</b> 吗？]]></string>
     <string name="donate">捐赠</string>
     <string name="donate_summary">如果您认为此应用还不错，请捐赠支持我们</string>
@@ -160,6 +161,11 @@
     <string name="flat">扁平</string>
     <string name="folders">文件夹</string>
     <string name="follow_system">跟随系统</string>
+    <string name="forced_scan_empty">尚未添加文件夹。点按“添加”选择一个。</string>
+    <string name="forced_scan_grant_failed">无法获取该文件夹的访问权限</string>
+    <string name="forced_scan_read_only">只读</string>
+    <string name="forced_scan_unavailable">强制扫描文件夹中的歌曲不支持此操作</string>
+    <string name="forced_scan_write_failed">标签写入失败。请在“强制扫描文件夹”中移除该文件夹后重新添加。</string>
     <string name="for_you">推荐</string>
     <string name="full">全屏</string>
     <string name="full_card">填充卡片</string>
@@ -283,6 +289,7 @@
     <string name="pref_header_audio">音频</string>
     <string name="pref_header_blacklist">黑名单</string>
     <string name="pref_header_controls">控件</string>
+    <string name="pref_header_forced_scan">强制扫描文件夹</string>
     <string name="pref_header_general">主题</string>
     <string name="pref_header_images">图片</string>
     <string name="pref_header_library">媒体库</string>
@@ -311,6 +318,7 @@
     <string name="pref_summary_expand_now_playing_panel">点击通知将显示正在播放页，而不是主页</string>
     <string name="pref_summary_extra_controls">给播放栏添加额外控件</string>
     <string name="pref_summary_extra_song_info">显示额外的歌曲信息，例如文件格式、比特率和频率</string>
+    <string name="pref_summary_forced_scan">即使文件夹中含有 .nomedia 文件，也会显示其中的歌曲。</string>
     <string name="pref_summary_home_banner">是否显示主页横幅</string>
     <string name="pref_summary_ignore_media_store_artwork">可以提高封面质量，但加载时间较慢。请仅在图片分辨率过低时开启。</string>
     <string name="pref_summary_library_categories">配置媒体库的可见性和顺序</string>
@@ -381,6 +389,7 @@
     <string name="remove_action">移除</string>
     <string name="remove_cover">移除封面</string>
     <string name="remove_from_blacklist">从黑名单中移除</string>
+    <string name="remove_from_forced_scan">停止强制扫描</string>
     <string name="remove_image">移除图像</string>
     <string name="remove_song_from_playlist_title">从播放列表中删除歌曲</string>
     <string name="remove_song_x_from_playlist"><![CDATA[是否从播放列表中删除歌曲 <b>%1$s</b>？]]></string>

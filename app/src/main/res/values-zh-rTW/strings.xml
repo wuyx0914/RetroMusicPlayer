@@ -138,6 +138,7 @@
     <string name="dialog_title_set_ringtone">設定鈴聲</string>
     <string name="disc_hint">光碟編號</string>
     <string name="do_you_want_to_clear_the_blacklist">確定要清除黑名單嗎？</string>
+    <string name="do_you_want_to_remove_from_forced_scan"><![CDATA[要停止顯示 <b>%1$s</b> 中的歌曲嗎？]]></string>
     <string name="do_you_want_to_remove_from_the_blacklist"><![CDATA[確定要將 <b>%1$s</b> 從黑名單移除嗎？]]></string>
     <string name="donate">捐助</string>
     <string name="donate_summary">若您認為我的努力值得回報，歡迎您以金錢鼓勵我的付出</string>
@@ -160,6 +161,11 @@
     <string name="flat">方角風</string>
     <string name="folders">資料夾</string>
     <string name="follow_system">系統預設</string>
+    <string name="forced_scan_empty">尚未新增資料夾。輕觸「新增」以選擇一個。</string>
+    <string name="forced_scan_grant_failed">無法取得該資料夾的存取權限</string>
+    <string name="forced_scan_read_only">唯讀</string>
+    <string name="forced_scan_unavailable">強制掃描資料夾中的歌曲無法使用此功能</string>
+    <string name="forced_scan_write_failed">無法寫入標籤。請在「強制掃描資料夾」中移除該資料夾，再重新新增。</string>
     <string name="for_you">為您推薦</string>
     <string name="full">全景風</string>
     <string name="full_card">全景卡牌風</string>
@@ -283,6 +289,7 @@
     <string name="pref_header_audio">音訊</string>
     <string name="pref_header_blacklist">黑名單</string>
     <string name="pref_header_controls">控制</string>
+    <string name="pref_header_forced_scan">強制掃描資料夾</string>
     <string name="pref_header_general">主題</string>
     <string name="pref_header_images">圖片</string>
     <string name="pref_header_library">音樂庫</string>
@@ -310,6 +317,7 @@
     <string name="pref_summary_expand_now_playing_panel">按兩下通知欄以顯示現正播放畫面，而非首頁</string>
     <string name="pref_summary_extra_controls">於迷你播放列顯示更多控制鍵</string>
     <string name="pref_summary_extra_song_info">顯示更多歌曲資訊，例如檔案格式、位元速率、頻率</string>
+    <string name="pref_summary_forced_scan">即使資料夾含有 .nomedia 檔案，其中的歌曲仍會顯示。</string>
     <string name="pref_summary_home_banner">顯示或隱藏首頁橫幅</string>
     <string name="pref_summary_ignore_media_store_artwork">可提升專輯封面的成像品質，但會造成較長的讀取時間。建議只有在低畫質專輯封面發生問題時再啟用此選項</string>
     <string name="pref_summary_library_categories">調整音樂庫類別的顯示和排序。</string>
@@ -380,6 +388,7 @@
     <string name="remove_action">移除</string>
     <string name="remove_cover">移除封面</string>
     <string name="remove_from_blacklist">從黑名單移除</string>
+    <string name="remove_from_forced_scan">停止強制掃描</string>
     <string name="remove_image">移除圖片</string>
     <string name="remove_song_from_playlist_title">從播放清單移除歌曲</string>
     <string name="remove_song_x_from_playlist"><![CDATA[確定要將歌曲 <b>%1$s</b> 從播放清單移除嗎？]]></string>

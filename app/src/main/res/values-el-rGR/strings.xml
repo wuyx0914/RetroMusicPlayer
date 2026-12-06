@@ -140,6 +140,7 @@
     <string name="dialog_title_set_ringtone">Ορισμός ήχου κλήσης</string>
     <string name="disc_hint">Αριθμός δίσκου</string>
     <string name="do_you_want_to_clear_the_blacklist">Εκκαθάριση μαύρης λίστας;</string>
+    <string name="do_you_want_to_remove_from_forced_scan"><![CDATA[Θέλετε να σταματήσετε την εμφάνιση τραγουδιών από <b>%1$s</b>;]]></string>
     <string name="do_you_want_to_remove_from_the_blacklist"><![CDATA[Αφαίρεση <b>%1$s</b> από τη μαύρη λίστα;]]></string>
     <string name="donate">Δωρεά</string>
     <string name="donate_summary">Αν σου άρεσε η εφαρμογή μπορείς να δωρίσεις εδώ. </string>
@@ -162,6 +163,11 @@
     <string name="flat">Επίπεδο</string>
     <string name="folders">Φάκελοι</string>
     <string name="follow_system">Βάση του συστήματος</string>
+    <string name="forced_scan_empty">Δεν έχουν προστεθεί φάκελοι. Πατήστε Προσθήκη για να επιλέξετε έναν.</string>
+    <string name="forced_scan_grant_failed">Αποτυχία πρόσβασης σε αυτόν τον φάκελο</string>
+    <string name="forced_scan_read_only">Μόνο ανάγνωση</string>
+    <string name="forced_scan_unavailable">Μη διαθέσιμο για τραγούδια από φακέλους με υποχρεωτική σάρωση</string>
+    <string name="forced_scan_write_failed">Δεν ήταν δυνατή η εγγραφή των ετικετών. Αφαιρέστε τον φάκελο από την «Υποχρεωτική σάρωση φακέλων» και προσθέστε τον ξανά.</string>
     <string name="for_you">Για εσένα</string>
     <string name="full">Πλήρες</string>
     <string name="full_card">Πλήρης κάρτα</string>
@@ -285,6 +291,7 @@
     <string name="pref_header_audio">Ήχος</string>
     <string name="pref_header_blacklist">Μαύρη λίστα</string>
     <string name="pref_header_controls">Στοιχεία ελέγχου</string>
+    <string name="pref_header_forced_scan">Υποχρεωτική σάρωση φακέλων</string>
     <string name="pref_header_general">Θέμα</string>
     <string name="pref_header_images">Εικόνες</string>
     <string name="pref_header_library">Βιβλιοθήκη</string>
@@ -312,6 +319,7 @@
     <string name="pref_summary_expand_now_playing_panel">Κάνοντας κλικ στην ειδοποίηση θα εμφανίζεται η οθόνη αναπαραγωγής αντί της αρχικής οθόνης</string>
     <string name="pref_summary_extra_controls">Προσθήκη επιπλέον ελέγχων για τον μίνι αναπαραγωγέα</string>
     <string name="pref_summary_extra_song_info">Εμφάνιση επιπλέον πληροφοριών τραγουδιού, όπως μορφή αρχείου, ρυθμό μετάδοσης δεδομένων και συχνότητα</string>
+    <string name="pref_summary_forced_scan">Τα τραγούδια σε αυτούς τους φακέλους εμφανίζονται ακόμα κι αν ο φάκελος περιέχει αρχείο .nomedia.</string>
     <string name="pref_summary_home_banner">Προβολή ή απόκρυψη πανό αρχικής οθόνης</string>
     <string name="pref_summary_ignore_media_store_artwork">Μπορεί να αυξήσει την ποιότητα των εξώφυλλων άλμπουμ, αλλά προκαλεί αργή φόρτωση εικόνων. Ενεργοποιήστε αυτή την επιλογή μόνο εάν αντιμετωπίζετε προβλήματα με εξώφυλλα χαμηλής ανάλυσης</string>
     <string name="pref_summary_library_categories">Ρυθμίστε την ορατότητα και τη σειρά των κατηγοριών βιβλιοθήκης.</string>
@@ -382,6 +390,7 @@
     <string name="remove_action">Αφαίρεση</string>
     <string name="remove_cover">Αφαίρεση εξώφυλλου</string>
     <string name="remove_from_blacklist">Αφαίρεση από τη μαύρη λίστα</string>
+    <string name="remove_from_forced_scan">Διακοπή υποχρεωτικής σάρωσης</string>
     <string name="remove_image">Αφαίρεση εικόνας</string>
     <string name="remove_song_from_playlist_title">Αφαίρεση του κομματιού από τη λίστα αναπαραγωγής</string>
     <string name="remove_song_x_from_playlist"><![CDATA[Αφαίρεση του κομματιού <b>%1$s</b> από τη λίστα αναπαραγωγής;]]></string>

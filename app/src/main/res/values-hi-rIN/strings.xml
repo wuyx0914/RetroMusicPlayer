@@ -140,6 +140,7 @@
     <string name="dialog_title_set_ringtone">रिंगटोन सेट करें</string>
     <string name="disc_hint">डिस्क संख्या</string>
     <string name="do_you_want_to_clear_the_blacklist">क्या आप ब्लैक्लिस्ट साफ़ करना चाहते हैं?</string>
+    <string name="do_you_want_to_remove_from_forced_scan"><![CDATA[क्या आप <b>%1$s</b> के गाने दिखाना बंद करना चाहते हैं?]]></string>
     <string name="do_you_want_to_remove_from_the_blacklist"><![CDATA[क्या आप <b>%1$s</b> को ब्लैक्लिस्ट से हटाना चाहते हैं?]]></string>
     <string name="donate">दान करें</string>
     <string name="donate_summary">यदि आपको लगता है कि मैं अपने काम के लिए भुगतान पाने का हकदार हूं, तो आप यहां कुछ पैसे दे सकते हैं।</string>
@@ -162,6 +163,11 @@
     <string name="flat">सपाट</string>
     <string name="folders">फ़ोल्डर्स</string>
     <string name="follow_system">फॉलो सिस्टम</string>
+    <string name="forced_scan_empty">कोई फ़ोल्डर नहीं जोड़ा गया। कोई फ़ोल्डर चुनने के लिए जोड़ें पर टैप करें।</string>
+    <string name="forced_scan_grant_failed">उस फ़ोल्डर तक पहुँच नहीं मिल सकी</string>
+    <string name="forced_scan_read_only">केवल पढ़ने के लिए</string>
+    <string name="forced_scan_unavailable">मजबूरन स्कैन किए गए फ़ोल्डर के गानों के लिए उपलब्ध नहीं</string>
+    <string name="forced_scan_write_failed">टैग लिखे नहीं जा सके। फ़ोल्डर को «फ़ोल्डर मजबूरन स्कैन करें» से हटाकर दोबारा जोड़ें।</string>
     <string name="for_you">आपके लिए</string>
     <string name="full">पूर्ण</string>
     <string name="full_card">पूरा कार्ड</string>
@@ -285,6 +291,7 @@
     <string name="pref_header_audio">ऑडियो</string>
     <string name="pref_header_blacklist">ब्लैकलिस्ट</string>
     <string name="pref_header_controls">नियंत्रण</string>
+    <string name="pref_header_forced_scan">फ़ोल्डर मजबूरन स्कैन करें</string>
     <string name="pref_header_general">थीम</string>
     <string name="pref_header_images">चित्र</string>
     <string name="pref_header_library">लाइब्रेरी</string>
@@ -312,6 +319,7 @@
     <string name="pref_summary_expand_now_playing_panel">नोटिफिकेशन पर क्लिक करने पर होम स्क्रीन की जगह \"नाउ प्लेइंग\" स्क्रीन दिखाई देगी</string>
     <string name="pref_summary_extra_controls">मिनी प्लेयर के लिए अतिरिक्त नियंत्रण जोड़ें</string>
     <string name="pref_summary_extra_song_info">अतिरिक्त जानकारी दिखाएँ, जैसे फ़ाइल स्वरूप, बिटरेट और आवृत्ति</string>
+    <string name="pref_summary_forced_scan">फ़ोल्डर में .nomedia फ़ाइल होने पर भी इन फ़ोल्डर के गाने दिखाए जाते हैं।</string>
     <string name="pref_summary_home_banner">होम बैनर दिखाएँ या छिपाएँ</string>
     <string name="pref_summary_ignore_media_store_artwork">एल्बम कवर गुणवत्ता को बढ़ा सकता है, लेकिन छवि लोडिंग समय को धीमा कर देता है। इसे केवल तभी सक्षम करें जब आपको कम रिज़ॉल्यूशन वाली कलाकृति में समस्या हो</string>
     <string name="pref_summary_library_categories">लाइब्रेरी श्रेणियों की दृश्यता और क्रम कॉन्फ़िगर करें।</string>
@@ -382,6 +390,7 @@
     <string name="remove_action">हटाएँ</string>
     <string name="remove_cover">कवर हटा दें</string>
     <string name="remove_from_blacklist">ब्लैकलिस्ट से हटाएँ</string>
+    <string name="remove_from_forced_scan">मजबूरन स्कैन करना बंद करें</string>
     <string name="remove_image">तस्वीर हटाएँ</string>
     <string name="remove_song_from_playlist_title">प्लेलिस्ट से गाना हटाएँ</string>
     <string name="remove_song_x_from_playlist"><![CDATA[प्लेलिस्ट से गाना <b>%1$s</b> हटाएं?]]></string>

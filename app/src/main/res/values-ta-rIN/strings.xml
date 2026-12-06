@@ -140,6 +140,7 @@
     <string name="dialog_title_set_ringtone">அலைபேசி ஒலியாக அமை</string>
     <string name="disc_hint">பெட்டியின் எண்</string>
     <string name="do_you_want_to_clear_the_blacklist">தடுப்புப் பட்டியலை நீக்க வேண்டுமா?</string>
+    <string name="do_you_want_to_remove_from_forced_scan"><![CDATA[<b>%1$s</b> பாடல்களைக் காட்டுவதை நிறுத்த விரும்புகிறீர்களா?]]></string>
     <string name="do_you_want_to_remove_from_the_blacklist"><![CDATA[<b>%1$s</b>ஐ தடுப்புப் பட்டியலிருந்து நீக்க வேண்டுமா?]]></string>
     <string name="donate">நன்கொடை செய்க</string>
     <string name="donate_summary">எங்கள் உழைப்பு பிடித்திருந்ததால், சிறிதளவு பணம் அளித்த ஆதரிக்கலாம்</string>
@@ -162,6 +163,11 @@
     <string name="flat">தட்டையான</string>
     <string name="folders">கோப்புறைகள்</string>
     <string name="follow_system">சாதனத்தின் அமைப்பை பின்பற்றவும்</string>
+    <string name="forced_scan_empty">கோப்புறைகள் எதுவும் சேர்க்கப்படவில்லை. ஒன்றைத் தேர்ந்தெடுக்கச் சேர் என்பதைத் தட்டவும்.</string>
+    <string name="forced_scan_grant_failed">அந்தக் கோப்புறையை அணுக முடியவில்லை</string>
+    <string name="forced_scan_read_only">படிக்க மட்டும்</string>
+    <string name="forced_scan_unavailable">கட்டாய ஸ்கேன் செய்யப்பட்ட கோப்புறைகளின் பாடல்களுக்குக் கிடைக்காது</string>
+    <string name="forced_scan_write_failed">குறிச்சொற்களை எழுத முடியவில்லை. „கோப்புறைகளைக் கட்டாய ஸ்கேன் செய்“ இலிருந்து கோப்புறையை நீக்கி மீண்டும் சேர்க்கவும்.</string>
     <string name="for_you">தங்களுக்காக</string>
     <string name="full">முழு</string>
     <string name="full_card">முழு அட்டை</string>
@@ -285,6 +291,7 @@
     <string name="pref_header_audio">Audio</string>
     <string name="pref_header_blacklist">தேவையானவை</string>
     <string name="pref_header_controls">Controls</string>
+    <string name="pref_header_forced_scan">கோப்புறைகளைக் கட்டாய ஸ்கேன் செய்</string>
     <string name="pref_header_general">Theme</string>
     <string name="pref_header_images">Images</string>
     <string name="pref_header_library">Library</string>
@@ -312,6 +319,7 @@
     <string name="pref_summary_expand_now_playing_panel">Clicking on the notification will show now playing screen instead of the home screen</string>
     <string name="pref_summary_extra_controls">Add extra controls for mini player</string>
     <string name="pref_summary_extra_song_info">Show extra Song information, such as file format, bitrate and frequency</string>
+    <string name="pref_summary_forced_scan">கோப்புறையில் .nomedia கோப்பு இருந்தாலும் இந்தக் கோப்புறைகளில் உள்ள பாடல்கள் காட்டப்படும்.</string>
     <string name="pref_summary_home_banner">Show or hide the home banner</string>
     <string name="pref_summary_ignore_media_store_artwork">Can increase the album cover quality, but causes slower image loading times. Only enable this if you have problems with low resolution artworks</string>
     <string name="pref_summary_library_categories">Configure visibility and order of library categories.</string>
@@ -382,6 +390,7 @@
     <string name="remove_action">Remove</string>
     <string name="remove_cover">Remove cover</string>
     <string name="remove_from_blacklist">Remove from blacklist</string>
+    <string name="remove_from_forced_scan">கட்டாய ஸ்கேனை நிறுத்து</string>
     <string name="remove_image">Remove Image</string>
     <string name="remove_song_from_playlist_title">Remove song from playlist</string>
     <string name="remove_song_x_from_playlist"><![CDATA[Remove the song <b>%1$s</b> from the playlist?]]></string>

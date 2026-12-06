@@ -144,6 +144,7 @@
     <string name="dialog_title_set_ringtone">Выбрать мелодию звонка</string>
     <string name="disc_hint">Номер диска</string>
     <string name="do_you_want_to_clear_the_blacklist">Очистить чёрный список?</string>
+    <string name="do_you_want_to_remove_from_forced_scan"><![CDATA[Прекратить показ песен из <b>%1$s</b>?]]></string>
     <string name="do_you_want_to_remove_from_the_blacklist"><![CDATA[Удалить <b>%1$s</b> из чёрного списка?]]></string>
     <string name="donate">Пожертвовать</string>
     <string name="donate_summary">Если вы считаете, что я заслуживаю награды за свой труд, можете отправить мне определённую сумму</string>
@@ -166,6 +167,11 @@
     <string name="flat">Плоское</string>
     <string name="folders">Папки</string>
     <string name="follow_system">Системное</string>
+    <string name="forced_scan_empty">Папки не добавлены. Нажмите «Добавить», чтобы выбрать папку.</string>
+    <string name="forced_scan_grant_failed">Не удалось получить доступ к этой папке</string>
+    <string name="forced_scan_read_only">Только чтение</string>
+    <string name="forced_scan_unavailable">Недоступно для песен из папок с принудительным сканированием</string>
+    <string name="forced_scan_write_failed">Не удалось записать теги. Удалите папку из «Принудительное сканирование папок» и добавьте её снова.</string>
     <string name="for_you">Для вас</string>
     <string name="full">Заполнение</string>
     <string name="full_card">Заполненная карточка</string>
@@ -289,6 +295,7 @@
     <string name="pref_header_audio">Звук</string>
     <string name="pref_header_blacklist">Чёрный список</string>
     <string name="pref_header_controls">Управление</string>
+    <string name="pref_header_forced_scan">Принудительное сканирование папок</string>
     <string name="pref_header_general">Оформление</string>
     <string name="pref_header_images">Изображения</string>
     <string name="pref_header_library">Библиотека</string>
@@ -316,6 +323,7 @@
     <string name="pref_summary_expand_now_playing_panel">Нажатие на уведомление будет показывать экран воспроизведения вместо домашнего экрана</string>
     <string name="pref_summary_extra_controls">Добавить дополнительные элементы управления для мини-плеера</string>
     <string name="pref_summary_extra_song_info">Показывать дополнительную информацию о треке, такую как расширение файла, битрейт и частота</string>
+    <string name="pref_summary_forced_scan">Песни в этих папках отображаются, даже если папка содержит файл .nomedia.</string>
     <string name="pref_summary_home_banner">Показывать шапку в разделе \"Для вас\"</string>
     <string name="pref_summary_ignore_media_store_artwork">Может повысить качество обложки альбома, но привести к более медленной загрузке изображения. Включайте это только в том случае, если у вас есть проблемы с обложками низкого разрешения</string>
     <string name="pref_summary_library_categories">Настроить вид и порядок вкладок в библиотеке.</string>
@@ -386,6 +394,7 @@
     <string name="remove_action">Удалить</string>
     <string name="remove_cover">Удалить обложку</string>
     <string name="remove_from_blacklist">Удалить из чёрного списка</string>
+    <string name="remove_from_forced_scan">Остановить принудительное сканирование</string>
     <string name="remove_image">Удалить Изображение</string>
     <string name="remove_song_from_playlist_title">Удалить трек из плейлиста</string>
     <string name="remove_song_x_from_playlist"><![CDATA[Удалить трек <b>%1$s</b> из плейлиста?]]></string>

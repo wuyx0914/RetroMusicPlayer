@@ -140,6 +140,7 @@
     <string name="dialog_title_set_ringtone">ରିଙ୍ଗଟୋନ୍ ସେଟ୍ କରନ୍ତୁ</string>
     <string name="disc_hint">ଡିସ୍କ ସଂଖ୍ୟା</string>
     <string name="do_you_want_to_clear_the_blacklist">ଆପଣ ବ୍ଲାକଲିଷ୍ଟ୍ ସଫା କରିବାକୁ ଚାହୁଁଛନ୍ତି କି?</string>
+    <string name="do_you_want_to_remove_from_forced_scan"><![CDATA[ଆପଣ <b>%1$s</b> ର ଗୀତ ଦେଖାଇବା ବନ୍ଦ କରିବାକୁ ଚାହୁଁଛନ୍ତି କି?]]></string>
     <string name="do_you_want_to_remove_from_the_blacklist"><![CDATA[ଆପଣ <b>%1$s</b>କୁ ବ୍ଲାକଲିଷ୍ଟ୍‌ରୁ ଅପସାରଣ କରିବାକୁ ଚାହୁଁଛନ୍ତି କି?]]></string>
     <string name="donate">ଦାନ କରନ୍ତୁ</string>
     <string name="donate_summary">ଯଦି ଆପଣ ଭାବୁଛନ୍ତି ମୁଁ ମୋ କାମ ପାଇଁ ପାରିଶ୍ରମିକ ପାଇବାକୁ ଯୋଗ୍ୟ, ତେବେ ଆପଣ ଏଠାରେ କିଛି ଅର୍ଥ ଦାନ କରିପାରିବେ</string>
@@ -162,6 +163,11 @@
     <string name="flat">ଫ୍ଲାଟ୍</string>
     <string name="folders">ଫୋଲ୍ଡର୍‌ଗୁଡ଼ିକ</string>
     <string name="follow_system">ସିଷ୍ଟମ୍ ଅନୁସରଣ କରନ୍ତୁ</string>
+    <string name="forced_scan_empty">କୌଣସି ଫୋଲ୍ଡର ଯୋଡ଼ାଯାଇନାହିଁ। ଗୋଟିଏ ବାଛିବା ପାଇଁ ଯୋଡ଼ନ୍ତୁ ଉପରେ ଟ୍ୟାପ୍ କରନ୍ତୁ।</string>
+    <string name="forced_scan_grant_failed">ସେହି ଫୋଲ୍ଡରକୁ ପ୍ରବେଶ କରିବାକୁ ମିଳିଲା ନାହିଁ</string>
+    <string name="forced_scan_read_only">କେବଳ ପଢ଼ିବା ପାଇଁ</string>
+    <string name="forced_scan_unavailable">ବାଧ୍ୟତାମୂଳକ ସ୍କାନ୍ ହୋଇଥିବା ଫୋଲ୍ଡରର ଗୀତ ପାଇଁ ଉପଲବ୍ଧ ନୁହେଁ</string>
+    <string name="forced_scan_write_failed">ଟ୍ୟାଗ୍‌ଗୁଡ଼ିକୁ ଲେଖିହେଲା ନାହିଁ। ଫୋଲ୍ଡରକୁ “ଫୋଲ୍ଡରଗୁଡ଼ିକୁ ବାଧ୍ୟତାମୂଳକ ସ୍କାନ୍ କରନ୍ତୁ” ରୁ ହଟାଇ ପୁଣିଥରେ ଯୋଡ଼ନ୍ତୁ।</string>
     <string name="for_you">ଆପଣଙ୍କ ପାଇଁ</string>
     <string name="full">ସମ୍ପୂର୍ଣ୍ଣ</string>
     <string name="full_card">ସମ୍ପୂର୍ଣ୍ଣ କାର୍ଡ</string>
@@ -285,6 +291,7 @@
     <string name="pref_header_audio">ଅଡିଓ</string>
     <string name="pref_header_blacklist">ବ୍ଲାକଲିଷ୍ଟ</string>
     <string name="pref_header_controls">ନିୟନ୍ତ୍ରଣ</string>
+    <string name="pref_header_forced_scan">ଫୋଲ୍ଡରଗୁଡ଼ିକୁ ବାଧ୍ୟତାମୂଳକ ସ୍କାନ୍ କରନ୍ତୁ</string>
     <string name="pref_header_general">ଥିମ୍</string>
     <string name="pref_header_images">ଛବି</string>
     <string name="pref_header_library">ଲାଇବ୍ରେରୀ</string>
@@ -312,6 +319,7 @@
     <string name="pref_summary_expand_now_playing_panel">ବିଜ୍ଞପ୍ତି ଉପରେ କ୍ଲିକ୍ କଲେ ହୋମ୍ ସ୍କ୍ରିନ୍ ବଦଳରେ ବର୍ତ୍ତମାନ ଚାଲୁଥିବା ସ୍କ୍ରିନ୍ ଦେଖାଇବ</string>
     <string name="pref_summary_extra_controls">ମିନି ପ୍ଲେୟାର୍ ପାଇଁ ଅତିରିକ୍ତ ନିୟନ୍ତ୍ରଣ ଯୋଡନ୍ତୁ</string>
     <string name="pref_summary_extra_song_info">ଅତିରିକ୍ତ ଗୀତ ସୂଚନା ଦେଖାନ୍ତୁ, ଯେପରିକି ଫାଇଲ୍ ଫର୍ମାଟ୍, ବିଟ୍‌ରେଟ୍ ଏବଂ ଫ୍ରିକ୍ୱେନ୍ସି</string>
+    <string name="pref_summary_forced_scan">ଫୋଲ୍ଡରରେ .nomedia ଫାଇଲ ଥିଲେ ମଧ୍ୟ ଏହି ଫୋଲ୍ଡରଗୁଡ଼ିକର ଗୀତଗୁଡ଼ିକ ଦେଖାଯାଉଥାଏ।</string>
     <string name="pref_summary_home_banner">ହୋମ୍ ବ୍ୟାନର୍ ଦେଖାନ୍ତୁ କିମ୍ବା ଲୁଚାନ୍ତୁ</string>
     <string name="pref_summary_ignore_media_store_artwork">ଆଲବମ୍ କଭରର ଗୁଣବତ୍ତା ବଢ଼ାଇପାରେ, କିନ୍ତୁ ଛବି ଲୋଡିଂରେ ବିଳମ୍ବ କରାଏ। ଯଦି ଆପଣଙ୍କର କମ୍ ରିଜୋଲ୍ୟୁସନ୍ ଆର୍ଟୱାର୍କ ସହ ସମସ୍ୟା ଅଛି, ତେବେ କେବଳ ଏହାକୁ ସକ୍ଷମ କରନ୍ତୁ</string>
     <string name="pref_summary_library_categories">ଲାଇବ୍ରେରୀ ଶ୍ରେଣୀଗୁଡ଼ିକର ଦୃଶ୍ୟମାନତା ଏବଂ କ୍ରମ ବିନ୍ୟାସ କରନ୍ତୁ।</string>
@@ -382,6 +390,7 @@
     <string name="remove_action">ଅପସାରଣ କରନ୍ତୁ</string>
     <string name="remove_cover">କଭର ଅପସାରଣ କରନ୍ତୁ</string>
     <string name="remove_from_blacklist">ବ୍ଲାକଲିଷ୍ଟରୁ ଅପସାରଣ କରନ୍ତୁ</string>
+    <string name="remove_from_forced_scan">ବାଧ୍ୟତାମୂଳକ ସ୍କାନ୍ ବନ୍ଦ କରନ୍ତୁ</string>
     <string name="remove_image">ଛବି ଅପସାରଣ କରନ୍ତୁ</string>
     <string name="remove_song_from_playlist_title">ପ୍ଲେଲିଷ୍ଟରୁ ଗୀତ ଅପସାରଣ କରନ୍ତୁ</string>
     <string name="remove_song_x_from_playlist"><![CDATA[ପ୍ଲେଲିଷ୍ଟରୁ <b>%1$s</b> ଗୀତଟି ଅପସାରଣ କରିବେ କି?]]></string>

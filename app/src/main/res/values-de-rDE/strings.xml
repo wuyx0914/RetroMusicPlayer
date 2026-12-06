@@ -140,6 +140,7 @@
     <string name="dialog_title_set_ringtone">Klingelton festlegen</string>
     <string name="disc_hint">CD-Nummer</string>
     <string name="do_you_want_to_clear_the_blacklist">Möchtest du die Ausschlussliste leeren?</string>
+    <string name="do_you_want_to_remove_from_forced_scan"><![CDATA[Möchtest du die Anzeige von Songs aus <b>%1$s</b> beenden?]]></string>
     <string name="do_you_want_to_remove_from_the_blacklist"><![CDATA[Möchtest du <b>%1$s</b> von der Ausschlussliste entfernen?]]></string>
     <string name="donate">Spenden</string>
     <string name="donate_summary">Falls du meinst, ich habe mir etwas für meine Arbeit verdient, kannst du hier gerne ein bisschen Geld hinterlassen</string>
@@ -162,6 +163,11 @@
     <string name="flat">Flach</string>
     <string name="folders">Ordner</string>
     <string name="follow_system">System folgen</string>
+    <string name="forced_scan_empty">Keine Ordner hinzugefügt. Tippe auf Hinzufügen, um einen auszuwählen.</string>
+    <string name="forced_scan_grant_failed">Kein Zugriff auf diesen Ordner möglich</string>
+    <string name="forced_scan_read_only">Schreibgeschützt</string>
+    <string name="forced_scan_unavailable">Nicht verfügbar für Songs aus Ordnern mit erzwungenem Scan</string>
+    <string name="forced_scan_write_failed">Tags konnten nicht geschrieben werden. Entferne den Ordner aus „Ordner zwangsweise scannen“ und füge ihn erneut hinzu.</string>
     <string name="for_you">Für dich</string>
     <string name="full">Voll</string>
     <string name="full_card">Komplette Karte</string>
@@ -285,6 +291,7 @@
     <string name="pref_header_audio">Ton</string>
     <string name="pref_header_blacklist">Ausschlussliste</string>
     <string name="pref_header_controls">Steuerelemente</string>
+    <string name="pref_header_forced_scan">Ordner zwangsweise scannen</string>
     <string name="pref_header_general">Erscheinungsbild</string>
     <string name="pref_header_images">Bilder</string>
     <string name="pref_header_library">Bibliothek</string>
@@ -312,6 +319,7 @@
     <string name="pref_summary_expand_now_playing_panel">Beim Tippen auf die Benachrichtigung wird der Wiedergabe-Bildschirm statt des Willkommensbildschirms angezeigt</string>
     <string name="pref_summary_extra_controls">Zusätzliche Steuerelemente für Mini-Player hinzufügen</string>
     <string name="pref_summary_extra_song_info">Zeige zusätzliche Titel-Informationen wie Dateiformat, Bitrate und Frequenz an</string>
+    <string name="pref_summary_forced_scan">Songs in diesen Ordnern werden angezeigt, auch wenn der Ordner eine .nomedia-Datei enthält.</string>
     <string name="pref_summary_home_banner">Willkommensbildschirm-Banner anzeigen oder ausblenden</string>
     <string name="pref_summary_ignore_media_store_artwork">Kann die Qualität des Album-Covers erhöhen, aber verursacht längere Bild-Ladezeiten. Nur aktivieren, falls Probleme mit niedrig aufgelösten Bildern bestehen</string>
     <string name="pref_summary_library_categories">Konfiguriere Sichtbarkeit und Reihenfolge der Bibliothekskategorien.</string>
@@ -382,6 +390,7 @@
     <string name="remove_action">Entfernen</string>
     <string name="remove_cover">Cover entfernen</string>
     <string name="remove_from_blacklist">Von Ausschlussliste entfernen</string>
+    <string name="remove_from_forced_scan">Erzwungenes Scannen beenden</string>
     <string name="remove_image">Bild entfernen</string>
     <string name="remove_song_from_playlist_title">Titel aus Playlist entfernen</string>
     <string name="remove_song_x_from_playlist"><![CDATA[Den Titel <b>%1$s</b> aus der Playlist entfernen?]]></string>
