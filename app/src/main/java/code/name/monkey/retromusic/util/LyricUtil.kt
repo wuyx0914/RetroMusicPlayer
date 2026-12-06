@@ -14,8 +14,10 @@
 package code.name.monkey.retromusic.util
 
 import android.util.Log
+import code.name.monkey.retromusic.App
 import code.name.monkey.retromusic.model.Song
 import code.name.monkey.retromusic.model.lyrics.AbsSynchronizedLyrics
+import code.name.monkey.retromusic.repository.ForcedSongs
 import org.jaudiotagger.audio.AudioFileIO
 import org.jaudiotagger.tag.FieldKey
 import java.io.*
@@ -161,12 +163,21 @@ object LyricUtil {
         }
     }
 
-    fun getEmbeddedSyncedLyrics(data: String): String? {
-        val embeddedLyrics = try {
+    /** Embedded lyrics, synced or not. A force-scanned song is read from a cache copy. */
+    fun getEmbeddedLyrics(data: String): String? = try {
+        if (data.startsWith("content://")) {
+            ForcedSongs.withDocumentCopy(App.getContext(), data) { file ->
+                AudioFileIO.read(file).tagOrCreateDefault.getFirst(FieldKey.LYRICS)
+            }
+        } else {
             AudioFileIO.read(File(data)).tagOrCreateDefault.getFirst(FieldKey.LYRICS)
-        } catch (e: Exception) {
-            return null
         }
+    } catch (e: Exception) {
+        null
+    }
+
+    fun getEmbeddedSyncedLyrics(data: String): String? {
+        val embeddedLyrics = getEmbeddedLyrics(data) ?: return null
         return if (AbsSynchronizedLyrics.isSynchronized(embeddedLyrics)) {
             embeddedLyrics
         } else {

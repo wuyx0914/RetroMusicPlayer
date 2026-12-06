@@ -19,6 +19,7 @@ import android.app.Dialog
 import android.content.Context
 import android.media.MediaMetadataRetriever
 import android.os.Bundle
+import android.provider.DocumentsContract
 import android.text.Spanned
 import android.util.Log
 import androidx.core.os.BundleCompat
@@ -30,8 +31,11 @@ import code.name.monkey.retromusic.EXTRA_SONG
 import code.name.monkey.retromusic.R
 import code.name.monkey.retromusic.databinding.DialogFileDetailsBinding
 import code.name.monkey.retromusic.extensions.colorButtons
+import code.name.monkey.retromusic.extensions.isForceScanned
 import code.name.monkey.retromusic.extensions.materialDialog
+import code.name.monkey.retromusic.extensions.uri
 import code.name.monkey.retromusic.model.Song
+import code.name.monkey.retromusic.repository.ForcedSongs
 import code.name.monkey.retromusic.util.MusicUtil
 import org.jaudiotagger.audio.AudioFileIO
 import java.io.File
@@ -55,7 +59,10 @@ class SongDetailDialog : DialogFragment() {
 
         if (song != null) {
             val songFile = File(song.data)
-            if (songFile.exists()) {
+            if (song.isForceScanned) {
+                // There is no file path to inspect: the same details come from the document.
+                showDocumentDetails(context, binding, song)
+            } else if (songFile.exists()) {
                 binding.fileName.text =
                     makeTextWithTitle(context, R.string.label_file_name, songFile.name)
                 binding.filePath.text =
@@ -178,6 +185,76 @@ class SongDetailDialog : DialogFragment() {
         private fun makeTextWithTitle(context: Context, titleResId: Int, text: String?): Spanned {
             return ("<b>" + context.resources.getString(titleResId) + ": " + "</b>" + text)
                 .parseAsHtml()
+        }
+
+        /**
+         * Counterpart of the file block above for songs from force-scanned folders.
+         * Nothing is copied: the document's columns and MediaMetadataRetriever answer
+         * everything. Fields that cannot be determined keep their "-" placeholder.
+         */
+        private fun showDocumentDetails(
+            context: Context,
+            binding: DialogFileDetailsBinding,
+            song: Song,
+        ) {
+            fun column(name: String): String? =
+                context.contentResolver.query(song.uri, arrayOf(name), null, null, null)?.use {
+                    if (it.moveToFirst()) it.getString(0) else null
+                }
+
+            val name = column(DocumentsContract.Document.COLUMN_DISPLAY_NAME) ?: song.title
+            val size = column(DocumentsContract.Document.COLUMN_SIZE)?.toLongOrNull() ?: 0L
+            val modified =
+                column(DocumentsContract.Document.COLUMN_LAST_MODIFIED)?.toLongOrNull() ?: 0L
+            val format = name.substringAfterLast('.', "").uppercase()
+
+            binding.fileName.text = makeTextWithTitle(context, R.string.label_file_name, name)
+            binding.filePath.text = makeTextWithTitle(
+                context, R.string.label_file_path, ForcedSongs.path(song.uri) ?: song.data
+            )
+            if (modified > 0L) {
+                binding.dateModified.text = makeTextWithTitle(
+                    context, R.string.label_last_modified, MusicUtil.getDateModifiedString(modified)
+                )
+            }
+            binding.fileSize.text =
+                makeTextWithTitle(context, R.string.label_file_size, getFileSizeString(size))
+            if (format.isNotEmpty()) {
+                binding.fileFormat.text =
+                    makeTextWithTitle(context, R.string.label_file_format, format)
+            }
+
+            val retriever = MediaMetadataRetriever()
+            try {
+                retriever.setDataSource(context, song.uri)
+                val bitrate =
+                    retriever.extractMetadata(MediaMetadataRetriever.METADATA_KEY_BITRATE)
+                        ?.toIntOrNull() ?: 0
+                val sampleRate = if (VersionUtils.hasS()) {
+                    retriever.extractMetadata(MediaMetadataRetriever.METADATA_KEY_SAMPLERATE)
+                        ?.toIntOrNull() ?: 0
+                } else 0
+                binding.trackLength.text = makeTextWithTitle(
+                    context, R.string.label_track_length, MusicUtil.getReadableDurationString(song.duration)
+                )
+                if (bitrate > 0) {
+                    binding.bitrate.text = makeTextWithTitle(
+                        context, R.string.label_bit_rate, "${bitrate / 1000} kb/s"
+                    )
+                }
+                if (sampleRate > 0) {
+                    binding.samplingRate.text = makeTextWithTitle(
+                        context, R.string.label_sampling_rate, "$sampleRate Hz"
+                    )
+                }
+            } catch (e: Exception) {
+                Log.e(TAG, "error while reading the song document", e)
+                binding.trackLength.text = makeTextWithTitle(
+                    context, R.string.label_track_length, MusicUtil.getReadableDurationString(song.duration)
+                )
+            } finally {
+                retriever.release()
+            }
         }
 
         private fun getFileSizeString(sizeInBytes: Long): String {

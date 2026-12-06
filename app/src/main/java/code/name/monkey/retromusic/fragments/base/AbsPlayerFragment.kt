@@ -16,13 +16,11 @@ package code.name.monkey.retromusic.fragments.base
 
 import android.annotation.SuppressLint
 import android.app.Activity
-import android.content.ContentUris
 import android.content.Context
 import android.content.Intent
 import android.graphics.drawable.AnimatedVectorDrawable
 import android.media.MediaMetadataRetriever
 import android.os.Bundle
-import android.provider.MediaStore
 import android.view.GestureDetector
 import android.view.MenuItem
 import android.view.MotionEvent
@@ -56,8 +54,10 @@ import code.name.monkey.retromusic.dialogs.SongShareDialog
 import code.name.monkey.retromusic.extensions.currentFragment
 import code.name.monkey.retromusic.extensions.getTintedDrawable
 import code.name.monkey.retromusic.extensions.hide
+import code.name.monkey.retromusic.extensions.isForceScanned
 import code.name.monkey.retromusic.extensions.keepScreenOn
 import code.name.monkey.retromusic.extensions.showToast
+import code.name.monkey.retromusic.extensions.uri
 import code.name.monkey.retromusic.extensions.whichFragment
 import code.name.monkey.retromusic.fragments.LibraryViewModel
 import code.name.monkey.retromusic.fragments.NowPlayingScreen
@@ -132,7 +132,11 @@ abstract class AbsPlayerFragment(@LayoutRes layout: Int) : AbsMusicServiceFragme
             }
 
             R.id.action_delete_from_device -> {
-                DeleteSongsDialog.create(song).show(childFragmentManager, "DELETE_SONGS")
+                if (song.isForceScanned) {
+                    requireContext().showToast(R.string.forced_scan_unavailable)
+                } else {
+                    DeleteSongsDialog.create(song).show(childFragmentManager, "DELETE_SONGS")
+                }
                 return true
             }
 
@@ -225,12 +229,7 @@ abstract class AbsPlayerFragment(@LayoutRes layout: Int) : AbsMusicServiceFragme
 
             R.id.action_go_to_genre -> {
                 val retriever = MediaMetadataRetriever()
-                val trackUri =
-                    ContentUris.withAppendedId(
-                        MediaStore.Audio.Media.EXTERNAL_CONTENT_URI,
-                        song.id
-                    )
-                retriever.setDataSource(activity, trackUri)
+                retriever.setDataSource(activity, song.uri)
                 var genre: String? =
                     retriever.extractMetadata(MediaMetadataRetriever.METADATA_KEY_GENRE)
                 if (genre == null) {

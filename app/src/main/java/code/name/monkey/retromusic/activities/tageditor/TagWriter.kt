@@ -2,18 +2,22 @@ package code.name.monkey.retromusic.activities.tageditor
 
 import android.app.Activity
 import android.content.Context
+import android.content.Intent
 import android.graphics.Bitmap
 import android.media.MediaScannerConnection
-import android.os.Build
+import android.net.Uri
 import android.util.Log
-import androidx.annotation.RequiresApi
 import code.name.monkey.retromusic.R
+import code.name.monkey.retromusic.extensions.FORCED_SONG_MAX_ID
 import code.name.monkey.retromusic.extensions.showToast
 import code.name.monkey.retromusic.misc.UpdateToastMediaScannerCompletionListener
 import code.name.monkey.retromusic.model.AudioTagInfo
+import code.name.monkey.retromusic.repository.ForcedSongs
+import code.name.monkey.retromusic.service.MusicService.Companion.MEDIA_STORE_CHANGED
 import code.name.monkey.retromusic.util.MusicUtil.createAlbumArtFile
 import code.name.monkey.retromusic.util.MusicUtil.deleteAlbumArt
 import code.name.monkey.retromusic.util.MusicUtil.insertAlbumArt
+import androidx.localbroadcastmanager.content.LocalBroadcastManager
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import org.jaudiotagger.audio.AudioFileIO
@@ -119,16 +123,21 @@ class TagWriter {
                         e.printStackTrace()
                     }
                 }
-                if (wroteArtwork) {
-                    insertAlbumArt(context, info.artworkInfo!!.albumId, albumArtFile!!.path)
-                } else if (deletedArtwork) {
-                    deleteAlbumArt(context, info.artworkInfo!!.albumId)
+                if (wroteArtwork || deletedArtwork) {
+                    val albumId = info.artworkInfo!!.albumId
+                    // Force-scanned albums have no MediaStore row to hold artwork.
+                    if (albumId > FORCED_SONG_MAX_ID) {
+                        if (wroteArtwork) {
+                            insertAlbumArt(context, albumId, albumArtFile!!.path)
+                        } else {
+                            deleteAlbumArt(context, albumId)
+                        }
+                    }
                 }
                 scan(context, info.filePaths)
             }
         }
 
-        @RequiresApi(Build.VERSION_CODES.R)
         suspend fun writeTagsToFilesR(context: Context, info: AudioTagInfo): List<File> =
             withContext(Dispatchers.IO) {
                 val cacheFiles = mutableListOf<File>()
@@ -155,12 +164,21 @@ class TagWriter {
                 for (filePath in info.filePaths!!) {
                     try {
                         val originFile = File(filePath)
-                        val cacheFile = File(context.cacheDir, originFile.name)
+                        // A force-scanned song is only reachable through its document URI
+                        val isDocument = filePath.startsWith("content://")
+                        val cacheFile = File(
+                            context.cacheDir,
+                            if (isDocument) ForcedSongs.cacheFileName(filePath) else originFile.name
+                        )
                         cacheFiles.add(cacheFile)
 
-                        originFile.inputStream().use { input ->
-                            cacheFile.outputStream().use { output ->
-                                input.copyTo(output)
+                        if (isDocument) {
+                            ForcedSongs.copyToCache(context, filePath, cacheFile)
+                        } else {
+                            originFile.inputStream().use { input ->
+                                cacheFile.outputStream().use { output ->
+                                    input.copyTo(output)
+                                }
                             }
                         }
 
@@ -213,12 +231,66 @@ class TagWriter {
                         e.printStackTrace()
                     }
                 }
-                if (wroteArtwork) {
-                    insertAlbumArt(context, info.artworkInfo!!.albumId, albumArtFile!!.path)
-                } else if (deletedArtwork) {
-                    deleteAlbumArt(context, info.artworkInfo!!.albumId)
+                if (wroteArtwork || deletedArtwork) {
+                    val albumId = info.artworkInfo!!.albumId
+                    // Force-scanned albums have no MediaStore row to hold artwork.
+                    if (albumId > FORCED_SONG_MAX_ID) {
+                        if (wroteArtwork) {
+                            insertAlbumArt(context, albumId, albumArtFile!!.path)
+                        } else {
+                            deleteAlbumArt(context, albumId)
+                        }
+                    }
                 }
                 cacheFiles
             }
+
+        /**
+         * Writes [info] into songs from force-scanned folders. Their documents sit
+         * on a tree the user granted, so they are edited in the cache and written
+         * straight back with no MediaStore consent step.
+         *
+         * @return false when at least one song could not be written
+         */
+        suspend fun writeTagsToDocuments(
+            context: Context,
+            uris: List<Uri>,
+            info: AudioTagInfo,
+        ): Boolean = withContext(Dispatchers.IO) {
+            val cacheFiles = try {
+                writeTagsToFilesR(context, info)
+            } catch (e: Exception) {
+                logFailure(e)
+                emptyList()
+            }
+            if (cacheFiles.size != uris.size) return@withContext false
+            var written = true
+            for (i in uris.indices) {
+                // Never write back a copy that failed to be read or edited.
+                if (cacheFiles[i].length() > 0L) {
+                    written = written && copyBack(context, uris[i], cacheFiles[i])
+                } else {
+                    written = false
+                }
+                cacheFiles[i].delete()
+            }
+            // The library listens to this and rescans the force-scanned folders.
+            LocalBroadcastManager.getInstance(context).sendBroadcast(Intent(MEDIA_STORE_CHANGED))
+            written
+        }
+
+        private fun copyBack(context: Context, uri: Uri, cacheFile: File): Boolean = try {
+            // "wt" truncates, so a smaller file never keeps trailing bytes of the old one.
+            context.contentResolver.openOutputStream(uri, "wt")?.use { output ->
+                cacheFile.inputStream().use { it.copyTo(output) }
+            } != null
+        } catch (e: Exception) {
+            logFailure(e)
+            false
+        }
+
+        // logE() logs only the message, and inside a coroutine it names the coroutine
+        // as the tag; the full trace is what a failed tag write needs.
+        private fun logFailure(e: Exception) = Log.e("TagWriter", "Writing tags failed", e)
     }
 }

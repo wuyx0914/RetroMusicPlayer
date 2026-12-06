@@ -35,8 +35,10 @@ import code.name.monkey.retromusic.R
 import code.name.monkey.retromusic.activities.tageditor.TagWriter
 import code.name.monkey.retromusic.databinding.FragmentLyricsBinding
 import code.name.monkey.retromusic.extensions.accentColor
+import code.name.monkey.retromusic.extensions.isForceScanned
 import code.name.monkey.retromusic.extensions.materialDialog
 import code.name.monkey.retromusic.extensions.openUrl
+import code.name.monkey.retromusic.extensions.showToast
 import code.name.monkey.retromusic.extensions.uri
 import code.name.monkey.retromusic.fragments.base.AbsMainActivityFragment
 import code.name.monkey.retromusic.helper.MusicPlayerRemote
@@ -44,12 +46,14 @@ import code.name.monkey.retromusic.helper.MusicProgressViewUpdateHelper
 import code.name.monkey.retromusic.lyrics.LrcView
 import code.name.monkey.retromusic.model.AudioTagInfo
 import code.name.monkey.retromusic.model.Song
+import code.name.monkey.retromusic.model.lyrics.AbsSynchronizedLyrics
 import code.name.monkey.retromusic.util.FileUtils
 import code.name.monkey.retromusic.util.LyricUtil
 import code.name.monkey.retromusic.util.UriUtil
 import com.afollestad.materialdialogs.input.input
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
-import org.jaudiotagger.audio.AudioFileIO
+import kotlinx.coroutines.withContext
 import org.jaudiotagger.tag.FieldKey
 import java.io.File
 import java.io.FileOutputStream
@@ -197,13 +201,7 @@ class LyricsFragment : AbsMainActivityFragment(R.layout.fragment_lyrics),
 
     @SuppressLint("CheckResult")
     private fun editNormalLyrics(lyrics: String? = null) {
-        val file = File(song.data)
-        val content = lyrics ?: try {
-            AudioFileIO.read(file).tagOrCreateDefault.getFirst(FieldKey.LYRICS)
-        } catch (e: Exception) {
-            e.printStackTrace()
-            ""
-        }
+        val content = lyrics ?: LyricUtil.getEmbeddedLyrics(song.data).orEmpty()
 
         val song = song
 
@@ -217,27 +215,21 @@ class LyricsFragment : AbsMainActivityFragment(R.layout.fragment_lyrics),
                 val fieldKeyValueMap = EnumMap<FieldKey, String>(FieldKey::class.java)
                 fieldKeyValueMap[FieldKey.LYRICS] = input.toString()
                 viewLifecycleOwner.lifecycleScope.launch {
-                    if (VersionUtils.hasR()) {
-                        cacheFile = TagWriter.writeTagsToFilesR(
-                            requireContext(), AudioTagInfo(
-                                listOf(song.data), fieldKeyValueMap, null
-                            )
-                        )[0]
-                        val pendingIntent =
-                            MediaStore.createWriteRequest(
-                                requireContext().contentResolver,
-                                listOf(song.uri)
-                            )
+                    val info = AudioTagInfo(listOf(song.data), fieldKeyValueMap, null)
+                    if (song.isForceScanned) {
+                        writeForceScanned(listOf(song.uri), info)
+                    } else if (VersionUtils.hasR()) {
+                        cacheFile = TagWriter.writeTagsToFilesR(requireContext(), info)[0]
+                        val pendingIntent = MediaStore.createWriteRequest(
+                            requireContext().contentResolver,
+                            listOf(song.uri)
+                        )
 
                         normalLyricsLauncher.launch(
                             IntentSenderRequest.Builder(pendingIntent).build()
                         )
                     } else {
-                        TagWriter.writeTagsToFiles(
-                            requireContext(), AudioTagInfo(
-                                listOf(song.data), fieldKeyValueMap, null
-                            )
-                        )
+                        TagWriter.writeTagsToFiles(requireContext(), info)
                     }
                 }
             }
@@ -279,10 +271,12 @@ class LyricsFragment : AbsMainActivityFragment(R.layout.fragment_lyrics),
                         val fieldKeyValueMap = EnumMap<FieldKey, String>(FieldKey::class.java)
                         fieldKeyValueMap[FieldKey.LYRICS] = input.toString()
                         viewLifecycleOwner.lifecycleScope.launch {
-                            cacheFile = TagWriter.writeTagsToFilesR(
-                                requireContext(),
-                                AudioTagInfo(listOf(song.data), fieldKeyValueMap, null)
-                            )[0]
+                            val info = AudioTagInfo(listOf(song.data), fieldKeyValueMap, null)
+                            if (song.isForceScanned) {
+                                writeForceScanned(listOf(song.uri), info)
+                                return@launch
+                            }
+                            cacheFile = TagWriter.writeTagsToFilesR(requireContext(), info)[0]
                             val pendingIntent = MediaStore.createWriteRequest(
                                 requireContext().contentResolver,
                                 listOf(song.uri)
@@ -305,22 +299,62 @@ class LyricsFragment : AbsMainActivityFragment(R.layout.fragment_lyrics),
     }
 
     private fun loadNormalLyrics() {
-        val file = File(song.data)
-        val lyrics = try {
-            AudioFileIO.read(file).tagOrCreateDefault.getFirst(FieldKey.LYRICS)
-        } catch (e: Exception) {
-            e.printStackTrace()
-            ""
-        }
+        if (readsOffMainThread) return loadEmbeddedLyrics()
+        val lyrics = LyricUtil.getEmbeddedLyrics(song.data).orEmpty()
         binding.normalLyrics.isVisible = !lyrics.isNullOrEmpty()
         binding.noLyricsFound.isVisible = lyrics.isNullOrEmpty()
         binding.normalLyrics.text = lyrics
     }
 
     /**
+     * True when the lyrics of a force-scanned song have to be read off the main
+     * thread: reading them means copying the whole song first.
+     */
+    private val readsOffMainThread: Boolean
+        get() = song.isForceScanned && LyricUtil.getSyncedLyricsFile(song) == null
+
+    /** Synced and plain lyrics come from the same copy of the song. */
+    private fun loadEmbeddedLyrics() {
+        val current = song
+        viewLifecycleOwner.lifecycleScope.launch(Dispatchers.IO) {
+            val embedded = LyricUtil.getEmbeddedLyrics(current.data)
+            withContext(Dispatchers.Main) {
+                // Another song started playing meanwhile; its own load is on the way.
+                val binding = _binding ?: return@withContext
+                if (song != current) return@withContext
+                val synced = embedded?.takeIf { AbsSynchronizedLyrics.isSynchronized(it) }
+                if (synced == null) {
+                    binding.lyricsView.isVisible = false
+                    binding.normalLyrics.isVisible = !embedded.isNullOrEmpty()
+                    binding.noLyricsFound.isVisible = embedded.isNullOrEmpty()
+                    binding.normalLyrics.text = embedded.orEmpty()
+                    lyricsType = LyricsType.NORMAL_LYRICS
+                } else {
+                    binding.normalLyrics.isVisible = false
+                    binding.noLyricsFound.isVisible = false
+                    binding.lyricsView.isVisible = true
+                    binding.lyricsView.loadLrc(synced)
+                    lyricsType = LyricsType.SYNCED_LYRICS
+                }
+            }
+        }
+    }
+
+    /** A force-scanned song sits on a granted document tree: no MediaStore consent step. */
+    private suspend fun writeForceScanned(uris: List<Uri>, info: AudioTagInfo) {
+        if (!TagWriter.writeTagsToDocuments(requireContext(), uris, info)) {
+            showToast(R.string.forced_scan_write_failed)
+        }
+    }
+
+    /**
      * @return success
      */
     private fun loadLRCLyrics(): Boolean {
+        if (readsOffMainThread) {
+            loadEmbeddedLyrics()
+            return true
+        }
         val lrcFile = LyricUtil.getSyncedLyricsFile(song)
         if (lrcFile != null) {
             binding.lyricsView.loadLrc(lrcFile)

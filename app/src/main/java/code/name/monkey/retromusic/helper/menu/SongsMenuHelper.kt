@@ -19,6 +19,8 @@ import androidx.fragment.app.FragmentActivity
 import code.name.monkey.retromusic.R
 import code.name.monkey.retromusic.dialogs.AddToPlaylistDialog
 import code.name.monkey.retromusic.dialogs.DeleteSongsDialog
+import code.name.monkey.retromusic.extensions.isForceScanned
+import code.name.monkey.retromusic.extensions.showToast
 import code.name.monkey.retromusic.helper.MusicPlayerRemote
 import code.name.monkey.retromusic.model.Song
 import code.name.monkey.retromusic.repository.RealRepository
@@ -65,8 +67,14 @@ object SongsMenuHelper : KoinComponent {
                 return true
             }
             R.id.action_delete_from_device -> {
-                DeleteSongsDialog.create(songs)
-                    .show(activity.supportFragmentManager, "DELETE_SONGS")
+                // Force-scanned songs are read through a document grant, not deleted from here.
+                val deletable = songs.filterNot { it.isForceScanned }
+                if (deletable.isEmpty()) {
+                    activity.showToast(R.string.forced_scan_unavailable)
+                } else {
+                    DeleteSongsDialog.create(deletable)
+                        .show(activity.supportFragmentManager, "DELETE_SONGS")
+                }
                 return true
             }
         }

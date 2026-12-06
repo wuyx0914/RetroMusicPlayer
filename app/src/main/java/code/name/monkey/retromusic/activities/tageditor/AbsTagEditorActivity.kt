@@ -34,6 +34,7 @@ import androidx.activity.result.IntentSenderRequest
 import androidx.activity.result.PickVisualMediaRequest
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.appcompat.app.AlertDialog
+import androidx.core.net.toUri
 import androidx.lifecycle.lifecycleScope
 import androidx.viewbinding.ViewBinding
 import code.name.monkey.appthemehelper.util.VersionUtils
@@ -44,8 +45,10 @@ import code.name.monkey.retromusic.extensions.accentColor
 import code.name.monkey.retromusic.extensions.colorButtons
 import code.name.monkey.retromusic.extensions.hideSoftKeyboard
 import code.name.monkey.retromusic.extensions.setTaskDescriptionColorAuto
+import code.name.monkey.retromusic.extensions.showToast
 import code.name.monkey.retromusic.model.ArtworkInfo
 import code.name.monkey.retromusic.model.AudioTagInfo
+import code.name.monkey.retromusic.repository.ForcedSongs
 import code.name.monkey.retromusic.repository.Repository
 import code.name.monkey.retromusic.util.logD
 import code.name.monkey.retromusic.util.logE
@@ -74,6 +77,8 @@ abstract class AbsTagEditorActivity<VB : ViewBinding> : AbsBaseActivity() {
     private var _binding: VB? = null
     protected val binding: VB get() = _binding!!
     private var cacheFiles = listOf<File>()
+    /** Cache copy of the first force-scanned song, kept while the editor is open. */
+    private var stagedFile: File? = null
 
     abstract val bindingInflater: (LayoutInflater) -> VB
 
@@ -238,7 +243,7 @@ abstract class AbsTagEditorActivity<VB : ViewBinding> : AbsBaseActivity() {
         saveFab = findViewById(R.id.saveTags)
         getIntentExtras()
 
-        songPaths = getSongPaths()
+        songPaths = stageFirstDocument(getSongPaths())
         logD(songPaths?.size)
         if (songPaths!!.isEmpty()) {
             finish()
@@ -298,6 +303,26 @@ abstract class AbsTagEditorActivity<VB : ViewBinding> : AbsBaseActivity() {
     }
 
     protected abstract fun getSongPaths(): List<String>
+
+    /**
+     * jAudioTagger only opens real files, so when the songs come from a
+     * force-scanned folder the first one, whose tags fill the form, is read from
+     * a cache copy. On save every song is written back to its document.
+     */
+    private fun stageFirstDocument(paths: List<String>): List<String> {
+        val data = paths.firstOrNull() ?: return paths
+        if (!data.startsWith("content://")) return paths
+        val copy = File(File(cacheDir, "force_scanned").apply { mkdirs() }, ForcedSongs.cacheFileName(data))
+        return try {
+            ForcedSongs.copyToCache(this, data, copy)
+            stagedFile = copy
+            listOf(copy.path) + paths.drop(1)
+        } catch (e: Exception) {
+            logE(e)
+            showToast(R.string.forced_scan_grant_failed)
+            emptyList()
+        }
+    }
 
     protected abstract fun getSongUris(): List<Uri>
 
@@ -363,6 +388,18 @@ abstract class AbsTagEditorActivity<VB : ViewBinding> : AbsBaseActivity() {
         hideFab()
         logD(fieldKeyValueMap)
         lifecycleScope.launch {
+            if (stagedFile != null) {
+                // Force-scanned songs are written straight back to their granted documents.
+                val written = TagWriter.writeTagsToDocuments(
+                    this@AbsTagEditorActivity, getSongUris(), AudioTagInfo(
+                        songPaths,
+                        fieldKeyValueMap,
+                        artworkInfo
+                    )
+                )
+                if (!written) showToast(R.string.forced_scan_write_failed)
+                return@launch
+            }
             if (VersionUtils.hasR()) {
                 cacheFiles = TagWriter.writeTagsToFilesR(
                     this@AbsTagEditorActivity, AudioTagInfo(
@@ -449,6 +486,7 @@ abstract class AbsTagEditorActivity<VB : ViewBinding> : AbsBaseActivity() {
         cacheFiles.forEach { file ->
             file.delete()
         }
+        stagedFile?.delete()
     }
 
     companion object {

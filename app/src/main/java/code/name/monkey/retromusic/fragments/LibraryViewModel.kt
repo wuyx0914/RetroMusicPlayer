@@ -20,12 +20,14 @@ import androidx.core.animation.doOnEnd
 import androidx.lifecycle.*
 import code.name.monkey.retromusic.*
 import code.name.monkey.retromusic.db.*
+import code.name.monkey.retromusic.extensions.FORCED_SONG_MAX_ID
 import code.name.monkey.retromusic.extensions.showToast
 import code.name.monkey.retromusic.fragments.ReloadType.*
 import code.name.monkey.retromusic.fragments.search.Filter
 import code.name.monkey.retromusic.helper.MusicPlayerRemote
 import code.name.monkey.retromusic.interfaces.IMusicServiceEventListener
 import code.name.monkey.retromusic.model.*
+import code.name.monkey.retromusic.repository.ForcedSongs
 import code.name.monkey.retromusic.repository.RealRepository
 import code.name.monkey.retromusic.util.DensityUtil
 import code.name.monkey.retromusic.util.PreferenceUtil
@@ -150,6 +152,9 @@ class LibraryViewModel(
         }
 
     fun forceReload(reloadType: ReloadType) = viewModelScope.launch(IO) {
+        // Reloading songs is the library's refresh gesture: pick up changes in
+        // force-scanned folders, which send no MediaStore notifications.
+        if (reloadType == ReloadType.Songs) ForcedSongs.invalidate()
         when (reloadType) {
             Songs -> fetchSongs()
             Albums -> fetchAlbums()
@@ -168,6 +173,8 @@ class LibraryViewModel(
 
     override fun onMediaStoreChanged() {
         logD("onMediaStoreChanged")
+        // A removed .nomedia makes its folder MediaStore's again; rescan to drop the duplicates.
+        ForcedSongs.invalidate()
         loadLibraryContent()
     }
 
@@ -281,7 +288,7 @@ class LibraryViewModel(
 
     private suspend fun fetchPlayCountSongs() {
         repository.playCountSongs().forEach { song ->
-            if (!File(song.data).exists() || song.id == -1L) {
+            if (!(song.id <= FORCED_SONG_MAX_ID || File(song.data).exists()) || song.id == -1L) {
                 repository.deleteSongInPlayCount(song)
             }
         }
@@ -319,7 +326,7 @@ class LibraryViewModel(
     fun observableHistorySongs(): LiveData<List<Song>> {
         viewModelScope.launch(IO) {
             repository.historySong().forEach { song ->
-                if (!File(song.data).exists() || song.id == -1L) {
+                if (!(song.id <= FORCED_SONG_MAX_ID || File(song.data).exists()) || song.id == -1L) {
                     repository.deleteSongInHistory(song.id)
                 }
             }

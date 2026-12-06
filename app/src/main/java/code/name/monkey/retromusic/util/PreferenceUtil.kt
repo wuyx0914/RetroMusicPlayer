@@ -46,6 +46,7 @@ import code.name.monkey.retromusic.ENABLE_SEARCH_PLAYLIST
 import code.name.monkey.retromusic.EXPAND_NOW_PLAYING_PANEL
 import code.name.monkey.retromusic.EXTRA_SONG_INFO
 import code.name.monkey.retromusic.FILTER_SONG
+import code.name.monkey.retromusic.FORCED_SCAN_DIRECTORIES
 import code.name.monkey.retromusic.GENERAL_THEME
 import code.name.monkey.retromusic.GENRE_SORT_ORDER
 import code.name.monkey.retromusic.HOME_ALBUM_GRID_STYLE
@@ -802,6 +803,13 @@ object PreferenceUtil {
 
     val isWhiteList: Boolean
         get() = sharedPreferences.getBoolean(WHITELIST_MUSIC, false)
+
+    /** SAF tree URIs of folders scanned even though they hold a `.nomedia` file. */
+    var forcedScanDirectories: Set<String>
+        get() = sharedPreferences.getStringSet(FORCED_SCAN_DIRECTORIES, emptySet()) ?: emptySet()
+        set(value) = sharedPreferences.edit {
+            putStringSet(FORCED_SCAN_DIRECTORIES, value)
+        }
 
     val crossFadeDuration
         get() = sharedPreferences

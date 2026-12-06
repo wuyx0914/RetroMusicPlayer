@@ -29,6 +29,7 @@ import code.name.monkey.retromusic.activities.tageditor.SongTagEditorActivity
 import code.name.monkey.retromusic.dialogs.AddToPlaylistDialog
 import code.name.monkey.retromusic.dialogs.DeleteSongsDialog
 import code.name.monkey.retromusic.dialogs.SongDetailDialog
+import code.name.monkey.retromusic.extensions.isForceScanned
 import code.name.monkey.retromusic.fragments.LibraryViewModel
 import code.name.monkey.retromusic.fragments.ReloadType
 import code.name.monkey.retromusic.helper.MusicPlayerRemote
@@ -142,6 +143,14 @@ object SongMenuHelper : KoinComponent {
         override fun onClick(v: View) {
             val popupMenu = PopupMenu(activity, v)
             popupMenu.inflate(menuRes)
+            // Force-scanned songs have no MediaStore row and no file path to act on.
+            if (song.isForceScanned) {
+                listOf(
+                    R.id.action_delete_from_device,
+                    R.id.action_add_to_blacklist,
+                    R.id.action_set_as_ringtone,
+                ).forEach { popupMenu.menu.findItem(it)?.isVisible = false }
+            }
             popupMenu.setOnMenuItemClickListener(this)
             popupMenu.show()
         }

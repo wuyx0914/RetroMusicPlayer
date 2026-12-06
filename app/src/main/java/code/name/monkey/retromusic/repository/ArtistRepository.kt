@@ -52,7 +52,7 @@ class RealArtistRepository(
     override fun artist(artistId: Long): Artist {
         if (artistId == Artist.VARIOUS_ARTISTS_ID) {
             // Get Various Artists
-            val songs = songRepository.songs(
+            val songs = songRepository.songsWithForced(
                 songRepository.makeSongCursor(
                     null,
                     null,
@@ -64,20 +64,20 @@ class RealArtistRepository(
             return Artist(Artist.VARIOUS_ARTISTS_ID, albums)
         }
 
-        val songs = songRepository.songs(
+        val songs = songRepository.songsWithForced(
             songRepository.makeSongCursor(
                 AudioColumns.ARTIST_ID + "=?",
                 arrayOf(artistId.toString()),
                 getSongLoaderSortOrder()
             )
-        )
+        ) { it.artistId == artistId }
         return Artist(artistId, albumRepository.splitIntoAlbums(songs))
     }
 
     override fun albumArtist(artistName: String): Artist {
         if (artistName == Artist.VARIOUS_ARTISTS_DISPLAY_NAME) {
             // Get Various Artists
-            val songs = songRepository.songs(
+            val songs = songRepository.songsWithForced(
                 songRepository.makeSongCursor(
                     null,
                     null,
@@ -89,18 +89,18 @@ class RealArtistRepository(
             return Artist(Artist.VARIOUS_ARTISTS_ID, albums, true)
         }
 
-        val songs = songRepository.songs(
+        val songs = songRepository.songsWithForced(
             songRepository.makeSongCursor(
                 "album_artist" + "=?",
                 arrayOf(artistName),
                 getSongLoaderSortOrder()
             )
-        )
+        ) { it.albumArtist == artistName }
         return Artist(artistName, albumRepository.splitIntoAlbums(songs), true)
     }
 
     override fun artists(): List<Artist> {
-        val songs = songRepository.songs(
+        val songs = songRepository.songsWithForced(
             songRepository.makeSongCursor(
                 null, null,
                 getSongLoaderSortOrder()
@@ -120,7 +120,7 @@ class RealArtistRepository(
     }
 
     override fun albumArtists(): List<Artist> {
-        val songs = songRepository.songs(
+        val songs = songRepository.songsWithForced(
             songRepository.makeSongCursor(
                 null,
                 null,
@@ -133,25 +133,25 @@ class RealArtistRepository(
     }
 
     override fun albumArtists(query: String): List<Artist> {
-        val songs = songRepository.songs(
+        val songs = songRepository.songsWithForced(
             songRepository.makeSongCursor(
                 "album_artist" + " LIKE ?",
                 arrayOf("%$query%"),
                 getSongLoaderSortOrder()
             )
-        )
+        ) { it.albumArtist.orEmpty().contains(query, ignoreCase = true) }
         val artists = splitIntoAlbumArtists(albumRepository.splitIntoAlbums(songs))
         return sortArtists(artists)
     }
 
     override fun artists(query: String): List<Artist> {
-        val songs = songRepository.songs(
+        val songs = songRepository.songsWithForced(
             songRepository.makeSongCursor(
                 AudioColumns.ARTIST + " LIKE ?",
                 arrayOf("%$query%"),
                 getSongLoaderSortOrder()
             )
-        )
+        ) { it.artistName.contains(query, ignoreCase = true) }
         val artists = splitIntoArtists(albumRepository.splitIntoAlbums(songs))
         return sortArtists(artists)
     }

@@ -61,7 +61,7 @@ class RealTopPlayedRepository(
     override fun notRecentlyPlayedTracks(): List<Song> {
         val allSongs = mutableListOf<Song>().apply {
             addAll(
-                songRepository.songs(
+                songRepository.songsWithForced(
                     songRepository.makeSongCursor(
                         null, null,
                         MediaStore.Audio.Media.DATE_ADDED + " ASC"

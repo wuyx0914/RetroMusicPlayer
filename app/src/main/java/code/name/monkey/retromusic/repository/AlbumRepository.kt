@@ -39,7 +39,7 @@ class RealAlbumRepository(private val songRepository: RealSongRepository) :
     AlbumRepository {
 
     override fun albums(): List<Album> {
-        val songs = songRepository.songs(
+        val songs = songRepository.songsWithForced(
             songRepository.makeSongCursor(
                 null,
                 null,
@@ -54,25 +54,25 @@ class RealAlbumRepository(private val songRepository: RealSongRepository) :
     }
 
     override fun albums(query: String): List<Album> {
-        val songs = songRepository.songs(
+        val songs = songRepository.songsWithForced(
             songRepository.makeSongCursor(
                 AudioColumns.ALBUM + " LIKE ?",
                 arrayOf("%$query%"),
                 getSongLoaderSortOrder()
             )
-        )
+        ) { it.albumName.contains(query, ignoreCase = true) }
         return splitIntoAlbums(songs)
     }
 
     override fun album(albumId: Long): Album {
-        val cursor = songRepository.makeSongCursor(
-            AudioColumns.ALBUM_ID + "=?",
-            arrayOf(albumId.toString()),
-            getSongLoaderSortOrder()
-        )
-        val songs = songRepository.songs(cursor)
-        val album = Album(albumId, songs)
-        return sortAlbumSongs(album)
+        val songs = songRepository.songsWithForced(
+            songRepository.makeSongCursor(
+                AudioColumns.ALBUM_ID + "=?",
+                arrayOf(albumId.toString()),
+                getSongLoaderSortOrder()
+            )
+        ) { it.albumId == albumId }
+        return sortAlbumSongs(Album(albumId, songs))
     }
 
     // We don't need sorted list of songs (with sortAlbumSongs())

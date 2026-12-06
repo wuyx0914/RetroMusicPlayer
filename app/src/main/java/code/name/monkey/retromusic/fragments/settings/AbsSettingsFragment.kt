@@ -93,6 +93,10 @@ abstract class AbsSettingsFragment : ATEPreferenceFragmentCompat() {
                 val fragment = BlacklistPreferenceDialog.newInstance()
                 fragment.show(childFragmentManager, preference.key)
             }
+            is ForcedScanPreference -> {
+                val fragment = ForcedScanPreferenceDialog.newInstance()
+                fragment.show(childFragmentManager, preference.key)
+            }
             is DurationPreference -> {
                 val fragment = DurationPreferenceDialog.newInstance()
                 fragment.show(childFragmentManager, preference.key)

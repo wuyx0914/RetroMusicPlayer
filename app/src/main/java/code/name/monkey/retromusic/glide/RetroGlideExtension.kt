@@ -10,6 +10,7 @@ import code.name.monkey.retromusic.Constants.USER_BANNER
 import code.name.monkey.retromusic.Constants.USER_PROFILE
 import code.name.monkey.retromusic.R
 import code.name.monkey.retromusic.extensions.accentColor
+import code.name.monkey.retromusic.extensions.isForceScanned
 import code.name.monkey.retromusic.glide.artistimage.ArtistImage
 import code.name.monkey.retromusic.glide.audiocover.AudioFileCover
 import code.name.monkey.retromusic.glide.palette.BitmapPaletteWrapper
@@ -58,10 +59,11 @@ object RetroGlideExtension {
     }
 
     private fun getSongModel(song: Song, ignoreMediaStore: Boolean): Any {
-        return if (ignoreMediaStore) {
-            AudioFileCover(song.data)
-        } else {
-            getMediaStoreAlbumCoverUri(song.albumId)
+        return when {
+            // Force-scanned songs have no MediaStore row; read the embedded picture.
+            song.isForceScanned -> AudioFileCover(song.data)
+            ignoreMediaStore -> AudioFileCover(song.data)
+            else -> getMediaStoreAlbumCoverUri(song.albumId)
         }
     }
 

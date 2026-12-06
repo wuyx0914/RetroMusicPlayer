@@ -9,6 +9,13 @@
         android:title="@string/pref_header_blacklist"
         app:icon="@drawable/ic_music_note_off" />
 
+    <code.name.monkey.retromusic.preferences.ForcedScanPreference
+        android:key="forced_scan_directories"
+        android:layout="@layout/list_item_view"
+        android:summary="@string/pref_summary_forced_scan"
+        android:title="@string/pref_header_forced_scan"
+        app:icon="@drawable/ic_library_music" />
+
     <code.name.monkey.appthemehelper.common.prefs.supportv7.ATESwitchPreference
         android:defaultValue="false"
         android:key="whitelist_music"

@@ -14,11 +14,12 @@
 package code.name.monkey.retromusic.glide.audiocover
 
 import android.media.MediaMetadataRetriever
+import androidx.core.net.toUri
+import code.name.monkey.retromusic.App
 import com.bumptech.glide.Priority
 import com.bumptech.glide.load.DataSource
 import com.bumptech.glide.load.data.DataFetcher
 import java.io.ByteArrayInputStream
-import java.io.FileNotFoundException
 import java.io.IOException
 import java.io.InputStream
 
@@ -26,16 +27,22 @@ class AudioFileCoverFetcher(private val model: AudioFileCover) : DataFetcher<Inp
     private var stream: InputStream? = null
     override fun loadData(priority: Priority, callback: DataFetcher.DataCallback<in InputStream>) {
         val retriever = MediaMetadataRetriever()
+        // A content URI belongs to a force-scanned song, which has no file path.
+        val isDocument = model.filePath.startsWith("content://")
         try {
-            retriever.setDataSource(model.filePath)
-            val picture = retriever.embeddedPicture
-            stream = if (picture != null) {
-                ByteArrayInputStream(picture)
+            if (isDocument) {
+                retriever.setDataSource(App.getContext(), model.filePath.toUri())
             } else {
-                AudioFileCoverUtils.fallback(model.filePath)
+                retriever.setDataSource(model.filePath)
+            }
+            val picture = retriever.embeddedPicture
+            stream = when {
+                picture != null -> ByteArrayInputStream(picture)
+                isDocument -> null
+                else -> AudioFileCoverUtils.fallback(model.filePath)
             }
             callback.onDataReady(stream)
-        } catch (e: FileNotFoundException) {
+        } catch (e: Exception) {
             callback.onLoadFailed(e)
         } finally {
             retriever.release()

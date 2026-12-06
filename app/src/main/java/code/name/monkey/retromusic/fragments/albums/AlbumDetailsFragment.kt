@@ -378,7 +378,14 @@ class AlbumDetailsFragment : AbsMainActivityFragment(R.layout.fragment_album_det
             }
 
             R.id.action_delete_from_device -> {
-                DeleteSongsDialog.create(songs).show(childFragmentManager, "DELETE_SONGS")
+                // Force-scanned songs are read through a document grant, not deleted from here.
+                val deletable = songs.filterNot { it.isForceScanned }
+                if (deletable.isEmpty()) {
+                    showToast(R.string.forced_scan_unavailable)
+                } else {
+                    DeleteSongsDialog.create(deletable)
+                        .show(childFragmentManager, "DELETE_SONGS")
+                }
                 return true
             }
 

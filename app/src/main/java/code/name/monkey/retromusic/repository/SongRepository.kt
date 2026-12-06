@@ -28,6 +28,7 @@ import code.name.monkey.retromusic.Constants.baseProjection
 import code.name.monkey.retromusic.extensions.getInt
 import code.name.monkey.retromusic.extensions.getLong
 import code.name.monkey.retromusic.extensions.getString
+import code.name.monkey.retromusic.extensions.FORCED_SONG_MAX_ID
 import code.name.monkey.retromusic.extensions.getStringOrNull
 import code.name.monkey.retromusic.helper.SortOrder
 import code.name.monkey.retromusic.model.Song
@@ -59,7 +60,7 @@ interface SongRepository {
 class RealSongRepository(private val context: Context) : SongRepository {
 
     override fun songs(): List<Song> {
-        return sortedSongs(makeSongCursor(null, null))
+        return sortSongs(songsWithForced(makeSongCursor(null, null)))
     }
 
     override fun songs(cursor: Cursor?): List<Song> {
@@ -74,8 +75,11 @@ class RealSongRepository(private val context: Context) : SongRepository {
     }
 
     override fun sortedSongs(cursor: Cursor?): List<Song> {
+        return sortSongs(songs(cursor))
+    }
+
+    private fun sortSongs(songs: List<Song>): List<Song> {
         val collator = Collator.getInstance()
-        val songs = songs(cursor)
         return when (PreferenceUtil.songSortOrder) {
             SortOrder.SongSortOrder.SONG_A_Z -> {
                 songs.sortedWith{ s1, s2 -> collator.compare(s1.title, s2.title) }
@@ -110,11 +114,17 @@ class RealSongRepository(private val context: Context) : SongRepository {
     }
 
     override fun songs(query: String): List<Song> {
-        return songs(makeSongCursor(AudioColumns.TITLE + " LIKE ?", arrayOf("%$query%")))
+        return songsWithForced(
+            makeSongCursor(AudioColumns.TITLE + " LIKE ?", arrayOf("%$query%"))
+        ) { it.title.contains(query, ignoreCase = true) }
     }
 
     override fun song(songId: Long): Song {
-        return song(makeSongCursor(AudioColumns._ID + "=?", arrayOf(songId.toString())))
+        return if (songId <= FORCED_SONG_MAX_ID) {
+            ForcedSongs.songs(context).firstOrNull { it.id == songId } ?: Song.emptySong
+        } else {
+            song(makeSongCursor(AudioColumns._ID + "=?", arrayOf(songId.toString())))
+        }
     }
 
     override fun songsByFilePath(filePath: String, ignoreBlacklist: Boolean): List<Song> {
@@ -126,6 +136,15 @@ class RealSongRepository(private val context: Context) : SongRepository {
             )
         )
     }
+
+    /**
+     * Songs from [cursor] plus force-scanned songs accepted by [forced], for
+     * library-wide queries that should also see `.nomedia` folders.
+     */
+    fun songsWithForced(
+        cursor: Cursor?,
+        forced: (Song) -> Boolean = { true },
+    ): List<Song> = songs(cursor) + ForcedSongs.songs(context).filter(forced)
 
     private fun getSongFromCursorImpl(
         cursor: Cursor

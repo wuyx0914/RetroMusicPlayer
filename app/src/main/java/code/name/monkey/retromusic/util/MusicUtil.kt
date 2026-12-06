@@ -20,6 +20,7 @@ import code.name.monkey.retromusic.db.SongEntity
 import code.name.monkey.retromusic.db.toSongEntity
 import code.name.monkey.retromusic.extensions.getLong
 import code.name.monkey.retromusic.extensions.showToast
+import code.name.monkey.retromusic.extensions.uri
 import code.name.monkey.retromusic.helper.MusicPlayerRemote.removeFromQueue
 import code.name.monkey.retromusic.model.Artist
 import code.name.monkey.retromusic.model.Song
@@ -52,7 +53,7 @@ object MusicUtil : KoinComponent {
                         File(song.data)
                     )
                 } catch (e: IllegalArgumentException) {
-                    getSongFileUri(song.id)
+                    song.uri
                 }
             )
             addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
@@ -76,7 +77,7 @@ object MusicUtil : KoinComponent {
                             File(song.data)
                         )
                     } catch (e: IllegalArgumentException) {
-                        getSongFileUri(song.id)
+                        song.uri
                     }
                 )
             }
