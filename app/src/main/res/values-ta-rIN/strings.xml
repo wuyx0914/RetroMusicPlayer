@@ -30,6 +30,7 @@
     <string name="action_play_all">அனைத்து பாடலையும் ஒளி</string>
     <string name="action_play_next">அடுத்ததை இயக்கு</string>
     <string name="action_play_pause">இயக்கு/நிறுத்து</string>
+    <string name="action_preview">முன்னோட்டம்</string>
     <string name="action_previous">முந்தைய</string>
     <string name="action_remove_from_favorites">பிடித்தவையிலிருந்து நீக்கு</string>
     <string name="action_remove_from_playing_queue">பாடல்வரிசையிலிருந்து_நீக்கு</string>
@@ -86,6 +87,16 @@
     <string name="backup_restore_settings_summary">அமைப்புக்கள் மற்றும் பாடல் கோப்புகளைச் சேமி</string>
     <string name="backup_restore_title"><![CDATA[மீட்டெடு & பேக்கப்]]></string>
     <string name="backup_title">பேக்கப்</string>
+    <string name="batch_group_help">மதிப்பைத் தக்கவைக்க களத்தைக் காலியாக விடுங்கள். $1, $2… முறை பிடித்த குழுக்களைச் செருகும்.</string>
+    <string name="batch_invalid_pattern">தவறான முறை</string>
+    <string name="batch_match_count">%d பாடல்கள் பொருந்துகின்றன</string>
+    <string name="batch_new_title">தலைப்பு %s ஆக மாறும்</string>
+    <string name="batch_nothing_to_change">முதலில் ஒரு களத்தை நிரப்புங்கள் அல்லது அட்டையைத் தேர்ந்தெடுங்கள்</string>
+    <string name="batch_pattern_hint">கோப்புப் பாதையுடன் பொருந்தும் முறை, எ.கா. Story (\\d+)\\.mp3</string>
+    <string name="batch_processing">%2$d இல் %1$d எழுதுகிறது</string>
+    <string name="batch_result">%2$d பாடல்களில் %1$d புதுப்பிக்கப்பட்டன</string>
+    <string name="batch_tab">தொகுதி</string>
+    <string name="batch_tag_editor">தொகுதி டேக் திருத்தி</string>
     <string name="biography">வாழ்க்கை வரலாறு</string>
     <string name="black_theme_name">இருட்டு மட்டும்</string>
     <string name="blacklist">தேவையானவை</string>
@@ -118,6 +129,7 @@
     <string name="copied_device_info_to_clipboard">சாதனத்தின் விவரங்கள் நகல் எடுக்கப்பட்டுள்ளது.</string>
     <string name="could_not_download_album_cover">"சரியான படத்தைப் பதிவேற்ற முடியவில்லை."</string>
     <string name="could_not_scan_files">கோப்பு %d\'யைத் தேட இயலவில்லை.</string>
+    <string name="cover_unchanged">அட்டை மாற்றமில்லை</string>
     <string name="create_action">உருவாக்கு</string>
     <string name="create_new_backup">உருவாக்கு</string>
     <string name="credit_title">உருப்பினர் மற்றும் உதவியவர்கள் </string>
@@ -387,6 +399,8 @@
     <string name="rate_on_google_play_summary">Love this app? Let us know in the Google Play Store how we can make it even better</string>
     <string name="recent_albums">Recent albums</string>
     <string name="recent_artists">Recent artists</string>
+    <string name="refresh_all_audio">அனைத்து ஆடியோ தகவலையும் புதுப்பிக்கவும்</string>
+    <string name="refresh_all_audio_started">ஆடியோ தகவல் புதுப்பிக்கப்படுகிறது…</string>
     <string name="remove_action">Remove</string>
     <string name="remove_cover">Remove cover</string>
     <string name="remove_from_blacklist">Remove from blacklist</string>

@@ -30,6 +30,7 @@
     <string name="action_play_all">Spela alla</string>
     <string name="action_play_next">Spela nästa</string>
     <string name="action_play_pause">Play/Pause</string>
+    <string name="action_preview">Förhandsvisa</string>
     <string name="action_previous">Föregående</string>
     <string name="action_remove_from_favorites">Ta bort från favoriter</string>
     <string name="action_remove_from_playing_queue">Ta bort från spelkön</string>
@@ -86,6 +87,16 @@
     <string name="backup_restore_settings_summary">Backup and restore your settings, playlists</string>
     <string name="backup_restore_title"><![CDATA[Backup & Restore]]></string>
     <string name="backup_title">Backups</string>
+    <string name="batch_group_help">Lämna ett fält tomt för att behålla dess värde. $1, $2… infogar de grupper som mönstret fångade.</string>
+    <string name="batch_invalid_pattern">Ogiltigt mönster</string>
+    <string name="batch_match_count">%d låtar matchar</string>
+    <string name="batch_new_title">Titeln blir %s</string>
+    <string name="batch_nothing_to_change">Fyll i ett fält eller välj ett omslag först</string>
+    <string name="batch_pattern_hint">Mönster som matchas mot filsökvägen, t.ex. Story (\\d+)\\.mp3</string>
+    <string name="batch_processing">Skriver %1$d av %2$d</string>
+    <string name="batch_result">%1$d av %2$d låtar uppdaterade</string>
+    <string name="batch_tab">Batch</string>
+    <string name="batch_tag_editor">Gruppredigering av taggar</string>
     <string name="biography">Biografi</string>
     <string name="black_theme_name">Helt svart</string>
     <string name="blacklist">Svartlista</string>
@@ -118,6 +129,7 @@
     <string name="copied_device_info_to_clipboard">Kopierade enhetsinfo till urklipp.</string>
     <string name="could_not_download_album_cover">"Kunde inte ladda ner ett matchande albumomslag."</string>
     <string name="could_not_scan_files">Det gick inte att skanna %d filer.</string>
+    <string name="cover_unchanged">Omslag oförändrat</string>
     <string name="create_action">Skapa</string>
     <string name="create_new_backup">Skapa</string>
     <string name="credit_title">Medlemmar och bidragsgivare</string>
@@ -387,6 +399,8 @@
     <string name="rate_on_google_play_summary">Älskar du den här appen? Låt oss veta i Google Play Store hur vi kan göra den ännu bättre</string>
     <string name="recent_albums">Senaste album</string>
     <string name="recent_artists">Senaste artister</string>
+    <string name="refresh_all_audio">Uppdatera all ljudinfo</string>
+    <string name="refresh_all_audio_started">Uppdaterar ljudinfo…</string>
     <string name="remove_action">Ta bort</string>
     <string name="remove_cover">Ta bort omslag</string>
     <string name="remove_from_blacklist">Ta bort från svartlistan</string>

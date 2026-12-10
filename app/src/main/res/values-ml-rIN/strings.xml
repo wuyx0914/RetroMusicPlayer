@@ -30,6 +30,7 @@
     <string name="action_play_all">എല്ലാം പ്ലേ ചെയ്യുക</string>
     <string name="action_play_next">അടുത്തത് പ്ലേ ചെയ്യുക</string>
     <string name="action_play_pause">പ്ലേ/പോസ് ചെയ്യുക</string>
+    <string name="action_preview">പ്രിവ്യൂ</string>
     <string name="action_previous">മുൻപുള്ളത് പ്ലേയ് ചെയ്യാൻ</string>
     <string name="action_remove_from_favorites">പ്രിയങ്കൾ നിരസിക്കുക</string>
     <string name="action_remove_from_playing_queue">പ്ലേ ചെയ്യുന്ന ക്യൂക്കിൽ നിന്നും നീക്കുക</string>
@@ -86,6 +87,16 @@
     <string name="backup_restore_settings_summary">Backup and restore your settings, playlists</string>
     <string name="backup_restore_title"><![CDATA[Backup & Restore]]></string>
     <string name="backup_title">Backups</string>
+    <string name="batch_group_help">മൂല്യം നിലനിർത്താൻ ഫീൽഡ് ശൂന്യമായി വിടുക. $1, $2… പാറ്റേൺ പിടിച്ചെടുത്ത ഗ്രൂപ്പുകൾ ചേർക്കുന്നു.</string>
+    <string name="batch_invalid_pattern">അസാധുവായ പാറ്റേൺ</string>
+    <string name="batch_match_count">%d ഗാനങ്ങൾ പൊരുത്തപ്പെടുന്നു</string>
+    <string name="batch_new_title">തലക്കെട്ട് %s ആകുന്നു</string>
+    <string name="batch_nothing_to_change">ആദ്യം ഒരു ഫീൽഡ് പൂരിപ്പിക്കുക അല്ലെങ്കിൽ കവർ തിരഞ്ഞെടുക്കുക</string>
+    <string name="batch_pattern_hint">ഫയൽ പാത്തുമായി പൊരുത്തപ്പെടുന്ന പാറ്റേൺ, ഉദാ. Story (\\d+)\\.mp3</string>
+    <string name="batch_processing">%2$d ലെ %1$d എഴുതുന്നു</string>
+    <string name="batch_result">%2$d ഗാനങ്ങളിൽ %1$d അപ്ഡേറ്റ് ചെയ്തു</string>
+    <string name="batch_tab">ബാച്ച്</string>
+    <string name="batch_tag_editor">ബാച്ച് ടാഗ് എഡിറ്റർ</string>
     <string name="biography">Biography</string>
     <string name="black_theme_name">Just Black</string>
     <string name="blacklist">Blacklist</string>
@@ -118,6 +129,7 @@
     <string name="copied_device_info_to_clipboard">Copied device info to clipboard.</string>
     <string name="could_not_download_album_cover">"Couldn\u2019t download a matching album cover."</string>
     <string name="could_not_scan_files">Could not scan %d files.</string>
+    <string name="cover_unchanged">കവർ മാറ്റമില്ല</string>
     <string name="create_action">സൃഷ്ടിക്കുക</string>
     <string name="create_new_backup">സൃഷ്ടിക്കുക</string>
     <string name="credit_title">Members and contributors </string>
@@ -387,6 +399,8 @@
     <string name="rate_on_google_play_summary">Love this app? Let us know in the Google Play Store how we can make it even better</string>
     <string name="recent_albums">Recent albums</string>
     <string name="recent_artists">Recent artists</string>
+    <string name="refresh_all_audio">എല്ലാ ഓഡിയോ വിവരങ്ങളും പുതുക്കുക</string>
+    <string name="refresh_all_audio_started">ഓഡിയോ വിവരങ്ങൾ പുതുക്കുന്നു…</string>
     <string name="remove_action">Remove</string>
     <string name="remove_cover">Remove cover</string>
     <string name="remove_from_blacklist">Remove from blacklist</string>

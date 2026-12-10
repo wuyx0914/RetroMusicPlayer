@@ -30,6 +30,7 @@
     <string name="action_play_all">Odtwarzaj wszystkie</string>
     <string name="action_play_next">Odtwarzaj następne</string>
     <string name="action_play_pause">Odtwórz/Zatrzymaj</string>
+    <string name="action_preview">Podgląd</string>
     <string name="action_previous">Poprzedni</string>
     <string name="action_remove_from_favorites">Usuń z ulubionych</string>
     <string name="action_remove_from_playing_queue">Usuń z kolejki</string>
@@ -90,6 +91,16 @@
     <string name="backup_restore_settings_summary">Twórz kopie zapasowe i przywracaj swoje ustawienia oraz playlisty</string>
     <string name="backup_restore_title"><![CDATA[Kopia zapasowa i przywracanie]]></string>
     <string name="backup_title">Kopie zapasowe</string>
+    <string name="batch_group_help">Zostaw pole puste, aby zachować jego wartość. $1, $2… wstawiają grupy przechwycone przez wzorzec.</string>
+    <string name="batch_invalid_pattern">Nieprawidłowy wzorzec</string>
+    <string name="batch_match_count">Pasuje %d utworów</string>
+    <string name="batch_new_title">Tytuł zmieni się na %s</string>
+    <string name="batch_nothing_to_change">Najpierw wypełnij pole lub wybierz okładkę</string>
+    <string name="batch_pattern_hint">Wzorzec dopasowywany do ścieżki pliku, np. Story (\\d+)\\.mp3</string>
+    <string name="batch_processing">Zapisywanie %1$d z %2$d</string>
+    <string name="batch_result">Zaktualizowano %1$d z %2$d utworów</string>
+    <string name="batch_tab">Wsadowo</string>
+    <string name="batch_tag_editor">Masowy edytor tagów</string>
     <string name="biography">Biografia</string>
     <string name="black_theme_name">Czarny motyw</string>
     <string name="blacklist">Lista ignorowanych</string>
@@ -122,6 +133,7 @@
     <string name="copied_device_info_to_clipboard">Skopiowano informacje o urządzeniu do schowka</string>
     <string name="could_not_download_album_cover">"Nie udało się pobrać pasującej okładki albumu"</string>
     <string name="could_not_scan_files">Nie udało się przeskanować %d plików.</string>
+    <string name="cover_unchanged">Okładka bez zmian</string>
     <string name="create_action">Utwórz</string>
     <string name="create_new_backup">Utwórz</string>
     <string name="credit_title">Twórcy</string>
@@ -391,6 +403,8 @@
     <string name="rate_on_google_play_summary">Uwielbiasz tą aplikację? Daj nam znać w sklepie Google Play co o niej sądzisz i co powinniśmy poprawić.</string>
     <string name="recent_albums">Ostatnie albumy</string>
     <string name="recent_artists">Ostatni wykonawcy</string>
+    <string name="refresh_all_audio">Odśwież wszystkie informacje o audio</string>
+    <string name="refresh_all_audio_started">Odświeżanie informacji o audio…</string>
     <string name="remove_action">Usuń</string>
     <string name="remove_cover">Usuń okładkę</string>
     <string name="remove_from_blacklist">Usuń z listy ignorowanych</string>

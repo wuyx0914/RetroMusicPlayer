@@ -30,6 +30,7 @@
     <string name="action_play_all">Reproduciraj sve</string>
     <string name="action_play_next">Reproduciraj sljedeće</string>
     <string name="action_play_pause">Reprodukcija/Pauza</string>
+    <string name="action_preview">Pretpregled</string>
     <string name="action_previous">Prethodno</string>
     <string name="action_remove_from_favorites">Ukloni iz favorita</string>
     <string name="action_remove_from_playing_queue">Ukloni iz reda čekanja</string>
@@ -88,6 +89,16 @@
     <string name="backup_restore_settings_summary">Backup and restore your settings, playlists</string>
     <string name="backup_restore_title"><![CDATA[Backup & Restore]]></string>
     <string name="backup_title">Backups</string>
+    <string name="batch_group_help">Ostavite polje prazno da zadrži svoju vrijednost. $1, $2… umeću grupe koje je obrazac uhvatio.</string>
+    <string name="batch_invalid_pattern">Nevažeći obrazac</string>
+    <string name="batch_match_count">Podudara se %d pjesama</string>
+    <string name="batch_new_title">Naslov postaje %s</string>
+    <string name="batch_nothing_to_change">Prvo ispunite polje ili odaberite omot</string>
+    <string name="batch_pattern_hint">Obrazac koji se uspoređuje s putanjom datoteke, npr. Story (\\d+)\\.mp3</string>
+    <string name="batch_processing">Pisanje %1$d od %2$d</string>
+    <string name="batch_result">Ažurirano %1$d od %2$d pjesama</string>
+    <string name="batch_tab">Serija</string>
+    <string name="batch_tag_editor">Grupno uređivanje oznaka</string>
     <string name="biography">Biography</string>
     <string name="black_theme_name">Just Black</string>
     <string name="blacklist">Blacklist</string>
@@ -120,6 +131,7 @@
     <string name="copied_device_info_to_clipboard">Copied device info to clipboard.</string>
     <string name="could_not_download_album_cover">"Couldn\u2019t download a matching album cover."</string>
     <string name="could_not_scan_files">Could not scan %d files.</string>
+    <string name="cover_unchanged">Omot nepromijenjen</string>
     <string name="create_action">Create</string>
     <string name="create_new_backup">Create</string>
     <string name="credit_title">Members and contributors </string>
@@ -389,6 +401,8 @@
     <string name="rate_on_google_play_summary">Love this app? Let us know in the Google Play Store how we can make it even better</string>
     <string name="recent_albums">Recent albums</string>
     <string name="recent_artists">Recent artists</string>
+    <string name="refresh_all_audio">Osvježi sve informacije o zvuku</string>
+    <string name="refresh_all_audio_started">Osvježavanje informacija o zvuku…</string>
     <string name="remove_action">Remove</string>
     <string name="remove_cover">Remove cover</string>
     <string name="remove_from_blacklist">Remove from blacklist</string>

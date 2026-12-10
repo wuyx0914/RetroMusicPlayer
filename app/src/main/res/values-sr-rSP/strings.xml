@@ -30,6 +30,7 @@
     <string name="action_play_all">Пусти све</string>
     <string name="action_play_next">Pusti sledeće</string>
     <string name="action_play_pause">Pusti/pauziraj</string>
+    <string name="action_preview">Преглед</string>
     <string name="action_previous">Prethodno</string>
     <string name="action_remove_from_favorites">Izbrisi iz favorita</string>
     <string name="action_remove_from_playing_queue">Izbrisi iz trenutne plajliste za slusanje</string>
@@ -88,6 +89,16 @@
     <string name="backup_restore_settings_summary">Backup and restore your settings, playlists</string>
     <string name="backup_restore_title"><![CDATA[Направи резерву и обнови песму]]></string>
     <string name="backup_title">Резервне копије</string>
+    <string name="batch_group_help">Оставите поље празно да задржи своју вредност. $1, $2… убацују групе које је шаблон ухватио.</string>
+    <string name="batch_invalid_pattern">Неважећи шаблон</string>
+    <string name="batch_match_count">%d песама се поклапа</string>
+    <string name="batch_new_title">Наслов постаје %s</string>
+    <string name="batch_nothing_to_change">Прво попуните поље или изаберите омот</string>
+    <string name="batch_pattern_hint">Шаблон који се пореди са путањом датотеке, нпр. Story (\\d+)\\.mp3</string>
+    <string name="batch_processing">Писање %1$d од %2$d</string>
+    <string name="batch_result">Ажурирано %1$d од %2$d песама</string>
+    <string name="batch_tab">Групно</string>
+    <string name="batch_tag_editor">Групно уређивање ознака</string>
     <string name="biography">Biografija</string>
     <string name="black_theme_name">Perfektno crna</string>
     <string name="blacklist">Ne trazi muziku u...</string>
@@ -120,6 +131,7 @@
     <string name="copied_device_info_to_clipboard">Copied device info to clipboard.</string>
     <string name="could_not_download_album_cover">"Nemoguce je preuzeti odgovarajucu pozadinu albuma"</string>
     <string name="could_not_scan_files">Nije moguce skenirati %d fajlove</string>
+    <string name="cover_unchanged">Омот непромењен</string>
     <string name="create_action">Napravi</string>
     <string name="create_new_backup">Napravi</string>
     <string name="credit_title">Members and contributors </string>
@@ -389,6 +401,8 @@
     <string name="rate_on_google_play_summary">Volis ovu aplikaciju? Obavesti nas u Google Play Prodavnici</string>
     <string name="recent_albums">Recent albums</string>
     <string name="recent_artists">Recent artists</string>
+    <string name="refresh_all_audio">Освежи све информације о звуку</string>
+    <string name="refresh_all_audio_started">Освежавање информација о звуку…</string>
     <string name="remove_action">Izbrisi</string>
     <string name="remove_cover">Izbrisi omot albuma</string>
     <string name="remove_from_blacklist">Izbrisi sa liste za ignorisanje foldera</string>

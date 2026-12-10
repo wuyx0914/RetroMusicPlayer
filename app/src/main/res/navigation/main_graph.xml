@@ -76,6 +76,11 @@
         tools:layout="@layout/fragment_search" />
 
     <fragment
+        android:id="@+id/action_batch_tag_editor"
+        android:name="code.name.monkey.retromusic.fragments.tageditor.BatchTagEditorFragment"
+        tools:layout="@layout/fragment_batch_tag_editor" />
+
+    <fragment
         android:id="@+id/settings_fragment"
         android:name="code.name.monkey.retromusic.fragments.settings.SettingsFragment" />
 

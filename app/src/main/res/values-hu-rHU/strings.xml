@@ -30,6 +30,7 @@
     <string name="action_play_all">Összes lejátszása</string>
     <string name="action_play_next">Lejátszás következőnek</string>
     <string name="action_play_pause">Lejátszás / Szünet</string>
+    <string name="action_preview">Előnézet</string>
     <string name="action_previous">Előző</string>
     <string name="action_remove_from_favorites">Eltávolítás a kedvencekből</string>
     <string name="action_remove_from_playing_queue">Eltávolítás a lejátszási sorból</string>
@@ -86,6 +87,16 @@
     <string name="backup_restore_settings_summary">Beállításaid, lejátszási listáid biztonsági mentése és visszaállítása</string>
     <string name="backup_restore_title"><![CDATA[Biztonsági mentés & Visszaállítás]]></string>
     <string name="backup_title">Biztonsági mentések</string>
+    <string name="batch_group_help">Hagyd üresen a mezőt az érték megtartásához. A $1, $2… a minta által rögzített csoportokat szúrja be.</string>
+    <string name="batch_invalid_pattern">Érvénytelen minta</string>
+    <string name="batch_match_count">%d dal egyezik</string>
+    <string name="batch_new_title">A cím erre változik: %s</string>
+    <string name="batch_nothing_to_change">Először tölts ki egy mezőt, vagy válassz borítót</string>
+    <string name="batch_pattern_hint">A fájl elérési útjához illesztett minta, pl. Story (\\d+)\\.mp3</string>
+    <string name="batch_processing">%1$d / %2$d írása</string>
+    <string name="batch_result">%2$d dalból %1$d frissítve</string>
+    <string name="batch_tab">Kötegelt</string>
+    <string name="batch_tag_editor">Kötegelt címkeszerkesztő</string>
     <string name="biography">Életrajz</string>
     <string name="black_theme_name">Csak Fekete</string>
     <string name="blacklist">Feketelista</string>
@@ -118,6 +129,7 @@
     <string name="copied_device_info_to_clipboard">Eszköz információk a vágólapra másolva.</string>
     <string name="could_not_download_album_cover">"Nem sikerült letölteni a megfelelő albumborítót."</string>
     <string name="could_not_scan_files">Nem sikerült beolvasni %d fájlt.</string>
+    <string name="cover_unchanged">A borító változatlan</string>
     <string name="create_action">Létrehozás</string>
     <string name="create_new_backup">Létrehozás</string>
     <string name="credit_title">Tagok és támogatók</string>
@@ -387,6 +399,8 @@
     <string name="rate_on_google_play_summary">Szereted ezt az app-ot? Tudasd velünk a Google Play áruházban, hogyan tehetnénk még jobbá!</string>
     <string name="recent_albums">Legutóbbi albumok</string>
     <string name="recent_artists">Legújabb előadók</string>
+    <string name="refresh_all_audio">Minden hangadat frissítése</string>
+    <string name="refresh_all_audio_started">Hangadatok frissítése…</string>
     <string name="remove_action">Eltávolítás</string>
     <string name="remove_cover">Borító eltávolítása</string>
     <string name="remove_from_blacklist">Eltávolítás a feketelistáról</string>

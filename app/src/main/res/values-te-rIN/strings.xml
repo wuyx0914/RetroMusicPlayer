@@ -26,6 +26,7 @@
     <string name="action_play_all">అన్ని ప్లే</string>
     <string name="action_play_next">తదుపరి ఆడండి</string>
     <string name="action_play_pause">ప్లే / పాజ్</string>
+    <string name="action_preview">ప్రివ్యూ</string>
     <string name="action_previous">మునుపటి</string>
     <string name="action_remove_from_favorites">ఇష్టమైనవి నుండి తీసివేయండి</string>
     <string name="action_remove_from_playing_queue">క్యూ ఆడటం నుండి తొలగించండి</string>
@@ -68,6 +69,16 @@
     <string name="audio_focus_denied">ఆడియో ఫోకస్ తిరస్కరించబడింది.</string>
     <string name="audio_settings_summary">ధ్వని సెట్టింగులను మార్చండి మరియు ఈక్వలైజర్ నియంత్రణలను సర్దుబాటు చేయండి</string>
     <string name="auto">దానంతట అదే</string>
+    <string name="batch_group_help">విలువను ఉంచడానికి ఫీల్డ్‌ను ఖాళీగా వదిలేయండి. $1, $2… ప్యాటర్న్ పట్టుకున్న సమూహాలను చొప్పిస్తాయి.</string>
+    <string name="batch_invalid_pattern">చెల్లని ప్యాటర్న్</string>
+    <string name="batch_match_count">%d పాటలు సరిపోతాయి</string>
+    <string name="batch_new_title">శీర్షిక %s అవుతుంది</string>
+    <string name="batch_nothing_to_change">ముందుగా ఒక ఫీల్డ్ నింపండి లేదా కవర్ ఎంచుకోండి</string>
+    <string name="batch_pattern_hint">ఫైల్ పాత్‌తో సరిపోయే ప్యాటర్న్, ఉదా. Story (\\d+)\\.mp3</string>
+    <string name="batch_processing">%2$d లో %1$d రాస్తోంది</string>
+    <string name="batch_result">%2$d పాటలలో %1$d నవీకరించబడ్డాయి</string>
+    <string name="batch_tab">బ్యాచ్</string>
+    <string name="batch_tag_editor">బ్యాచ్ ట్యాగ్ ఎడిటర్</string>
     <string name="biography">బయోగ్రఫీ</string>
     <string name="black_theme_name">జస్ట్ బ్లాక్</string>
     <string name="blacklist">బ్లాక్లిస్ట్</string>
@@ -93,6 +104,7 @@
     <string name="copied_device_info_to_clipboard">పరికర సమాచారం క్లిప్‌బోర్డ్‌కు కాపీ చేయబడింది</string>
     <string name="could_not_download_album_cover">"సరిపోయే ఆల్బమ్ కవర్‌ను డౌన్‌లోడ్ చేయలేము."</string>
     <string name="could_not_scan_files">% D ఫైళ్ళను స్కాన్ చేయలేకపోయింది.</string>
+    <string name="cover_unchanged">కవర్ మారదు</string>
     <string name="create_action">సృష్టించు</string>
     <string name="credit_title">సభ్యులు మరియు సహాయకులు</string>
     <string name="currently_listening_to_x_by_x">ప్రస్తుతం %2$s ద్వారా %1$s వింటున్నారు.</string>
@@ -290,6 +302,8 @@
     <string name="rate_on_google_play_summary">ఈ అనువర్తనాన్ని ఇష్టపడుతున్నారా?  దీన్ని మరింత మెరుగ్గా ఎలా చేయవచ్చో గూగుల్ ప్లే స్టోర్‌లో మాకు తెలియజేయండి</string>
     <string name="recent_albums">ఇటీవలి ఆల్బమ్‌లు</string>
     <string name="recent_artists">ఇటీవలి కళాకారులు</string>
+    <string name="refresh_all_audio">అన్ని ఆడియో సమాచారాన్ని రిఫ్రెష్ చేయండి</string>
+    <string name="refresh_all_audio_started">ఆడియో సమాచారం రిఫ్రెష్ అవుతోంది…</string>
     <string name="remove_action">తొలగించు</string>
     <string name="remove_cover">కవర్ తొలగించండి</string>
     <string name="remove_from_blacklist">బ్లాక్లిస్ట్ నుండి తొలగించండి</string>

@@ -30,6 +30,7 @@
     <string name="action_play_all">Atskaņot visu</string>
     <string name="action_play_next">Atskaņot nākamo</string>
     <string name="action_play_pause">Atskaņot/apturēt</string>
+    <string name="action_preview">Priekšskatījums</string>
     <string name="action_previous">Iepriekšējais</string>
     <string name="action_remove_from_favorites">Izņemt no izlases</string>
     <string name="action_remove_from_playing_queue">Noņemt no atskaņošanas rindas</string>
@@ -88,6 +89,16 @@
     <string name="backup_restore_settings_summary">Dublējiet un atjaunojiet Jūsu iestatījumus un atskaņošanas sarakstus</string>
     <string name="backup_restore_title"><![CDATA[Dublēt / atjaunot]]></string>
     <string name="backup_title">Dublējumi</string>
+    <string name="batch_group_help">Atstājiet lauku tukšu, lai saglabātu tā vērtību. $1, $2… ievieto ar rakstu sagūstītās grupas.</string>
+    <string name="batch_invalid_pattern">Nederīgs raksts</string>
+    <string name="batch_match_count">Atbilst %d dziesmas</string>
+    <string name="batch_new_title">Nosaukums kļūst: %s</string>
+    <string name="batch_nothing_to_change">Vispirms aizpildiet lauku vai izvēlieties vāku</string>
+    <string name="batch_pattern_hint">Raksts, ko salīdzina ar faila ceļu, piem., Story (\\d+)\\.mp3</string>
+    <string name="batch_processing">Raksta %1$d no %2$d</string>
+    <string name="batch_result">Atjauninātas %1$d no %2$d dziesmām</string>
+    <string name="batch_tab">Pakotne</string>
+    <string name="batch_tag_editor">Masveida tagu redaktors</string>
     <string name="biography">Biogrāfija</string>
     <string name="black_theme_name">Vienkārši melns</string>
     <string name="blacklist">Blacklist</string>
@@ -120,6 +131,7 @@
     <string name="copied_device_info_to_clipboard">Copied device info to clipboard.</string>
     <string name="could_not_download_album_cover">"Couldn\u2019t download a matching album cover."</string>
     <string name="could_not_scan_files">Could not scan %d files.</string>
+    <string name="cover_unchanged">Vāks nav mainīts</string>
     <string name="create_action">Izveidot</string>
     <string name="create_new_backup">Izveidot</string>
     <string name="credit_title">Members and contributors </string>
@@ -389,6 +401,8 @@
     <string name="rate_on_google_play_summary">Love this app? Let us know in the Google Play Store how we can make it even better</string>
     <string name="recent_albums">Nesenie albumi</string>
     <string name="recent_artists">Recent artists</string>
+    <string name="refresh_all_audio">Atsvaidzināt visu audio informāciju</string>
+    <string name="refresh_all_audio_started">Audio informācija tiek atsvaidzināta…</string>
     <string name="remove_action">Noņemt</string>
     <string name="remove_cover">Noņemt albuma vāku</string>
     <string name="remove_from_blacklist">Izņemt no melnā saraksta</string>

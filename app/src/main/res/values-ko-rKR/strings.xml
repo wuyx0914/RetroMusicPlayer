@@ -30,6 +30,7 @@
     <string name="action_play_all">Play all</string>
     <string name="action_play_next">다음 곡 재생</string>
     <string name="action_play_pause">재생/일시정지</string>
+    <string name="action_preview">미리보기</string>
     <string name="action_previous">이전</string>
     <string name="action_remove_from_favorites">즐겨찾기에서 제거</string>
     <string name="action_remove_from_playing_queue">재생 대기열에서 제거</string>
@@ -84,6 +85,16 @@
     <string name="backup_restore_settings_summary">Backup and restore your settings, playlists</string>
     <string name="backup_restore_title"><![CDATA[Backup & Restore]]></string>
     <string name="backup_title">Backups</string>
+    <string name="batch_group_help">값을 유지하려면 필드를 비워 두세요. $1, $2…은(는) 패턴에서 캡처한 그룹을 넣습니다.</string>
+    <string name="batch_invalid_pattern">잘못된 패턴</string>
+    <string name="batch_match_count">%d개의 노래가 일치합니다</string>
+    <string name="batch_new_title">제목이 %s(으)로 바뀝니다</string>
+    <string name="batch_nothing_to_change">먼저 필드를 입력하거나 커버를 선택하세요</string>
+    <string name="batch_pattern_hint">파일 경로와 비교하는 패턴(예: Story (\\d+)\\.mp3)</string>
+    <string name="batch_processing">%2$d개 중 %1$d개 쓰는 중</string>
+    <string name="batch_result">%2$d개 중 %1$d개 노래를 업데이트했습니다</string>
+    <string name="batch_tab">일괄</string>
+    <string name="batch_tag_editor">일괄 태그 편집기</string>
     <string name="biography">바이오그래피</string>
     <string name="black_theme_name">저스트 블랙</string>
     <string name="blacklist">블랙리스트</string>
@@ -116,6 +127,7 @@
     <string name="copied_device_info_to_clipboard">Copied device info to clipboard.</string>
     <string name="could_not_download_album_cover">"\uc774 \uc568\ubc94\uacfc \uc77c\uce58\ud558\ub294 \uc568\ubc94 \ucee4\ubc84\ub97c \ub2e4\uc6b4\ub85c\ub4dc\ud560 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4."</string>
     <string name="could_not_scan_files">%d개의 파일을 스캔하지 못했습니다.</string>
+    <string name="cover_unchanged">커버 변경 안 함</string>
     <string name="create_action">만들기</string>
     <string name="create_new_backup">만들기</string>
     <string name="credit_title">Members and contributors </string>
@@ -385,6 +397,8 @@
     <string name="rate_on_google_play_summary">앱이 마음에 드신다면 Google Play 스토어에 평가를 남겨주세요.</string>
     <string name="recent_albums">지난 앨범</string>
     <string name="recent_artists">지난 아티스트</string>
+    <string name="refresh_all_audio">모든 오디오 정보 새로고침</string>
+    <string name="refresh_all_audio_started">오디오 정보를 새로고침하는 중…</string>
     <string name="remove_action">제거</string>
     <string name="remove_cover">커버 제거</string>
     <string name="remove_from_blacklist">블랙리스트에서 제거</string>

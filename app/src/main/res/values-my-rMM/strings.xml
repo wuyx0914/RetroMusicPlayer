@@ -30,6 +30,7 @@
     <string name="action_play_all">အားလုံး play မည်</string>
     <string name="action_play_next">နောက်တစ်ပုဒ်</string>
     <string name="action_play_pause">Play/ခေတ္တရပ်</string>
+    <string name="action_preview">ကြိုတင်ကြည့်ရှုရန်</string>
     <string name="action_previous">ယခင်အပုဒ်</string>
     <string name="action_remove_from_favorites">အကြိုက်ဆုံးမှထုတ်မည်</string>
     <string name="action_remove_from_playing_queue">နားထောင်နေသည့်စာရင်းမှထုတ်မည်</string>
@@ -84,6 +85,16 @@
     <string name="backup_restore_settings_summary">အရန်သိမ်းထားမည် နှင့် သင်၏ချိန်ညှိခြင်းများ၊သီချင်းစာရင်းများ ပြန်လည်ထည့်ရန်</string>
     <string name="backup_restore_title"><![CDATA[အရန်သိမ်းမည် & ပြန်လည်ကူးယူမည်]]></string>
     <string name="backup_title">အရန်သိမ်းစည်းခြင်း</string>
+    <string name="batch_group_help">တန်ဖိုးကို ထိန်းထားရန် ကွက်လပ်ကို ကွက်တာ ထားပါ။ $1, $2… တို့သည် ပုံစံက ဖမ်းယူထားသော အုပ်စုများကို ထည့်သွင်းသည်။</string>
+    <string name="batch_invalid_pattern">မမှန်ကန်သော ပုံစံ</string>
+    <string name="batch_match_count">သီချင်း %d ပုဒ် ကိုက်ညီသည်</string>
+    <string name="batch_new_title">ခေါင်းစဉ်သည် %s ဖြစ်သွားမည်</string>
+    <string name="batch_nothing_to_change">အရင်ဆုံး ကွက်လပ်တစ်ခု ဖြည့်ပါ သို့မဟုတ် အဖုံးကို ရွေးပါ</string>
+    <string name="batch_pattern_hint">ဖိုင်လမ်းကြောင်းနှင့် ကိုက်ညီသော ပုံစံ၊ ဥပမာ Story (\\d+)\\.mp3</string>
+    <string name="batch_processing">%2$d အနက် %1$d ကို ရေးနေသည်</string>
+    <string name="batch_result">%2$d အနက် %1$d သီချင်းကို ပြင်ဆင်ပြီး</string>
+    <string name="batch_tab">အစုလိုက်</string>
+    <string name="batch_tag_editor">တက်ဂ် အစုလိုက် တည်းဖြတ်ကိရိယာ</string>
     <string name="biography">အတ္ထုပတ္တိ</string>
     <string name="black_theme_name">အနက်ရောင်သာ</string>
     <string name="blacklist">လစ်လျူရှုမည့်စာရင်း</string>
@@ -116,6 +127,7 @@
     <string name="copied_device_info_to_clipboard">Device အချက်အလက်အား Clipboard သို့ ကော်ပီကူးခဲ့ပြီး</string>
     <string name="could_not_download_album_cover">"ကိုက်ညီသော Album Cover ကို Download မလုပ်နိုင်ပါ"</string>
     <string name="could_not_scan_files">ဖိုင် %d ခုကိုစကန်မဖတ်နိုင်ပါ</string>
+    <string name="cover_unchanged">အဖုံး မပြောင်းလဲပါ</string>
     <string name="create_action">ဖန်တီးမည်</string>
     <string name="create_new_backup">ဖန်တီးမည်</string>
     <string name="credit_title">အဖွဲ့ဝင်များနှင့် ကူညီသူများ</string>
@@ -385,6 +397,8 @@
     <string name="rate_on_google_play_summary">App ကိုကြိုက်ပါသလား။ ယခုထက်ပိုကောင်းမွန်အောင်ဘယ်လိုလုပ်ရမလဲဆိုတာ ကျွန်တော်တို့ကို Google Play Store မှာပြောပြပေးပါ။</string>
     <string name="recent_albums">မကြာသေးခင်ကနားထောင်ထားသော Album များ</string>
     <string name="recent_artists">မကြာသေးခင်ကနားထောင်ထားသော အဆိုတော်များ</string>
+    <string name="refresh_all_audio">အသံအချက်အလက်အားလုံးကို ပြန်လည်စတင်ပါ</string>
+    <string name="refresh_all_audio_started">အသံအချက်အလက်များကို ပြန်လည်စတင်နေသည်…</string>
     <string name="remove_action">ပယ်ဖျက်မည်</string>
     <string name="remove_cover">Cover ကိုဖျက်မည်</string>
     <string name="remove_from_blacklist">Blacklist မှဖျက်မည်</string>

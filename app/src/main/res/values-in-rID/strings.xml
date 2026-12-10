@@ -30,6 +30,7 @@
     <string name="action_play_all">Putar semua</string>
     <string name="action_play_next">Putar selanjutnya</string>
     <string name="action_play_pause">Putar/Berhenti</string>
+    <string name="action_preview">Pratinjau</string>
     <string name="action_previous">Sebelumnya</string>
     <string name="action_remove_from_favorites">Hapus dari favorit</string>
     <string name="action_remove_from_playing_queue">Hapus dari antrean putaran</string>
@@ -84,6 +85,16 @@
     <string name="backup_restore_settings_summary">Cadangkan dan pulihkan pengaturan, daftar putar Anda</string>
     <string name="backup_restore_title"><![CDATA[Cadangkan & Pulihkan]]></string>
     <string name="backup_title">Cadangkan</string>
+    <string name="batch_group_help">Biarkan kolom kosong untuk mempertahankan nilainya. $1, $2… menyisipkan grup yang ditangkap pola.</string>
+    <string name="batch_invalid_pattern">Pola tidak valid</string>
+    <string name="batch_match_count">%d lagu cocok</string>
+    <string name="batch_new_title">Judul menjadi %s</string>
+    <string name="batch_nothing_to_change">Isi kolom atau pilih sampul terlebih dahulu</string>
+    <string name="batch_pattern_hint">Pola yang dicocokkan dengan path file, mis. Story (\\d+)\\.mp3</string>
+    <string name="batch_processing">Menulis %1$d dari %2$d</string>
+    <string name="batch_result">%1$d dari %2$d lagu diperbarui</string>
+    <string name="batch_tab">Batch</string>
+    <string name="batch_tag_editor">Editor tag massal</string>
     <string name="biography">Biografi</string>
     <string name="black_theme_name">Hitam Pekat</string>
     <string name="blacklist">Daftar hitam</string>
@@ -116,6 +127,7 @@
     <string name="copied_device_info_to_clipboard">Info perangkat tersalin ke papan klip.</string>
     <string name="could_not_download_album_cover">"Tidak dapat mengunduh sampul album yang cocok."</string>
     <string name="could_not_scan_files">Tidak dapat memindai %d berkas.</string>
+    <string name="cover_unchanged">Sampul tidak berubah</string>
     <string name="create_action">Buat</string>
     <string name="create_new_backup">Buat</string>
     <string name="credit_title">Member dan kontributor </string>
@@ -385,6 +397,8 @@
     <string name="rate_on_google_play_summary">Suka aplikasi ini? Beritahu kami di Google Play Store agar kami bisa membuatnya lebih baik</string>
     <string name="recent_albums">Album terbaru</string>
     <string name="recent_artists">Artis terbaru</string>
+    <string name="refresh_all_audio">Segarkan semua info audio</string>
+    <string name="refresh_all_audio_started">Menyegarkan info audio…</string>
     <string name="remove_action">Hapus</string>
     <string name="remove_cover">Hapus sampul</string>
     <string name="remove_from_blacklist">Hapus dari daftar hitam</string>

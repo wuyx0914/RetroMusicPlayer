@@ -30,6 +30,7 @@
     <string name="action_play_all">全部播放</string>
     <string name="action_play_next">接下來播放</string>
     <string name="action_play_pause">播放/暫停</string>
+    <string name="action_preview">預覽</string>
     <string name="action_previous">上一首</string>
     <string name="action_remove_from_favorites">從最愛移除</string>
     <string name="action_remove_from_playing_queue">從播放佇列移除</string>
@@ -84,6 +85,16 @@
     <string name="backup_restore_settings_summary">備份和復原您的各項設定、播放清單</string>
     <string name="backup_restore_title"><![CDATA[備份和復原]]></string>
     <string name="backup_title">備份</string>
+    <string name="batch_group_help">欄位留空則保留原值。$1、$2… 會插入正規表示式擷取到的群組。</string>
+    <string name="batch_invalid_pattern">正規表示式無效</string>
+    <string name="batch_match_count">符合 %d 首歌曲</string>
+    <string name="batch_new_title">標題變成 %s</string>
+    <string name="batch_nothing_to_change">請先填寫欄位或選擇封面</string>
+    <string name="batch_pattern_hint">依檔案路徑比對的正規表示式，例如 Story (\\d+)\\.mp3</string>
+    <string name="batch_processing">正在寫入 %1$d / %2$d</string>
+    <string name="batch_result">已更新 %1$d / %2$d 首歌曲</string>
+    <string name="batch_tab">批次</string>
+    <string name="batch_tag_editor">批次編輯標籤</string>
     <string name="biography">簡介</string>
     <string name="black_theme_name">純黑色</string>
     <string name="blacklist">黑名單</string>
@@ -116,6 +127,7 @@
     <string name="copied_device_info_to_clipboard">已複製裝置資訊至剪貼簿。</string>
     <string name="could_not_download_album_cover">"無法下載相應的專輯封面。"</string>
     <string name="could_not_scan_files">無法掃描 %d。</string>
+    <string name="cover_unchanged">封面不變</string>
     <string name="create_action">建立</string>
     <string name="create_new_backup">建立</string>
     <string name="credit_title">成員和貢獻者 </string>
@@ -385,6 +397,8 @@
     <string name="rate_on_google_play_summary">您還喜歡 Retro Music 嗎？歡迎在 Play 商店上評論，使我們能日臻完善</string>
     <string name="recent_albums">最近專輯</string>
     <string name="recent_artists">最近藝人</string>
+    <string name="refresh_all_audio">重新整理所有音訊資訊</string>
+    <string name="refresh_all_audio_started">正在重新整理音訊資訊…</string>
     <string name="remove_action">移除</string>
     <string name="remove_cover">移除封面</string>
     <string name="remove_from_blacklist">從黑名單移除</string>

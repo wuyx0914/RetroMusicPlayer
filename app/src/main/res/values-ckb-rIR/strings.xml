@@ -30,6 +30,7 @@
     <string name="action_play_all">لێدانی هەمووی</string>
     <string name="action_play_next">لێدانی دواتر</string>
     <string name="action_play_pause">لێدان/ڕاگرتن</string>
+    <string name="action_preview">پێشبینین</string>
     <string name="action_previous">پێشوو</string>
     <string name="action_remove_from_favorites">لابردن لە دڵخوازەکان</string>
     <string name="action_remove_from_playing_queue">لابردن لە لیستی دواخراو</string>
@@ -86,6 +87,16 @@
     <string name="backup_restore_settings_summary">Backup and restore your settings, playlists</string>
     <string name="backup_restore_title"><![CDATA[Backup & Restore]]></string>
     <string name="backup_title">Backups</string>
+    <string name="batch_group_help">خانە بە بەتاڵ بێهێڵە بۆ ئەوەی بەهاکەی بمێنێتەوە. $1، $2… گروپە گیراوەکانی شێوەژێرەکە دەخەنە ناو.</string>
+    <string name="batch_invalid_pattern">شێوەژێرەی نادروست</string>
+    <string name="batch_match_count">%d گۆرانی دەگونجێن</string>
+    <string name="batch_new_title">ناونیشان دەبێتە %s</string>
+    <string name="batch_nothing_to_change">یەک خانە پڕ بکەرەوە یان سەرەتا بەرگی هونەری هەڵبژێرە</string>
+    <string name="batch_pattern_hint">شێوەژێرە کە دەگونجێت لەگەڵ ڕێڕەی فایلەکە، بۆ نموونە Story (\\d+)\\.mp3</string>
+    <string name="batch_processing">نووسین %1$d لە %2$d</string>
+    <string name="batch_result">%1$d لە %2$d گۆرانی نوێکرانەوە</string>
+    <string name="batch_tab">کۆمەڵ</string>
+    <string name="batch_tag_editor">دەستکاریکەری تاگی کۆمەڵ</string>
     <string name="biography">Biography</string>
     <string name="black_theme_name">Just Black</string>
     <string name="blacklist">Blacklist</string>
@@ -118,6 +129,7 @@
     <string name="copied_device_info_to_clipboard">Copied device info to clipboard.</string>
     <string name="could_not_download_album_cover">"Couldn\u2019t download a matching album cover."</string>
     <string name="could_not_scan_files">Could not scan %d files.</string>
+    <string name="cover_unchanged">بەرگ نەگۆڕاو</string>
     <string name="create_action">Create</string>
     <string name="create_new_backup">Create</string>
     <string name="credit_title">Members and contributors </string>
@@ -387,6 +399,8 @@
     <string name="rate_on_google_play_summary">Love this app? Let us know in the Google Play Store how we can make it even better</string>
     <string name="recent_albums">Recent albums</string>
     <string name="recent_artists">Recent artists</string>
+    <string name="refresh_all_audio">نوێکردنەوەی هەموو زانیارییەکانی دەنگ</string>
+    <string name="refresh_all_audio_started">زانیارییەکانی دەنگ نوێ دەکرێنەوە…</string>
     <string name="remove_action">Remove</string>
     <string name="remove_cover">Remove cover</string>
     <string name="remove_from_blacklist">Remove from blacklist</string>

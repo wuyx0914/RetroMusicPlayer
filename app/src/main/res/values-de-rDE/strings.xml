@@ -30,6 +30,7 @@
     <string name="action_play_all">Alles abspielen</string>
     <string name="action_play_next">Als Nächstes abspielen</string>
     <string name="action_play_pause">Abspielen/Pausieren</string>
+    <string name="action_preview">Vorschau</string>
     <string name="action_previous">Vorheriges</string>
     <string name="action_remove_from_favorites">Aus Favoriten entfernen</string>
     <string name="action_remove_from_playing_queue">Von Wiedergabeliste entfernen</string>
@@ -86,6 +87,16 @@
     <string name="backup_restore_settings_summary">Einstellungen, Playlists sichern und wiederherstellen</string>
     <string name="backup_restore_title"><![CDATA[Sichern & Wiederherstellen]]></string>
     <string name="backup_title">Sicherungen</string>
+    <string name="batch_group_help">Lass ein Feld leer, um seinen Wert zu behalten. $1, $2… fügen die vom Muster erfassten Gruppen ein.</string>
+    <string name="batch_invalid_pattern">Ungültiges Muster</string>
+    <string name="batch_match_count">%d Titel stimmen überein</string>
+    <string name="batch_new_title">Titel wird %s</string>
+    <string name="batch_nothing_to_change">Fülle zuerst ein Feld aus oder wähle ein Cover</string>
+    <string name="batch_pattern_hint">Muster, das mit dem Dateipfad abgeglichen wird, z. B. Story (\\d+)\\.mp3</string>
+    <string name="batch_processing">Schreibe %1$d von %2$d</string>
+    <string name="batch_result">%1$d von %2$d Titeln aktualisiert</string>
+    <string name="batch_tab">Stapel</string>
+    <string name="batch_tag_editor">Stapel-Tag-Editor</string>
     <string name="biography">Biografie</string>
     <string name="black_theme_name">AMOLED-Modus</string>
     <string name="blacklist">Ausschlussliste</string>
@@ -118,6 +129,7 @@
     <string name="copied_device_info_to_clipboard">Geräteinfo wurde in Zwischenablage kopiert.</string>
     <string name="could_not_download_album_cover">"Passendes Album-Cover konnte nicht heruntergeladen werden."</string>
     <string name="could_not_scan_files">%d Datei(en) konnte(n) nicht gescannt werden.</string>
+    <string name="cover_unchanged">Cover unverändert</string>
     <string name="create_action">Erstellen</string>
     <string name="create_new_backup">Erstellen</string>
     <string name="credit_title">Helfende Hände</string>
@@ -387,6 +399,8 @@
     <string name="rate_on_google_play_summary">Du magst die App? Lass uns im Google Play Store wissen, wie wir sie verbessern können</string>
     <string name="recent_albums">Kürzlich abgespielte Alben</string>
     <string name="recent_artists">Kürzlich abgespielte Interpreten</string>
+    <string name="refresh_all_audio">Alle Audioinfos aktualisieren</string>
+    <string name="refresh_all_audio_started">Audioinfos werden aktualisiert …</string>
     <string name="remove_action">Entfernen</string>
     <string name="remove_cover">Cover entfernen</string>
     <string name="remove_from_blacklist">Von Ausschlussliste entfernen</string>

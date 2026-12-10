@@ -30,6 +30,7 @@
     <string name="action_play_all">Phát tất cả</string>
     <string name="action_play_next">Phát tiếp theo</string>
     <string name="action_play_pause">Phát/Tạm dừng</string>
+    <string name="action_preview">Xem trước</string>
     <string name="action_previous">Trước đó</string>
     <string name="action_remove_from_favorites">Xóa khỏi mục yêu thích</string>
     <string name="action_remove_from_playing_queue">Xóa khỏi danh sách chờ phát</string>
@@ -84,6 +85,16 @@
     <string name="backup_restore_settings_summary">Lưu trữ và khôi phục lại tùy chọn, danh sách phát của bạn</string>
     <string name="backup_restore_title"><![CDATA[Sao lưu & Khôi phục]]></string>
     <string name="backup_title">Bản sao lưu</string>
+    <string name="batch_group_help">Để trống một trường để giữ nguyên giá trị của nó. $1, $2… chèn các nhóm mà mẫu đã bắt được.</string>
+    <string name="batch_invalid_pattern">Mẫu không hợp lệ</string>
+    <string name="batch_match_count">%d bài hát khớp</string>
+    <string name="batch_new_title">Tên bài hát thành %s</string>
+    <string name="batch_nothing_to_change">Hãy điền một trường hoặc chọn ảnh bìa trước</string>
+    <string name="batch_pattern_hint">Mẫu so khớp với đường dẫn tệp, ví dụ Story (\\d+)\\.mp3</string>
+    <string name="batch_processing">Đang ghi %1$d trên %2$d</string>
+    <string name="batch_result">Đã cập nhật %1$d trên %2$d bài hát</string>
+    <string name="batch_tab">Hàng loạt</string>
+    <string name="batch_tag_editor">Trình chỉnh sửa thẻ hàng loạt</string>
     <string name="biography">Tiểu sử</string>
     <string name="black_theme_name">Đen hoàn toàn</string>
     <string name="blacklist">Danh sách đen</string>
@@ -117,6 +128,7 @@ tiếp tục xảy ra hãy \"Xóa dữ liệu ứng dụng\"</string>
     <string name="copied_device_info_to_clipboard">Đã sao chép thông tin thiết bị vào clipboard.</string>
     <string name="could_not_download_album_cover">"Kh\u00f4ng th\u1ec3 t\u1ea3i xu\u1ed1ng \u1ea3nh b\u00eca album ph\u00f9 h\u1ee3p."</string>
     <string name="could_not_scan_files">Không thể quét %d tập tin.</string>
+    <string name="cover_unchanged">Ảnh bìa không đổi</string>
     <string name="create_action">Tạo</string>
     <string name="create_new_backup">Tạo</string>
     <string name="credit_title">Thành viên và cộng tác viên </string>
@@ -386,6 +398,8 @@ tiếp tục xảy ra hãy \"Xóa dữ liệu ứng dụng\"</string>
     <string name="rate_on_google_play_summary">Bạn thích ứng dụng này chứ? Hãy cho chúng tôi biết cảm nhận của bạn trên Cửa hàng Google Play để chúng tôi có thể hoàn thiện sản phẩm tốt hơn nữa nhé</string>
     <string name="recent_albums">Album mới thêm</string>
     <string name="recent_artists">Nghệ sĩ mới thêm</string>
+    <string name="refresh_all_audio">Làm mới toàn bộ thông tin âm thanh</string>
+    <string name="refresh_all_audio_started">Đang làm mới thông tin âm thanh…</string>
     <string name="remove_action">Loại bỏ</string>
     <string name="remove_cover">Xoá ảnh bìa</string>
     <string name="remove_from_blacklist">Xóa khỏi danh sách đen</string>

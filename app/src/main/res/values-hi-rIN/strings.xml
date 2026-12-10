@@ -30,6 +30,7 @@
     <string name="action_play_all">सारे बजाएं</string>
     <string name="action_play_next">आगामी बजाए</string>
     <string name="action_play_pause">बजाएं/स्थगित करें</string>
+    <string name="action_preview">पूर्वावलोकन</string>
     <string name="action_previous">पिछला</string>
     <string name="action_remove_from_favorites">पसंद से हटाए</string>
     <string name="action_remove_from_playing_queue">बजने वाले गीतोकी कतारसे हटाए</string>
@@ -86,6 +87,16 @@
     <string name="backup_restore_settings_summary">अपनी सेटिंग्स को पुनरुद्धार करें।,प्लेलिस्ट</string>
     <string name="backup_restore_title"><![CDATA[अपनी सेटिंग्स को पुनरुद्धार करें।]]></string>
     <string name="backup_title">प्रतिकृति</string>
+    <string name="batch_group_help">मान बना रखने के लिए फ़ील्ड खाली छोड़ें। $1, $2… पैटर्न के कैप्चर किए गए समूह डालते हैं।</string>
+    <string name="batch_invalid_pattern">अमान्य पैटर्न</string>
+    <string name="batch_match_count">%d गाने मेल खाते हैं</string>
+    <string name="batch_new_title">शीर्षक बन जाएगा: %s</string>
+    <string name="batch_nothing_to_change">पहले कोई फ़ील्ड भरें या कोई कवर चुनें</string>
+    <string name="batch_pattern_hint">फ़ाइल पथ से मिलान होने वाला पैटर्न, जैसे Story (\\d+)\\.mp3</string>
+    <string name="batch_processing">%2$d में से %1$d लिख रहा है</string>
+    <string name="batch_result">%2$d में से %1$d गाने अपडेट हुए</string>
+    <string name="batch_tab">प्रचय</string>
+    <string name="batch_tag_editor">बैच टैग संपादक</string>
     <string name="biography">जीवनी</string>
     <string name="black_theme_name">सिर्फ काला</string>
     <string name="blacklist">ब्लैकलिस्ट</string>
@@ -118,6 +129,7 @@
     <string name="copied_device_info_to_clipboard">डिवाइस की जानकारी क्लिपबोर्ड पर कॉपी की गई।</string>
     <string name="could_not_download_album_cover">"\u2019 मेल खाने वाला एल्बम कवर डाउनलोड नहीं किया जा सका।"</string>
     <string name="could_not_scan_files">%d फ़ाइलें स्कैन नहीं की जा सकीं।</string>
+    <string name="cover_unchanged">कवर अपरिवर्तित</string>
     <string name="create_action">बनाएं</string>
     <string name="create_new_backup">बनाएं</string>
     <string name="credit_title">सदस्य और सहयोगी </string>
@@ -387,6 +399,8 @@
     <string name="rate_on_google_play_summary">क्या आपको यह ऐप पसंद है? इसको भेतर बनाने के लिए राए दे।</string>
     <string name="recent_albums">हाल के एल्बम</string>
     <string name="recent_artists">हाल के कलाकार</string>
+    <string name="refresh_all_audio">सभी ऑडियो जानकारी रीफ़्रेश करें</string>
+    <string name="refresh_all_audio_started">ऑडियो जानकारी रीफ़्रेश हो रही है…</string>
     <string name="remove_action">हटाएँ</string>
     <string name="remove_cover">कवर हटा दें</string>
     <string name="remove_from_blacklist">ब्लैकलिस्ट से हटाएँ</string>

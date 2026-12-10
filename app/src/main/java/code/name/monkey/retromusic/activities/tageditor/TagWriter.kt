@@ -11,6 +11,7 @@ import code.name.monkey.retromusic.R
 import code.name.monkey.retromusic.extensions.FORCED_SONG_MAX_ID
 import code.name.monkey.retromusic.extensions.showToast
 import code.name.monkey.retromusic.misc.UpdateToastMediaScannerCompletionListener
+import code.name.monkey.retromusic.model.ArtworkInfo
 import code.name.monkey.retromusic.model.AudioTagInfo
 import code.name.monkey.retromusic.repository.ForcedSongs
 import code.name.monkey.retromusic.service.MusicService.Companion.MEDIA_STORE_CHANGED
@@ -26,6 +27,7 @@ import org.jaudiotagger.audio.exceptions.CannotWriteException
 import org.jaudiotagger.audio.exceptions.InvalidAudioFrameException
 import org.jaudiotagger.audio.exceptions.ReadOnlyFileException
 import org.jaudiotagger.tag.FieldDataInvalidException
+import org.jaudiotagger.tag.FieldKey
 import org.jaudiotagger.tag.TagException
 import org.jaudiotagger.tag.images.AndroidArtwork
 import org.jaudiotagger.tag.images.Artwork
@@ -279,7 +281,8 @@ class TagWriter {
             written
         }
 
-        private fun copyBack(context: Context, uri: Uri, cacheFile: File): Boolean = try {
+        /** Copies an edited cache copy over the song at [uri]. Returns false when that failed. */
+        fun copyBack(context: Context, uri: Uri, cacheFile: File): Boolean = try {
             // "wt" truncates, so a smaller file never keeps trailing bytes of the old one.
             context.contentResolver.openOutputStream(uri, "wt")?.use { output ->
                 cacheFile.inputStream().use { it.copyTo(output) }
@@ -287,6 +290,62 @@ class TagWriter {
         } catch (e: Exception) {
             logFailure(e)
             false
+        }
+
+        /** Compresses the chosen cover once, so that a batch embeds the same picture everywhere. */
+        fun prepareArtwork(context: Context, artworkInfo: ArtworkInfo?): Artwork? {
+            val bitmap = artworkInfo?.artwork ?: return null
+            return try {
+                val albumArtFile = createAlbumArtFile(context).canonicalFile
+                bitmap.compress(Bitmap.CompressFormat.JPEG, 100, albumArtFile.outputStream())
+                AndroidArtwork.createArtworkFromFile(albumArtFile)
+            } catch (e: IOException) {
+                e.printStackTrace()
+                null
+            }
+        }
+
+        /**
+         * Copies the song at [data], a file path or a force-scanned song's document
+         * URI, to the cache and applies [values] and [artworkInfo] to the copy.
+         * The song itself is left alone: the caller decides how the copy goes back.
+         *
+         * @return the edited copy, or null when the song could not be read or written
+         */
+        fun editCacheCopy(
+            context: Context,
+            data: String,
+            values: Map<FieldKey, String>,
+            artwork: Artwork?,
+            artworkInfo: ArtworkInfo?,
+        ): File? {
+            val cacheFile = File(context.cacheDir, "batch_${ForcedSongs.cacheFileName(data)}")
+            return try {
+                if (data.startsWith("content://")) {
+                    ForcedSongs.copyToCache(context, data, cacheFile)
+                } else {
+                    File(data).inputStream().use { input ->
+                        cacheFile.outputStream().use { input.copyTo(it) }
+                    }
+                }
+                val audioFile = AudioFileIO.read(cacheFile)
+                val tag = audioFile.tagOrCreateAndSetDefault
+                for ((key, newValue) in values) {
+                    if (tag.getFirst(key) != newValue) {
+                        if (newValue.isEmpty()) tag.deleteField(key) else tag.setField(key, newValue)
+                    }
+                }
+                if (artworkInfo != null) {
+                    tag.deleteArtworkField()
+                    if (artwork != null) tag.setField(artwork)
+                }
+                audioFile.commit()
+                cacheFile
+            } catch (e: Exception) {
+                logFailure(e)
+                cacheFile.delete()
+                null
+            }
         }
 
         // logE() logs only the message, and inside a coroutine it names the coroutine

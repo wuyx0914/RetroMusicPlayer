@@ -35,6 +35,11 @@
         tools:layout="@layout/fragment_folder" />
 
     <fragment
+        android:id="@+id/action_batch_tag_editor"
+        android:name="code.name.monkey.retromusic.fragments.tageditor.BatchTagEditorFragment"
+        tools:layout="@layout/fragment_batch_tag_editor" />
+
+    <fragment
         android:id="@+id/action_home"
         android:name="code.name.monkey.retromusic.fragments.home.HomeFragment"
         android:label=""

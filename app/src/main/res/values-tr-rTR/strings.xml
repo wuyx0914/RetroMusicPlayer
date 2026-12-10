@@ -30,6 +30,7 @@
     <string name="action_play_all">Hepsini oynat</string>
     <string name="action_play_next">Bir sonrakini oynat</string>
     <string name="action_play_pause">Oynat/Durdur</string>
+    <string name="action_preview">Önizleme</string>
     <string name="action_previous">Önceki</string>
     <string name="action_remove_from_favorites">Favorilerden çıkar</string>
     <string name="action_remove_from_playing_queue">Oynatma sırasından çıkar</string>
@@ -86,6 +87,16 @@
     <string name="backup_restore_settings_summary">Ayarlarınızı, çalma listelerinizi yedekleyin ve geri yükleyin</string>
     <string name="backup_restore_title"><![CDATA[Yedekleme & Geri yükleme]]></string>
     <string name="backup_title">Yedeklemeler</string>
+    <string name="batch_group_help">Değerini korumak için bir alanı boş bırakın. $1, $2… kalıbın yakaladığı grupları ekler.</string>
+    <string name="batch_invalid_pattern">Geçersiz kalıp</string>
+    <string name="batch_match_count">%d şarkı eşleşiyor</string>
+    <string name="batch_new_title">Başlık %s olacak</string>
+    <string name="batch_nothing_to_change">Önce bir alanı doldurun veya bir kapak seçin</string>
+    <string name="batch_pattern_hint">Dosya yoluyla eşleştirilen kalıp, örn. Story (\\d+)\\.mp3</string>
+    <string name="batch_processing">%2$d içinden %1$d yazılıyor</string>
+    <string name="batch_result">%2$d şarkıdan %1$d tanesi güncellendi</string>
+    <string name="batch_tab">Toplu</string>
+    <string name="batch_tag_editor">Toplu etiket düzenleyici</string>
     <string name="biography">Yaşam öyküsü</string>
     <string name="black_theme_name">Sade Siyah</string>
     <string name="blacklist">Kara Liste</string>
@@ -118,6 +129,7 @@
     <string name="copied_device_info_to_clipboard">Cihaz bilgileri panoya kopyalandı.</string>
     <string name="could_not_download_album_cover">"Eşleşen albüm kapağı indirilemedi\u2019."</string>
     <string name="could_not_scan_files">%d dosyası taranamadı.</string>
+    <string name="cover_unchanged">Kapak değişmedi</string>
     <string name="create_action">Oluştur</string>
     <string name="create_new_backup">Oluştur</string>
     <string name="credit_title">Üyeler ve katkıda bulunanlar</string>
@@ -387,6 +399,8 @@
     <string name="rate_on_google_play_summary">Bu uygulamayı beğendiniz mi? Nasıl daha iyi yapabileceğimiz konusunda lütfen Google Play Store\'da bize bildirin</string>
     <string name="recent_albums">Son albümler</string>
     <string name="recent_artists">Son sanatçılar</string>
+    <string name="refresh_all_audio">Tüm ses bilgilerini yenile</string>
+    <string name="refresh_all_audio_started">Ses bilgileri yenileniyor…</string>
     <string name="remove_action">Kaldır</string>
     <string name="remove_cover">Kapağı kaldır</string>
     <string name="remove_from_blacklist">Kara listeden kaldır</string>

@@ -30,6 +30,7 @@
     <string name="action_play_all">Reprodueix-ho tot</string>
     <string name="action_play_next">Reprodueix la següent</string>
     <string name="action_play_pause">Reprodueix/Pausa</string>
+    <string name="action_preview">Previsualitza</string>
     <string name="action_previous">Anterior</string>
     <string name="action_remove_from_favorites">Suprimeix dels preferits</string>
     <string name="action_remove_from_playing_queue">Esborra de la cua de reproducció</string>
@@ -86,6 +87,16 @@
     <string name="backup_restore_settings_summary">Fes una còpia de seguretat i restaura la teva configuració, llistes de reproducció</string>
     <string name="backup_restore_title"><![CDATA[Còpia de Seguretat i Restaurar]]></string>
     <string name="backup_title">Còpies de seguretat</string>
+    <string name="batch_group_help">Deixa un camp buit per conservar el seu valor. $1, $2… insereixen els grups capturats del patró.</string>
+    <string name="batch_invalid_pattern">Patró no vàlid</string>
+    <string name="batch_match_count">%d cançons coincideixen</string>
+    <string name="batch_new_title">El títol passa a ser %s</string>
+    <string name="batch_nothing_to_change">Emplena un camp o tria una portada abans</string>
+    <string name="batch_pattern_hint">Patró comparat amb el camí del fitxer, p. ex. Story (\\d+)\\.mp3</string>
+    <string name="batch_processing">S\'està escrivint %1$d de %2$d</string>
+    <string name="batch_result">S\'han actualitzat %1$d de %2$d cançons</string>
+    <string name="batch_tab">Lot</string>
+    <string name="batch_tag_editor">Editor d\'etiquetes per lots</string>
     <string name="biography">Biografia</string>
     <string name="black_theme_name">Només Negre</string>
     <string name="blacklist">Llista negra</string>
@@ -118,6 +129,7 @@
     <string name="copied_device_info_to_clipboard">S\'ha copiat la informació del dispositiu al porta-retalls.</string>
     <string name="could_not_download_album_cover">"No s\u2019ha pogut baixar una caràtula coincident per a l\u2019àlbum."</string>
     <string name="could_not_scan_files">No s\'han pogut escanejar %d fitxers.</string>
+    <string name="cover_unchanged">Portada sense canvis</string>
     <string name="create_action">Crear</string>
     <string name="create_new_backup">Crear</string>
     <string name="credit_title">Membres i col·laboradors </string>
@@ -387,6 +399,8 @@
     <string name="rate_on_google_play_summary">T\'agrada aquesta aplicació? Feu-nos saber a Google Play Store com podem fer-ho encara millor</string>
     <string name="recent_albums">Àlbums recents</string>
     <string name="recent_artists">Artistes recents</string>
+    <string name="refresh_all_audio">Actualitza toda la informació d\'àudio</string>
+    <string name="refresh_all_audio_started">S\'està actualitzant la informació d\'àudio…</string>
     <string name="remove_action">Esborrar</string>
     <string name="remove_cover">Esborra la portada</string>
     <string name="remove_from_blacklist">Eliminar de la llista negra</string>

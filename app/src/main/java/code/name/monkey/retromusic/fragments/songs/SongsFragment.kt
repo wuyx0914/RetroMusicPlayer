@@ -27,6 +27,7 @@ import code.name.monkey.retromusic.fragments.ReloadType
 import code.name.monkey.retromusic.fragments.base.AbsRecyclerViewCustomGridSizeFragment
 import code.name.monkey.retromusic.helper.MusicPlayerRemote
 import code.name.monkey.retromusic.helper.SortOrder.SongSortOrder
+import code.name.monkey.retromusic.model.Song
 import code.name.monkey.retromusic.util.PreferenceUtil
 import code.name.monkey.retromusic.util.RetroUtil
 
@@ -86,11 +87,17 @@ class SongsFragment : AbsRecyclerViewCustomGridSizeFragment<SongAdapter, GridLay
 
     override fun createAdapter(): SongAdapter {
         val dataSet = if (adapter == null) mutableListOf() else adapter!!.dataSet
-        return SongAdapter(
+        // Unlike the other song lists, this one mixes albums, so the album belongs on the row.
+        return object : SongAdapter(
             requireActivity(),
             dataSet,
             itemLayoutRes()
-        )
+        ) {
+            override fun getSongText(song: Song): String =
+                listOf(super.getSongText(song), song.albumName)
+                    .filter { it.isNotBlank() }
+                    .joinToString(" - ")
+        }
     }
 
     override fun loadGridSize(): Int {

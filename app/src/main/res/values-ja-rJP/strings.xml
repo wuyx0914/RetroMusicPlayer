@@ -30,6 +30,7 @@
     <string name="action_play_all">全て再生</string>
     <string name="action_play_next">次に再生する</string>
     <string name="action_play_pause">再生/一時停止</string>
+    <string name="action_preview">プレビュー</string>
     <string name="action_previous">前</string>
     <string name="action_remove_from_favorites">お気に入りから削除</string>
     <string name="action_remove_from_playing_queue">再生キューから削除</string>
@@ -84,6 +85,16 @@
     <string name="backup_restore_settings_summary">設定、プレイリストのバックアップと復元</string>
     <string name="backup_restore_title"><![CDATA[バックアップと復元]]></string>
     <string name="backup_title">バックアップ</string>
+    <string name="batch_group_help">値を保持するには欄を空のままにしてください。$1、$2… はパターンがキャプチャしたグループを挿入します。</string>
+    <string name="batch_invalid_pattern">パターンが無効です</string>
+    <string name="batch_match_count">%d 曲が一致</string>
+    <string name="batch_new_title">タイトルが %s になります</string>
+    <string name="batch_nothing_to_change">先に欄を入力するかカバーを選んでください</string>
+    <string name="batch_pattern_hint">ファイルのパスに照合するパターン（例: Story (\\d+)\\.mp3）</string>
+    <string name="batch_processing">%2$d 件中 %1$d 件を書き込み中</string>
+    <string name="batch_result">%2$d 曲中 %1$d 曲を更新しました</string>
+    <string name="batch_tab">一括</string>
+    <string name="batch_tag_editor">一括タグ編集</string>
     <string name="biography">説明</string>
     <string name="black_theme_name">ダークテーマ時に漆黒にする</string>
     <string name="blacklist">ブラックリスト</string>
@@ -116,6 +127,7 @@
     <string name="copied_device_info_to_clipboard">端末情報をコピー</string>
     <string name="could_not_download_album_cover">"\u9069\u5207\u306a\u30a2\u30eb\u30d0\u30e0\u30a2\u30fc\u30c8\u3092\u30c0\u30a6\u30f3\u30ed\u30fc\u30c9\u3067\u304d\u307e\u305b\u3093\u3067\u3057\u305f"</string>
     <string name="could_not_scan_files">%d のファイルをスキャンできませんでした</string>
+    <string name="cover_unchanged">カバーは変更しません</string>
     <string name="create_action">作成</string>
     <string name="create_new_backup">作成</string>
     <string name="credit_title">メンバーと貢献者</string>
@@ -386,6 +398,8 @@
     <string name="rate_on_google_play_summary">このアプリを気に入っていただけましたか？ぜひGoogle Playストアで、もっと良くするためのご意見を聞かせてください</string>
     <string name="recent_albums">最近のアルバム</string>
     <string name="recent_artists">最近のアーティスト</string>
+    <string name="refresh_all_audio">すべての音声情報を更新</string>
+    <string name="refresh_all_audio_started">音声情報を更新しています…</string>
     <string name="remove_action">削除</string>
     <string name="remove_cover">ジャケットを削除</string>
     <string name="remove_from_blacklist">ブラックリストから削除</string>

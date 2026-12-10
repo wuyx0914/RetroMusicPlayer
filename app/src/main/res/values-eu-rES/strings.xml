@@ -26,6 +26,7 @@
     <string name="action_play_all">Play all</string>
     <string name="action_play_next">Hurrengoa erreproduzitu</string>
     <string name="action_play_pause">Erreproduzitu/Pausatu</string>
+    <string name="action_preview">Aurrebista</string>
     <string name="action_previous">Aurrekoa</string>
     <string name="action_remove_from_favorites">Kendu gogokoetatik</string>
     <string name="action_remove_from_playing_queue">Erreprodukzio ilaratik kendu</string>
@@ -76,6 +77,16 @@
     <string name="audio_focus_denied">Audio fokatzea ukatua</string>
     <string name="audio_settings_summary">Aldatu soinu ezarpenak eta doitu nahasgailuaren kontrolak</string>
     <string name="auto">Automatikoa</string>
+    <string name="batch_group_help">Utzi eremua hutsik bere balioa gordetzeko. $1, $2… ereduak harrapatutako taldeak txertatzen dituzte.</string>
+    <string name="batch_invalid_pattern">Eredu baliogabea</string>
+    <string name="batch_match_count">%d abesti bat datoz</string>
+    <string name="batch_new_title">Izenburua %s bihurtzen da</string>
+    <string name="batch_nothing_to_change">Bete eremu bat edo aukeratu azal bat lehenengo</string>
+    <string name="batch_pattern_hint">Fitxategiaren bidearekin bat datorren eredua, adib. Story (\\d+)\\.mp3</string>
+    <string name="batch_processing">%1$d / %2$d idazten</string>
+    <string name="batch_result">%2$d abestitatik %1$d eguneratu dira</string>
+    <string name="batch_tab">Sorta</string>
+    <string name="batch_tag_editor">Tag sorta-editorea</string>
     <string name="biography">Biografia</string>
     <string name="black_theme_name">Beltza bakarrik</string>
     <string name="blacklist">Zerrenda beltza</string>
@@ -101,6 +112,7 @@
     <string name="copied_device_info_to_clipboard">Gailuaren informazioa arbelean kopiatuta</string>
     <string name="could_not_download_album_cover">"Ezin izan da bat datorren albumaren azalik deskargatu"</string>
     <string name="could_not_scan_files">Ezin izan dira %d fitxategiak eskaneatu</string>
+    <string name="cover_unchanged">Azala aldatu gabe</string>
     <string name="create_action">Sortu</string>
     <string name="credit_title">Kideak eta laguntzaileak</string>
     <string name="currently_listening_to_x_by_x">%2$s-(r)en %1$s entzuten ari zara</string>
@@ -298,6 +310,8 @@
     <string name="rate_on_google_play_summary">Aplikazioa gustatzen zaizu? Esan iezaguzu Google Play Store-n nola hobetu dezakegun</string>
     <string name="recent_albums">Azken albumak</string>
     <string name="recent_artists">Azken artistak</string>
+    <string name="refresh_all_audio">Eguneratu audio-informazio guztia</string>
+    <string name="refresh_all_audio_started">Audio-informazioa eguneratzen…</string>
     <string name="remove_action">Kendu</string>
     <string name="remove_cover">Azala kendu</string>
     <string name="remove_from_blacklist">Zerrenda beltzetik kendu</string>

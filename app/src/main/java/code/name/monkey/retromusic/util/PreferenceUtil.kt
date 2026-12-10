@@ -147,7 +147,8 @@ object PreferenceUtil {
         CategoryInfo(CategoryInfo.Category.Playlists, true),
         CategoryInfo(CategoryInfo.Category.Genres, false),
         CategoryInfo(CategoryInfo.Category.Folder, false),
-        CategoryInfo(CategoryInfo.Category.Search, false)
+        CategoryInfo(CategoryInfo.Category.Search, false),
+        CategoryInfo(CategoryInfo.Category.BatchTagEditor, false)
     )
 
     var libraryCategory: List<CategoryInfo>
@@ -160,7 +161,12 @@ object PreferenceUtil {
                 gson.toJson(defaultCategories, collectionType)
             )
             return try {
-                Gson().fromJson(data, collectionType)
+                val stored: List<CategoryInfo> = Gson().fromJson(data, collectionType)
+                // A tab added in an update never reaches the "Library categories" list of
+                // an existing install unless it is appended here.
+                stored + defaultCategories.filter { default ->
+                    stored.none { it.category == default.category }
+                }
             } catch (e: JsonSyntaxException) {
                 e.printStackTrace()
                 return defaultCategories

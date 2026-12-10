@@ -30,6 +30,7 @@
     <string name="action_play_all">Відтворити усі</string>
     <string name="action_play_next">Відтворити наступною</string>
     <string name="action_play_pause">Відтворення/Пауза</string>
+    <string name="action_preview">Попередній перегляд</string>
     <string name="action_previous">Попередній</string>
     <string name="action_remove_from_favorites">Вилучити з обраного</string>
     <string name="action_remove_from_playing_queue">Вилучити з черги відтворення</string>
@@ -90,6 +91,16 @@
     <string name="backup_restore_settings_summary">Резервне копіювання та відновлення налаштувань, плейлистів</string>
     <string name="backup_restore_title"><![CDATA[Резервне копіювання та відновлення]]></string>
     <string name="backup_title">Резервні копії</string>
+    <string name="batch_group_help">Залиште поле порожнім, щоб зберегти його значення. $1, $2… вставляють групи, захоплені шаблоном.</string>
+    <string name="batch_invalid_pattern">Недійсний шаблон</string>
+    <string name="batch_match_count">Знайдено пісень: %d</string>
+    <string name="batch_new_title">Назва стане: %s</string>
+    <string name="batch_nothing_to_change">Спочатку заповніть поле або виберіть обкладинку</string>
+    <string name="batch_pattern_hint">Шаблон порівнюється зі шляхом до файлу, напр. Story (\\d+)\\.mp3</string>
+    <string name="batch_processing">Запис %1$d з %2$d</string>
+    <string name="batch_result">Оновлено %1$d з %2$d пісень</string>
+    <string name="batch_tab">Пакет</string>
+    <string name="batch_tag_editor">Пакетний редактор тегів</string>
     <string name="biography">Життєпис</string>
     <string name="black_theme_name">Чорний</string>
     <string name="blacklist">Чорний список</string>
@@ -122,6 +133,7 @@
     <string name="copied_device_info_to_clipboard">Скопійовано інформацію про пристрій у буфер обміну.</string>
     <string name="could_not_download_album_cover">"Не вдалося завантажити відповідну обкладинку альбому."</string>
     <string name="could_not_scan_files">Не вдалося просканувати %d файлів.</string>
+    <string name="cover_unchanged">Обкладинка без змін</string>
     <string name="create_action">Створити</string>
     <string name="create_new_backup">Створити</string>
     <string name="credit_title">Учасники та меценати </string>
@@ -391,6 +403,8 @@
     <string name="rate_on_google_play_summary">Подобається цей застосунок? Напишіть відгук нам у Google Play Store, як ми можемо зробити його ще кращим</string>
     <string name="recent_albums">Останні альбоми</string>
     <string name="recent_artists">Останні виконавці</string>
+    <string name="refresh_all_audio">Оновити всі дані про аудіо</string>
+    <string name="refresh_all_audio_started">Оновлення даних про аудіо…</string>
     <string name="remove_action">Вилучити</string>
     <string name="remove_cover">Видалити обкладинку</string>
     <string name="remove_from_blacklist">Видалити з чорного списку</string>

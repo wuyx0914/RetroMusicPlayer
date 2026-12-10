@@ -30,6 +30,7 @@
     <string name="action_play_all">Tout lire</string>
     <string name="action_play_next">Lire juste après</string>
     <string name="action_play_pause">Lecture / Pause</string>
+    <string name="action_preview">Aperçu</string>
     <string name="action_previous">Précédent</string>
     <string name="action_remove_from_favorites">Supprimer des favoris</string>
     <string name="action_remove_from_playing_queue">Supprimer de la file d\'attente</string>
@@ -86,6 +87,16 @@
     <string name="backup_restore_settings_summary">Sauvegarder et restaurer vos paramètres, vos listes de lecture</string>
     <string name="backup_restore_title"><![CDATA[Sauvegarder & Restaurer]]></string>
     <string name="backup_title">Sauvegardes</string>
+    <string name="batch_group_help">Laissez un champ vide pour conserver sa valeur. $1, $2… insèrent les groupes capturés par le motif.</string>
+    <string name="batch_invalid_pattern">Motif non valide</string>
+    <string name="batch_match_count">%d chansons correspondent</string>
+    <string name="batch_new_title">Le titre devient %s</string>
+    <string name="batch_nothing_to_change">Remplissez un champ ou choisissez d\'abord une pochette</string>
+    <string name="batch_pattern_hint">Motif comparé au chemin du fichier, p. ex. Story (\\d+)\\.mp3</string>
+    <string name="batch_processing">Écriture de %1$d sur %2$d</string>
+    <string name="batch_result">%1$d chansons sur %2$d mises à jour</string>
+    <string name="batch_tab">Lot</string>
+    <string name="batch_tag_editor">Éditeur de tags par lot</string>
     <string name="biography">Biographie</string>
     <string name="black_theme_name">Noir Complet</string>
     <string name="blacklist">Liste noire</string>
@@ -118,6 +129,7 @@
     <string name="copied_device_info_to_clipboard">Informations sur l’appareil copiées dans le presse-papier.</string>
     <string name="could_not_download_album_cover">"Impossible de télécharger une image d’album correspondante."</string>
     <string name="could_not_scan_files">Les fichiers %d n\'ont pas pu être scanné.</string>
+    <string name="cover_unchanged">Pochette inchangée</string>
     <string name="create_action">Créer</string>
     <string name="create_new_backup">Créer</string>
     <string name="credit_title">Membres et contributeurs </string>
@@ -387,6 +399,8 @@
     <string name="rate_on_google_play_summary">Vous aimez cette application ? Dites-nous sur Google Play Store comment nous pourrions l\'améliorer davantage</string>
     <string name="recent_albums">Albums récents</string>
     <string name="recent_artists">Artistes récents</string>
+    <string name="refresh_all_audio">Actualiser toutes les infos audio</string>
+    <string name="refresh_all_audio_started">Actualisation des infos audio…</string>
     <string name="remove_action">Supprimer</string>
     <string name="remove_cover">Supprimer la pochette</string>
     <string name="remove_from_blacklist">Supprimer de la liste noire</string>

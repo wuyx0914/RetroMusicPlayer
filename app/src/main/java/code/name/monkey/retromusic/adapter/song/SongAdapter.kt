@@ -22,6 +22,7 @@ import android.view.LayoutInflater
 import android.view.MenuItem
 import android.view.View
 import android.view.ViewGroup
+import android.widget.TextView
 import androidx.core.content.ContextCompat
 import androidx.core.os.bundleOf
 import androidx.core.view.isGone
@@ -49,6 +50,7 @@ import code.name.monkey.retromusic.util.RetroUtil
 import code.name.monkey.retromusic.util.color.MediaNotificationProcessor
 import com.bumptech.glide.Glide
 import me.zhanghai.android.fastscroll.PopupTextProvider
+import java.text.NumberFormat
 
 /**
  * Created by hemanths on 13/08/17.
@@ -100,11 +102,8 @@ open class SongAdapter(
         holder.itemView.isActivated = isChecked
         holder.menu?.isGone = isChecked
         holder.title?.text = getSongTitle(song)
-        
-        // Format artist names using ArtistSeparator
-        val formattedArtistName = ArtistSeparator.split(getSongText(song)).joinToString(", ")
-        holder.text?.text = formattedArtistName
-        holder.text2?.text = formattedArtistName
+        holder.text?.text = getSongText(song)
+        holder.text2?.text = getSongText(song)
 
         if (MusicPlayerRemote.currentSong.id == song.id) {
             val context = holder.title?.context
@@ -159,13 +158,25 @@ open class SongAdapter(
             })
     }
 
+    /**
+     * Shows the row's place in the list in its number slot: the place as shown,
+     * so a search renumbers what it finds. Only the layouts of numbered lists
+     * have that slot.
+     */
+    protected fun numberRow(holder: ViewHolder, position: Int) {
+        holder.itemView.findViewById<TextView>(R.id.songNumber)?.apply {
+            isVisible = true
+            text = NumberFormat.getIntegerInstance().format(position + 1)
+        }
+    }
+
     private fun getSongTitle(song: Song): String {
         return song.title
     }
 
-    private fun getSongText(song: Song): String {
-        return song.artistName
-    }
+    /** The line under the title: the artist names, with their separators cleaned up. */
+    protected open fun getSongText(song: Song): String =
+        ArtistSeparator.split(song.artistName).joinToString(", ")
 
     private fun getSongText2(song: Song): String {
         return song.albumName

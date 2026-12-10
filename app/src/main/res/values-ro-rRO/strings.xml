@@ -30,6 +30,7 @@
     <string name="action_play_all">Redă-le pe toate</string>
     <string name="action_play_next">Redă urmatorul</string>
     <string name="action_play_pause">Redați/Opriți</string>
+    <string name="action_preview">Previzualizare</string>
     <string name="action_previous">Anterior</string>
     <string name="action_remove_from_favorites">Șterge din favorite</string>
     <string name="action_remove_from_playing_queue">Șterge din coada de redare</string>
@@ -88,6 +89,16 @@
     <string name="backup_restore_settings_summary">Salvează și restaurează setările, listele de redare</string>
     <string name="backup_restore_title"><![CDATA[Copie de rezervă și restaurare]]></string>
     <string name="backup_title">Copii de rezervă</string>
+    <string name="batch_group_help">Lasă un câmp gol pentru a păstra valoarea lui. $1, $2… inserează grupurile capturate de tipar.</string>
+    <string name="batch_invalid_pattern">Tipar nevalid</string>
+    <string name="batch_match_count">%d melodii se potrivesc</string>
+    <string name="batch_new_title">Titlul devine %s</string>
+    <string name="batch_nothing_to_change">Completează un câmp sau alege o copertă mai întâi</string>
+    <string name="batch_pattern_hint">Tipar comparat cu calea fișierului, de ex. Story (\\d+)\\.mp3</string>
+    <string name="batch_processing">Se scrie %1$d din %2$d</string>
+    <string name="batch_result">%1$d din %2$d melodii actualizate</string>
+    <string name="batch_tab">Lot</string>
+    <string name="batch_tag_editor">Editor de etichete în lot</string>
     <string name="biography">Biografie</string>
     <string name="black_theme_name">Negru</string>
     <string name="blacklist">Lista neagră</string>
@@ -120,6 +131,7 @@
     <string name="copied_device_info_to_clipboard">Informațiile dispozitivului au fost copiate în clipboard.</string>
     <string name="could_not_download_album_cover">"Nu s-a putut desc\u0103rca o copert\u0103 de album corespunz\u0103toare."</string>
     <string name="could_not_scan_files">Nu s-au putut scana %d fișiere</string>
+    <string name="cover_unchanged">Copertă neschimbată</string>
     <string name="create_action">Crează</string>
     <string name="create_new_backup">Crează</string>
     <string name="credit_title">Membri și contribuitori </string>
@@ -389,6 +401,8 @@
     <string name="rate_on_google_play_summary">Dacă vă place această aplicație, anunțați-ne în magazinul Google Play pentru a oferi o experiență mai bună</string>
     <string name="recent_albums">Albume recente</string>
     <string name="recent_artists">Artişti recenţi</string>
+    <string name="refresh_all_audio">Reîmprospătează toate informațiile audio</string>
+    <string name="refresh_all_audio_started">Se reîmprospătează informațiile audio…</string>
     <string name="remove_action">Eliminare</string>
     <string name="remove_cover">Eliminare copertă</string>
     <string name="remove_from_blacklist">Eliminare din lista neagră</string>

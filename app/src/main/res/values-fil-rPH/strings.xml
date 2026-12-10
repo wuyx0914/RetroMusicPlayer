@@ -30,6 +30,7 @@
     <string name="action_play_all">I-play lahat</string>
     <string name="action_play_next">I-play ang kasunod</string>
     <string name="action_play_pause">I-play/I-pause</string>
+    <string name="action_preview">I-preview</string>
     <string name="action_previous">Mga nauna</string>
     <string name="action_remove_from_favorites">Alisin sa mga paborito</string>
     <string name="action_remove_from_playing_queue">Alisin sa playing queue</string>
@@ -86,6 +87,16 @@
     <string name="backup_restore_settings_summary">Backup at i-restore ang iyong mga setting, at mga playlist</string>
     <string name="backup_restore_title"><![CDATA[Mag-Backup & Mag-Restore]]></string>
     <string name="backup_title">Mga Backup</string>
+    <string name="batch_group_help">Iwanang blanko ang field para mapanatili ang halaga nito. Ang $1, $2… ay naglalagay ng mga group na nahuli ng pattern.</string>
+    <string name="batch_invalid_pattern">Hindi wastong pattern</string>
+    <string name="batch_match_count">%d ang mga kantong tumugma</string>
+    <string name="batch_new_title">Ang pamagat ay magiging %s</string>
+    <string name="batch_nothing_to_change">Mag-fill in muna ng field o pumili ng cover</string>
+    <string name="batch_pattern_hint">Pattern na itinutugma sa path ng file, hal. Story (\\d+)\\.mp3</string>
+    <string name="batch_processing">Sumusulat ng %1$d sa %2$d</string>
+    <string name="batch_result">Na-update ang %1$d sa %2$d na kanta</string>
+    <string name="batch_tab">Batch</string>
+    <string name="batch_tag_editor">Batch tag editor</string>
     <string name="biography">Talambuhay</string>
     <string name="black_theme_name">Itim Lamang</string>
     <string name="blacklist">Blacklist</string>
@@ -118,6 +129,7 @@
     <string name="copied_device_info_to_clipboard">Kinopya ang impormasyon ng device sa clipboard.</string>
     <string name="could_not_download_album_cover">"Hindi makapag-download ng katugmang cover ng album."</string>
     <string name="could_not_scan_files">Hindi ma-scan ang %d files.</string>
+    <string name="cover_unchanged">Hindi nabagong cover</string>
     <string name="create_action">Lumikha</string>
     <string name="create_new_backup">Lumikha</string>
     <string name="credit_title">Mga Miyembro at Kontribyutor </string>
@@ -387,6 +399,8 @@
     <string name="rate_on_google_play_summary">Gustung-gusto ang app na ito? Ipaalam sa amin sa Google Play Store kung paano namin ito mapapahusay</string>
     <string name="recent_albums">Mga kamakailang album</string>
     <string name="recent_artists">Mga kamakailang artista</string>
+    <string name="refresh_all_audio">I-refresh ang lahat ng audio info</string>
+    <string name="refresh_all_audio_started">Ina-refresh ang audio info…</string>
     <string name="remove_action">Alisin</string>
     <string name="remove_cover">Alisin ang cover</string>
     <string name="remove_from_blacklist">Alisin sa blacklist</string>

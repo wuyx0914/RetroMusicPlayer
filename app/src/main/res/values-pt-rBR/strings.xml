@@ -30,6 +30,7 @@
     <string name="action_play_all">Reproduzir todas</string>
     <string name="action_play_next">Tocar em seguida</string>
     <string name="action_play_pause">Reproduzir/Pausar</string>
+    <string name="action_preview">Visualizar</string>
     <string name="action_previous">Anterior</string>
     <string name="action_remove_from_favorites">Remover dos favoritos</string>
     <string name="action_remove_from_playing_queue">Remover da fila</string>
@@ -86,6 +87,16 @@
     <string name="backup_restore_settings_summary">Fazer backup e restauração das suas configurações, playlists, etc.</string>
     <string name="backup_restore_title"><![CDATA[Backup e Restauração]]></string>
     <string name="backup_title">Backups</string>
+    <string name="batch_group_help">Deixe um campo vazio para manter o valor. $1, $2… inserem os grupos capturados pelo padrão.</string>
+    <string name="batch_invalid_pattern">Padrão inválido</string>
+    <string name="batch_match_count">%d músicas correspondem</string>
+    <string name="batch_new_title">O título passa a ser %s</string>
+    <string name="batch_nothing_to_change">Preencha um campo ou escolha uma capa antes</string>
+    <string name="batch_pattern_hint">Padrão comparado com o caminho do arquivo, ex.: Story (\\d+)\\.mp3</string>
+    <string name="batch_processing">Gravando %1$d de %2$d</string>
+    <string name="batch_result">%1$d de %2$d músicas atualizadas</string>
+    <string name="batch_tab">Lote</string>
+    <string name="batch_tag_editor">Editor de tags em lote</string>
     <string name="biography">Biografia</string>
     <string name="black_theme_name">Totalmente preto</string>
     <string name="blacklist">Lista negra</string>
@@ -118,6 +129,7 @@
     <string name="copied_device_info_to_clipboard">Informações do dispositivo copiadas para a área de transferência.</string>
     <string name="could_not_download_album_cover">"Não foi possível baixar a capa do álbum correspondente."</string>
     <string name="could_not_scan_files">Não foi possível escanear %d arquivos.</string>
+    <string name="cover_unchanged">Capa sem alteração</string>
     <string name="create_action">Criar</string>
     <string name="create_new_backup">Criar</string>
     <string name="credit_title">Membros e contribuidores</string>
@@ -387,6 +399,8 @@
     <string name="rate_on_google_play_summary">Adorou este aplicativo? Informe-nos na Google Play Store como podemos melhorá-lo</string>
     <string name="recent_albums">Álbuns recentes</string>
     <string name="recent_artists">Artistas recentes</string>
+    <string name="refresh_all_audio">Atualizar todas as informações de áudio</string>
+    <string name="refresh_all_audio_started">Atualizando as informações de áudio…</string>
     <string name="remove_action">Remover</string>
     <string name="remove_cover">Remover capa</string>
     <string name="remove_from_blacklist">Remover da lista negra</string>

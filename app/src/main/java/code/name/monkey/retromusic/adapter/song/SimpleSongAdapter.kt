@@ -37,9 +37,7 @@ class SimpleSongAdapter(
 
     override fun onBindViewHolder(holder: ViewHolder, position: Int) {
         super.onBindViewHolder(holder, position)
-        val fixedTrackNumber = MusicUtil.getFixedTrackNumber(dataSet[position].trackNumber)
-
-        holder.imageText?.text = if (fixedTrackNumber > 0) fixedTrackNumber.toString() else "-"
+        numberRow(holder, position)
         holder.time?.text = MusicUtil.getReadableDurationString(dataSet[position].duration)
     }
 

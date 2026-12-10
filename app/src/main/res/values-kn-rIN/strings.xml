@@ -30,6 +30,7 @@
     <string name="action_play_all">ಎಲ್ಲಾವನ್ನು ಪ್ಲೇ ಮಾಡಿ</string>
     <string name="action_play_next">ಮುಂದಿನದನ್ನು ಪ್ಲೇ ಮಾಡಿ</string>
     <string name="action_play_pause">ಪ್ಲೇ/ವಿರಾಮ</string>
+    <string name="action_preview">ಮುನ್ನೋಟ</string>
     <string name="action_previous">ಹಿಂದಿನದು</string>
     <string name="action_remove_from_favorites">ಮೆಚ್ಚಿನವುಗಳಿಂದ ತೆಗೆಯಿರಿ</string>
     <string name="action_remove_from_playing_queue">ಚಲಿಸುವ ಪಟ್ಟಿಯಿಂದ ತೆಗೆಯಿರಿ</string>
@@ -86,6 +87,16 @@
     <string name="backup_restore_settings_summary">ನಿಮ್ಮ ಸಂಯೋಜನೆಗಳನ್ನು, ಪ್ಲೇಲಿಸ್ಟ್ಗಳನ್ನು ಬ್ಯಾಕಪ್ ಮಾಡಿ ಮತ್ತು ಮರುಸ್ಥಾಪಿಸಿ</string>
     <string name="backup_restore_title"><![CDATA[ಬ್ಯಾಕ್ಅಪ್ ಮತ್ತು ಮರುಸ್ಥಾಪನೆ]]></string>
     <string name="backup_title">ಬ್ಯಾಕಪ್‍ಗಳು</string>
+    <string name="batch_group_help">ಮೌಲ್ಯವನ್ನು ಉಳಿಸಿಕೊಳ್ಳಲು ಕ್ಷೇತ್ರವನ್ನು ಖಾಲಿ ಬಿಡಿ. $1, $2… ಮಾದರಿ ಹಿಡಿದಿರುವ ಗುಂಪುಗಳನ್ನು ಸೇರಿಸುತ್ತವೆ.</string>
+    <string name="batch_invalid_pattern">ಅಮಾನ್ಯ ಮಾದರಿ</string>
+    <string name="batch_match_count">%d ಹಾಡುಗಳು ಹೊಂದಿಕೆಯಾಗಿವೆ</string>
+    <string name="batch_new_title">ಶೀರ್ಷಿಕೆ %s ಆಗುತ್ತದೆ</string>
+    <string name="batch_nothing_to_change">ಮೊದಲು ಕ್ಷೇತ್ರವನ್ನು ಭರ್ತಿ ಮಾಡಿ ಅಥವಾ ಕವರ್ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="batch_pattern_hint">ಫೈಲ್ ಮಾರ್ಗದೊಂದಿಗೆ ಹೊಂದಿಸುವ ಮಾದರಿ, ಉದಾ. Story (\\d+)\\.mp3</string>
+    <string name="batch_processing">%2$d ರಲ್ಲಿ %1$d ಬರೆಯಲಾಗುತ್ತಿದೆ</string>
+    <string name="batch_result">%2$d ಹಾಡುಗಳಲ್ಲಿ %1$d ನವೀಕರಿಸಲಾಗಿದೆ</string>
+    <string name="batch_tab">ಬ್ಯಾಚ್</string>
+    <string name="batch_tag_editor">ಬ್ಯಾಚ್ ಟ್ಯಾಗ್ ಸಂಪಾದಕ</string>
     <string name="biography">ಜೀವನಚರಿತ್ರೆ</string>
     <string name="black_theme_name">ಜಸ್ಟ್ ಬ್ಲಾಕ್</string>
     <string name="blacklist">ಕಪ್ಪುಪಟ್ಟಿ</string>
@@ -118,6 +129,7 @@
     <string name="copied_device_info_to_clipboard">ಕ್ಲಿಪ್‌ಬೋರ್ಡ್‌ಗೆ ಸಾಧನದ ಮಾಹಿತಿಯನ್ನು ನಕಲಿಸಲಾಗಿದೆ.</string>
     <string name="could_not_download_album_cover">"ಹೊಂದಾಣಿಕೆಯ ಆಲ್ಬಮ್ ಕವರ್ ಅನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ."</string>
     <string name="could_not_scan_files">%d ಫೈಲ್ಗಳನ್ನು ಹುಡುಕಲಾಗಿಲ್ಲ.</string>
+    <string name="cover_unchanged">ಕವರ್ ಬದಲಾಗಿಲ್ಲ</string>
     <string name="create_action">ರಚಿಸಿ</string>
     <string name="create_new_backup">ರಚಿಸಿ</string>
     <string name="credit_title">ಸದಸ್ಯರು ಮತ್ತು ಕೊಡುಗೆದಾರರು </string>
@@ -388,6 +400,8 @@
     <string name="rate_on_google_play_summary">ಈ ಅಪ್ಲಿಕೇಶನ್ ಇಷ್ಟಪಡುತ್ತೀರಾ? ನಾವು ಅದನ್ನು ಇನ್ನಷ್ಟು ಉತ್ತಮಗೊಳಿಸುವುದು ಹೇಗೆ ಎಂಬುದನ್ನು Google Play Store ನಲ್ಲಿ ನಮಗೆ ತಿಳಿಸಿ</string>
     <string name="recent_albums">ಇತ್ತೀಚಿನ ಆಲ್ಬಮ್‌ಗಳು</string>
     <string name="recent_artists">ಇತ್ತೀಚಿನ ಕಲಾವಿದರು</string>
+    <string name="refresh_all_audio">ಎಲ್ಲಾ ಆಡಿಯೋ ಮಾಹಿತಿಯನ್ನು ರಿಫ್ರೆಶ್ ಮಾಡಿ</string>
+    <string name="refresh_all_audio_started">ಆಡಿಯೋ ಮಾಹಿತಿಯನ್ನು ರಿಫ್ರೆಶ್ ಮಾಡಲಾಗುತ್ತಿದೆ…</string>
     <string name="remove_action">ತೆಗೆದುಹಾಕಿ</string>
     <string name="remove_cover">ಕವರ್ ತೆಗೆದುಹಾಕಿ</string>
     <string name="remove_from_blacklist">ಕಪ್ಪುಪಟ್ಟಿಯಿಂದ ತೆಗೆದುಹಾಕಿ</string>

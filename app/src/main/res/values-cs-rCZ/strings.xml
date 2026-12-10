@@ -30,6 +30,7 @@
     <string name="action_play_all">Přehrát vše</string>
     <string name="action_play_next">Přehrát další</string>
     <string name="action_play_pause">Přehrát/Pozastavit</string>
+    <string name="action_preview">Náhled</string>
     <string name="action_previous">Předchozí</string>
     <string name="action_remove_from_favorites">Odstranit z oblíbených</string>
     <string name="action_remove_from_playing_queue">Odstranit z fronty přehrávání</string>
@@ -90,6 +91,16 @@
     <string name="backup_restore_settings_summary">Zálohovat a obnovit nastavení, seznamy skladeb</string>
     <string name="backup_restore_title"><![CDATA[Záloha a obnova]]></string>
     <string name="backup_title">Zálohy</string>
+    <string name="batch_group_help">Pole nechte prázdné, aby si zachovalo svou hodnotu. $1, $2… vkládají skupiny zachycené vzorem.</string>
+    <string name="batch_invalid_pattern">Neplatný vzor</string>
+    <string name="batch_match_count">%d skladeb odpovídá</string>
+    <string name="batch_new_title">Název se změní na %s</string>
+    <string name="batch_nothing_to_change">Nejprve vyplňte pole nebo zvolte obal</string>
+    <string name="batch_pattern_hint">Vzor porovnávaný s cestou k souboru, např. Story (\\d+)\\.mp3</string>
+    <string name="batch_processing">Zapisuje se %1$d z %2$d</string>
+    <string name="batch_result">Aktualizováno %1$d z %2$d skladeb</string>
+    <string name="batch_tab">Dávkově</string>
+    <string name="batch_tag_editor">Hromadný editor značek</string>
     <string name="biography">Bio</string>
     <string name="black_theme_name">Jen černá</string>
     <string name="blacklist">Černá listina</string>
@@ -122,6 +133,7 @@
     <string name="copied_device_info_to_clipboard">Informace o zařízení zkopírovány do schránky.</string>
     <string name="could_not_download_album_cover">"Nelze stáhnout odpovídající obrázek alba."</string>
     <string name="could_not_scan_files">Nelze skenovat %d soubory.</string>
+    <string name="cover_unchanged">Obal beze změny</string>
     <string name="create_action">Vytvořit</string>
     <string name="create_new_backup">Vytvořit</string>
     <string name="credit_title">Členové a přispěvatelé </string>
@@ -391,6 +403,8 @@
     <string name="rate_on_google_play_summary">Zanechte pozitivní hodnocení na Google Play pokud máte rádi Retro music.</string>
     <string name="recent_albums">Nedávná alba</string>
     <string name="recent_artists">Nedávní umělci</string>
+    <string name="refresh_all_audio">Obnovit všechny informace o zvuku</string>
+    <string name="refresh_all_audio_started">Obnovování informací o zvuku…</string>
     <string name="remove_action">Odstranit</string>
     <string name="remove_cover">Odstranit obal</string>
     <string name="remove_from_blacklist">Odstranit z černé listiny</string>

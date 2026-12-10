@@ -38,6 +38,23 @@
                 tools:ignore="ContentDescription"
                 tools:visibility="visible" />
 
+            <!-- Shown by the playlist, where every row carries its place in the list. -->
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/songNumber"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:minWidth="32dp"
+                android:paddingStart="0dp"
+                android:paddingEnd="8dp"
+                android:textAppearance="@style/TextViewBody2"
+                android:textColor="?android:attr/textColorSecondary"
+                android:visibility="gone"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toEndOf="@id/drag_view"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:text="1" />
+
 
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/imageContainer"
@@ -47,7 +64,7 @@
                 android:transitionGroup="true"
                 app:cardCornerRadius="4dp"
                 app:layout_constraintBottom_toBottomOf="parent"
-                app:layout_constraintStart_toEndOf="@id/drag_view"
+                app:layout_constraintStart_toEndOf="@id/songNumber"
                 app:layout_constraintTop_toTopOf="parent">
 
                 <com.google.android.material.imageview.ShapeableImageView

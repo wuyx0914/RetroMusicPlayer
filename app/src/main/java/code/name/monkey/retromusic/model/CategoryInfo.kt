@@ -28,7 +28,9 @@ data class CategoryInfo(
     enum class Category(
         val id: Int,
         @StringRes val stringRes: Int,
-        @DrawableRes val icon: Int
+        @DrawableRes val icon: Int,
+        /** Label of the bottom tab; [stringRes] stays the name in the Library categories list. */
+        @StringRes val tabStringRes: Int = stringRes
     ) {
         Home(R.id.action_home, R.string.for_you, R.drawable.asld_face),
         Songs(R.id.action_song, R.string.songs, R.drawable.asld_music_note),
@@ -37,6 +39,13 @@ data class CategoryInfo(
         Playlists(R.id.action_playlist, R.string.playlists, R.drawable.asld_playlist),
         Genres(R.id.action_genre, R.string.genres, R.drawable.asld_guitar),
         Folder(R.id.action_folder, R.string.folders, R.drawable.asld_folder),
+        // Hidden by default: the bottom bar already shows five tabs, which is its maximum.
+        BatchTagEditor(
+            R.id.action_batch_tag_editor,
+            R.string.batch_tag_editor,
+            R.drawable.ic_edit,
+            R.string.batch_tab
+        ),
         Search(R.id.action_search, R.string.action_search, R.drawable.ic_search);
     }
 }

@@ -30,6 +30,7 @@
     <string name="action_play_all">Reproducir todo</string>
     <string name="action_play_next">Reproducir siguiente</string>
     <string name="action_play_pause">Reproducir/Pausar</string>
+    <string name="action_preview">Vista previa</string>
     <string name="action_previous">Anterior</string>
     <string name="action_remove_from_favorites">Eliminar de favoritos</string>
     <string name="action_remove_from_playing_queue">Eliminar de la cola de reproducción</string>
@@ -86,6 +87,16 @@
     <string name="backup_restore_settings_summary">Respalda y recupera tus configuraciones, listas de reproducción</string>
     <string name="backup_restore_title"><![CDATA[Copia de seguridad y restauración]]></string>
     <string name="backup_title">Copias de seguridad</string>
+    <string name="batch_group_help">Deja un campo vacío para conservar su valor. $1, $2… insertan los grupos capturados del patrón.</string>
+    <string name="batch_invalid_pattern">Patrón no válido</string>
+    <string name="batch_match_count">%d canciones coinciden</string>
+    <string name="batch_new_title">El título pasa a ser %s</string>
+    <string name="batch_nothing_to_change">Rellena un campo o elige una portada primero</string>
+    <string name="batch_pattern_hint">Patrón que se compara con la ruta del archivo, p. ej. Story (\\d+)\\.mp3</string>
+    <string name="batch_processing">Escribiendo %1$d de %2$d</string>
+    <string name="batch_result">Se actualizaron %1$d de %2$d canciones</string>
+    <string name="batch_tab">Lote</string>
+    <string name="batch_tag_editor">Editor de etiquetas por lotes</string>
     <string name="biography">Biografías</string>
     <string name="black_theme_name">Sólo negro</string>
     <string name="blacklist">Lista negra</string>
@@ -118,6 +129,7 @@
     <string name="copied_device_info_to_clipboard">Información de dispositivo copiada al portapapeles.</string>
     <string name="could_not_download_album_cover">"No se pudo descargar una portada de álbum coincidente."</string>
     <string name="could_not_scan_files">No se pudieron escanear %d archivos.</string>
+    <string name="cover_unchanged">Portada sin cambios</string>
     <string name="create_action">Crear</string>
     <string name="create_new_backup">Crear</string>
     <string name="credit_title">Miembros y colaboradores </string>
@@ -387,6 +399,8 @@
     <string name="rate_on_google_play_summary">¿Te encanta la aplicación? Haznos saber en Google Play Store cómo podemos hacerla aún mejor</string>
     <string name="recent_albums">Álbumes recientes</string>
     <string name="recent_artists">Artistas recientes</string>
+    <string name="refresh_all_audio">Actualizar toda la información de audio</string>
+    <string name="refresh_all_audio_started">Actualizando la información de audio…</string>
     <string name="remove_action">Eliminar</string>
     <string name="remove_cover">Eliminar portada</string>
     <string name="remove_from_blacklist">Eliminar de la lista negra</string>

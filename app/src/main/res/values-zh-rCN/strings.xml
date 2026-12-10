@@ -30,6 +30,7 @@
     <string name="action_play_all">播放全部</string>
     <string name="action_play_next">下一首播放</string>
     <string name="action_play_pause">播放/暂停</string>
+    <string name="action_preview">预览</string>
     <string name="action_previous">上一首</string>
     <string name="action_remove_from_favorites">从收藏夹中移除</string>
     <string name="action_remove_from_playing_queue">从播放队列中移除</string>
@@ -84,6 +85,16 @@
     <string name="backup_restore_settings_summary">备份、恢复您的设置和播放列表</string>
     <string name="backup_restore_title"><![CDATA[备份与还原]]></string>
     <string name="backup_title">备份</string>
+    <string name="batch_group_help">字段留空则保持原值。$1、$2… 会插入正则捕获的分组。</string>
+    <string name="batch_invalid_pattern">正则无效</string>
+    <string name="batch_match_count">匹配到 %d 首歌曲</string>
+    <string name="batch_new_title">标题变为 %s</string>
+    <string name="batch_nothing_to_change">请先填写字段或选择封面</string>
+    <string name="batch_pattern_hint">按文件路径匹配的正则，例如 Story (\\d+)\\.mp3</string>
+    <string name="batch_processing">正在写入 %1$d / %2$d</string>
+    <string name="batch_result">已更新 %1$d / %2$d 首歌曲</string>
+    <string name="batch_tab">批量</string>
+    <string name="batch_tag_editor">批量修改标签</string>
     <string name="biography">简介</string>
     <string name="black_theme_name">纯黑</string>
     <string name="blacklist">黑名单</string>
@@ -116,6 +127,7 @@
     <string name="copied_device_info_to_clipboard">已复制设备信息到剪贴板。</string>
     <string name="could_not_download_album_cover">"无法下载匹配的专辑封面。"</string>
     <string name="could_not_scan_files">无法扫描 %d 个文件。</string>
+    <string name="cover_unchanged">封面不变</string>
     <string name="create_action">创建</string>
     <string name="create_new_backup">创建</string>
     <string name="credit_title">开发团队和贡献者</string>
@@ -386,6 +398,8 @@
     <string name="rate_on_google_play_summary">喜欢这个应用？去 Google Play 商店告诉我们怎样才能让它更好</string>
     <string name="recent_albums">最近专辑</string>
     <string name="recent_artists">最近艺术家</string>
+    <string name="refresh_all_audio">刷新全部音频信息</string>
+    <string name="refresh_all_audio_started">正在刷新全部音频信息…</string>
     <string name="remove_action">移除</string>
     <string name="remove_cover">移除封面</string>
     <string name="remove_from_blacklist">从黑名单中移除</string>

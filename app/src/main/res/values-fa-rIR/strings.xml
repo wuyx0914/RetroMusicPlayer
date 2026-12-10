@@ -30,6 +30,7 @@
     <string name="action_play_all">پخش همه</string>
     <string name="action_play_next">پخش بعدی</string>
     <string name="action_play_pause">پخش/توقف</string>
+    <string name="action_preview">پیش‌نمایش</string>
     <string name="action_previous">قبلی</string>
     <string name="action_remove_from_favorites">حذف از علاقه‌مندی‌ها</string>
     <string name="action_remove_from_playing_queue">حذف از صف پخش</string>
@@ -86,6 +87,16 @@
     <string name="backup_restore_settings_summary">از تنظیمات، لیست های پخش خود نسخه پشتیبان تهیه و بازیابی کنید</string>
     <string name="backup_restore_title"><![CDATA[پشتیبان‌گیری و بازیابی]]></string>
     <string name="backup_title">پشتیبان گیری</string>
+    <string name="batch_group_help">برای نگه داشتن مقدار، فیلد را خالی بگذارید. $1، $2… گروه‌های گرفته‌شده توسط الگو را درج می‌کنند.</string>
+    <string name="batch_invalid_pattern">الگوی نامعتبر</string>
+    <string name="batch_match_count">%d آهنگ مطابقت دارد</string>
+    <string name="batch_new_title">عنوان به %s تغییر می‌یابد</string>
+    <string name="batch_nothing_to_change">ابتدا یک فیلد را پر کنید یا یک جلد انتخاب کنید</string>
+    <string name="batch_pattern_hint">الگویی که با مسیر فایل مطابقت داده می‌شود، مثلاً Story (\\d+)\\.mp3</string>
+    <string name="batch_processing">در حال نوشتن %1$d از %2$d</string>
+    <string name="batch_result">%1$d از %2$d آهنگ به‌روزرسانی شد</string>
+    <string name="batch_tab">دسته‌ای</string>
+    <string name="batch_tag_editor">ویرایشگر برچسب گروهی</string>
     <string name="biography">زندگینامه</string>
     <string name="black_theme_name">فقط مشکی</string>
     <string name="blacklist">لیست سیاه</string>
@@ -118,6 +129,7 @@
     <string name="copied_device_info_to_clipboard">اطلاعات دستگاه در کلیپ بورد کپی شد.</string>
     <string name="could_not_download_album_cover">"\"نتونستم عکسی برای این آلبوم پیدا کنم.\"."</string>
     <string name="could_not_scan_files">%d فایل را نمیتوان اسکن کرد.</string>
+    <string name="cover_unchanged">جلد بدون تغییر</string>
     <string name="create_action">ایجاد کردن</string>
     <string name="create_new_backup">ایجاد کردن</string>
     <string name="credit_title">اعضا و دست اندرکاران </string>
@@ -387,6 +399,8 @@
     <string name="rate_on_google_play_summary">این برنامه را دوست دارید؟ در فروشگاه گوگل پلی به ما اطلاع دهید که چگونه می‌توانیم آن را بهتر کنیم</string>
     <string name="recent_albums">آلبوم های اخیر</string>
     <string name="recent_artists">هنرمندان اخیر</string>
+    <string name="refresh_all_audio">بازخوانی همهٔ اطلاعات صدا</string>
+    <string name="refresh_all_audio_started">در حال بازخوانی اطلاعات صدا…</string>
     <string name="remove_action">حذف</string>
     <string name="remove_cover">حذف پوشش</string>
     <string name="remove_from_blacklist">حذف از لیست سیاه</string>

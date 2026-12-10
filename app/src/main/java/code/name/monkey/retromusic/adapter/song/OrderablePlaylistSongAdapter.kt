@@ -70,6 +70,11 @@ class OrderablePlaylistSongAdapter(
         return ViewHolder(view)
     }
 
+    override fun onBindViewHolder(holder: SongAdapter.ViewHolder, position: Int) {
+        super.onBindViewHolder(holder, position)
+        numberRow(holder, position)
+    }
+
     override fun onMultipleItemAction(menuItem: MenuItem, selection: List<Song>) {
         when (menuItem.itemId) {
             R.id.action_remove_from_playlist -> RemoveSongFromPlaylistDialog.create(

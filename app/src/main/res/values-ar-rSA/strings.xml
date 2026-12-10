@@ -30,6 +30,7 @@
     <string name="action_play_all">تشغيل الكل</string>
     <string name="action_play_next">تشغيل التالي</string>
     <string name="action_play_pause">تشغيل/إيقاف</string>
+    <string name="action_preview">معاينة</string>
     <string name="action_previous">السابق</string>
     <string name="action_remove_from_favorites">إزالة من المفضلة</string>
     <string name="action_remove_from_playing_queue">إزالة من قائمة التشغيل الحالية</string>
@@ -96,6 +97,16 @@
     <string name="backup_restore_settings_summary">النسخ الاحتياطي واستعادة الإعدادات الخاصة بك وقوائم التشغيل</string>
     <string name="backup_restore_title"><![CDATA[النسخ الاحتياطي والاستعادة]]></string>
     <string name="backup_title">النسخ الإحتياطية</string>
+    <string name="batch_group_help">اترك الحقل فارغًا للإبقاء على قيمته. $1 و$2… يُدرجان المجموعات الملتقطة من النمط.</string>
+    <string name="batch_invalid_pattern">نمط غير صالح</string>
+    <string name="batch_match_count">عدد الأغاني المطابقة: %d</string>
+    <string name="batch_new_title">يصبح العنوان %s</string>
+    <string name="batch_nothing_to_change">املأ حقلًا أو اختر غلافًا أولًا</string>
+    <string name="batch_pattern_hint">نمط يُطابق مسار الملف، مثل Story (\\d+)\\.mp3</string>
+    <string name="batch_processing">جارٍ كتابة %1$d من %2$d</string>
+    <string name="batch_result">تم تحديث %1$d من %2$d أغنية</string>
+    <string name="batch_tab">دُفعة</string>
+    <string name="batch_tag_editor">محرر الوسوم الدفعي</string>
     <string name="biography">سيرة ذاتية</string>
     <string name="black_theme_name">أسود لامع</string>
     <string name="blacklist">القائمة السوداء</string>
@@ -128,6 +139,7 @@
     <string name="copied_device_info_to_clipboard">تم نسخ معلومات الجهاز للحافظة.</string>
     <string name="could_not_download_album_cover">"تعذّر تحميل\u2019t غلاف الألبوم المطابق."</string>
     <string name="could_not_scan_files">لايمكن فحص الملفات %d</string>
+    <string name="cover_unchanged">الغلاف دون تغيير</string>
     <string name="create_action">إنشاء</string>
     <string name="create_new_backup">إنشاء</string>
     <string name="credit_title">الافراد والمساهمين</string>
@@ -398,6 +410,8 @@
     <string name="rate_on_google_play_summary">أحببت هذا التطبيق؟ أخبرنا في متجر Google Play كيف يمكننا تحسينه</string>
     <string name="recent_albums">الالبومات الحديثة</string>
     <string name="recent_artists">الفنانون الحديثون</string>
+    <string name="refresh_all_audio">تحديث كل معلومات الصوت</string>
+    <string name="refresh_all_audio_started">جارٍ تحديث معلومات الصوت…</string>
     <string name="remove_action">حذف</string>
     <string name="remove_cover">حذف الغطاء</string>
     <string name="remove_from_blacklist">حذف من القائمة السوداء</string>

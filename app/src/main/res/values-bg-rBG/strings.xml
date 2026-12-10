@@ -30,6 +30,7 @@
     <string name="action_play_all">Пусни всички</string>
     <string name="action_play_next">Пусни следващата</string>
     <string name="action_play_pause">Възпроизвеждане/Пауза</string>
+    <string name="action_preview">Преглед</string>
     <string name="action_previous">Предишен</string>
     <string name="action_remove_from_favorites">Премахване от любими</string>
     <string name="action_remove_from_playing_queue">Премахване от опашката за възпроизвеждане</string>
@@ -86,6 +87,16 @@
     <string name="backup_restore_settings_summary">Архивиране и възстановяване на настройки, плейлисти</string>
     <string name="backup_restore_title"><![CDATA[Архивиране и възстановяване]]></string>
     <string name="backup_title">Резервни копия</string>
+    <string name="batch_group_help">Оставете полето празно, за да запазите стойността му. $1, $2… вмъкват групите, уловени от шаблона.</string>
+    <string name="batch_invalid_pattern">Невалиден шаблон</string>
+    <string name="batch_match_count">%d песни съвпадат</string>
+    <string name="batch_new_title">Заглавието става %s</string>
+    <string name="batch_nothing_to_change">Попълнете поле или изберете обложка първо</string>
+    <string name="batch_pattern_hint">Шаблон, съпоставян с пътя на файла, напр. Story (\\d+)\\.mp3</string>
+    <string name="batch_processing">Записване на %1$d от %2$d</string>
+    <string name="batch_result">Обновени: %1$d от %2$d песни</string>
+    <string name="batch_tab">Партида</string>
+    <string name="batch_tag_editor">Пакетен редактор на тагове</string>
     <string name="biography">Биография</string>
     <string name="black_theme_name">Черна тема</string>
     <string name="blacklist">Черен списък</string>
@@ -119,6 +130,7 @@
     <string name="copied_device_info_to_clipboard">Копирайте информацията за устройството в клипборда.</string>
     <string name="could_not_download_album_cover">"Неуспешно зареждане на подходяща обложка на албум."</string>
     <string name="could_not_scan_files">Неуспешно сканиране на %d файла.</string>
+    <string name="cover_unchanged">Обложката не се променя</string>
     <string name="create_action">Създай</string>
     <string name="create_new_backup">Създайте</string>
     <string name="credit_title">Членове и помощници</string>
@@ -388,6 +400,8 @@
     <string name="rate_on_google_play_summary">Хареса ли ви приложението? Пишете ни в Google Play Store за това как можем да го направим още по-добър</string>
     <string name="recent_albums">Скорошни албуми</string>
     <string name="recent_artists">Скорошни изпълнители</string>
+    <string name="refresh_all_audio">Обнови цялата информация за аудио</string>
+    <string name="refresh_all_audio_started">Аудиоинформацията се обновява…</string>
     <string name="remove_action">Изтрий</string>
     <string name="remove_cover">Изтрий обложка</string>
     <string name="remove_from_blacklist">Премахване от черния списък</string>

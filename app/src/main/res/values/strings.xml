@@ -30,6 +30,7 @@
     <string name="action_play_all">Play all</string>
     <string name="action_play_next">Play next</string>
     <string name="action_play_pause">Play/Pause</string>
+    <string name="action_preview">Preview</string>
     <string name="action_previous">Previous</string>
     <string name="action_remove_from_favorites">Remove from favorites</string>
     <string name="action_remove_from_playing_queue">Remove from playing queue</string>
@@ -88,6 +89,16 @@
         <![CDATA[Backup & Restore]]>
     </string>
     <string name="backup_title">Backups</string>
+    <string name="batch_group_help">Leave a field empty to keep its value. $1, $2… insert the captured groups of the pattern.</string>
+    <string name="batch_invalid_pattern">Invalid pattern</string>
+    <string name="batch_match_count">%d songs match</string>
+    <string name="batch_new_title">Title becomes %s</string>
+    <string name="batch_nothing_to_change">Fill in a field or choose a cover first</string>
+    <string name="batch_pattern_hint">Pattern matched against the file path, e.g. Story (\\d+)\\.mp3</string>
+    <string name="batch_processing">Writing %1$d of %2$d</string>
+    <string name="batch_result">Updated %1$d of %2$d songs</string>
+    <string name="batch_tab">Batch</string>
+    <string name="batch_tag_editor">Batch tag editor</string>
     <string name="biography">Biography</string>
     <string name="black_theme_name">Just Black</string>
     <string name="blacklist">Blacklist</string>
@@ -391,6 +402,8 @@
     <string name="rate_on_google_play_summary">Love this app? Let us know in the Google Play Store how we can make it even better</string>
     <string name="recent_albums">Recent albums</string>
     <string name="recent_artists">Recent artists</string>
+    <string name="refresh_all_audio">Refresh all audio info</string>
+    <string name="refresh_all_audio_started">Refreshing all audio info…</string>
     <string name="remove_action">Remove</string>
     <string name="remove_cover">Remove cover</string>
     <string name="remove_from_blacklist">Remove from blacklist</string>
@@ -533,6 +546,7 @@
     <string name="restored_previous_purchases" translatable="false" />
     <string name="restoring_purchase" translatable="false" />
     <string name="billing_error" translatable="false" />
+    <string name="cover_unchanged">Cover unchanged</string>
     <string name="retro_music_pro" translatable="false" />
     <string name="try_retro_music_premium" translatable="false" />
     <string name="listing_files" translatable="false" />

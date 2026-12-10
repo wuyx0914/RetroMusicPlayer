@@ -30,6 +30,7 @@
     <string name="action_play_all">เล่นทั้งหมด</string>
     <string name="action_play_next">เล่นถัดไป</string>
     <string name="action_play_pause">เล่น/หยุด</string>
+    <string name="action_preview">ตัวอย่าง</string>
     <string name="action_previous">ก่อนหน้า</string>
     <string name="action_remove_from_favorites">ลบออกจากเพลงโปรด</string>
     <string name="action_remove_from_playing_queue">ลบออกจากคิวเพลง</string>
@@ -84,6 +85,16 @@
     <string name="backup_restore_settings_summary">Backup and restore your settings, playlists</string>
     <string name="backup_restore_title"><![CDATA[สำรอง / การคืนค่า]]></string>
     <string name="backup_title">การสำรองข้อมูล</string>
+    <string name="batch_group_help">เว้นช่องว่างไว้เพื่อคงค่าเดิมไว้ $1, $2… จะแทรกกลุ่มที่รูปแบบจับได้</string>
+    <string name="batch_invalid_pattern">รูปแบบไม่ถูกต้อง</string>
+    <string name="batch_match_count">มี %d เพลงที่ตรงกัน</string>
+    <string name="batch_new_title">ชื่อเพลงจะเป็น %s</string>
+    <string name="batch_nothing_to_change">กรอกช่องหรือเลือกปกก่อน</string>
+    <string name="batch_pattern_hint">รูปแบบที่จับคู่กับพาธของไฟล์ เช่น Story (\\d+)\\.mp3</string>
+    <string name="batch_processing">กำลังเขียน %1$d จาก %2$d</string>
+    <string name="batch_result">อัปเดตแล้ว %1$d จาก %2$d เพลง</string>
+    <string name="batch_tab">แบบกลุ่ม</string>
+    <string name="batch_tag_editor">แก้ไขแท็กหลายเพลงพร้อมกัน</string>
     <string name="biography">ประวัติ</string>
     <string name="black_theme_name">Just Black</string>
     <string name="blacklist">แบล็คลิสต์</string>
@@ -116,6 +127,7 @@
     <string name="copied_device_info_to_clipboard">คัดลอกข้อมูลเครื่อง</string>
     <string name="could_not_download_album_cover">"ไม่สามารถดาวน์โหลดรูปปกอัลบัมได้"</string>
     <string name="could_not_scan_files">ไม่สามารถสแกน %d ไฟล์</string>
+    <string name="cover_unchanged">ปกยังไม่เปลี่ยน</string>
     <string name="create_action">สร้าง</string>
     <string name="create_new_backup">สร้าง</string>
     <string name="credit_title">สมาชิกและผู้มีส่วนร่วม</string>
@@ -385,6 +397,8 @@
     <string name="rate_on_google_play_summary">ชอบแอปนี้ไหม? บอกพวกเราให้รู้ด้วยการรีวิวบน Google Play Store สิ</string>
     <string name="recent_albums">อัลบัมล่าสุด</string>
     <string name="recent_artists">ศิลปินล่าสุด</string>
+    <string name="refresh_all_audio">รีเฟรชข้อมูลเสียงทั้งหมด</string>
+    <string name="refresh_all_audio_started">กำลังรีเฟรชข้อมูลเสียง…</string>
     <string name="remove_action">ลบ</string>
     <string name="remove_cover">ลบรูปปก</string>
     <string name="remove_from_blacklist">ลบออกจากรายชื่อแบล็คลิสต์</string>

@@ -30,6 +30,7 @@
     <string name="action_play_all">Speel alles</string>
     <string name="action_play_next">Volgende afspelen </string>
     <string name="action_play_pause">Afspelen/pauzeren</string>
+    <string name="action_preview">Voorbeeld</string>
     <string name="action_previous">Vorige</string>
     <string name="action_remove_from_favorites">Verwijder van favorieten </string>
     <string name="action_remove_from_playing_queue">Verwijder van afspeel wachtrij</string>
@@ -86,6 +87,16 @@
     <string name="backup_restore_settings_summary">Back-up en herstel je instellingen, afspeellijsten</string>
     <string name="backup_restore_title"><![CDATA[Back-up & Herstel]]></string>
     <string name="backup_title">Back-ups</string>
+    <string name="batch_group_help">Laat een veld leeg om de waarde te behouden. $1, $2… voegen de door het patroon vastgelegde groepen in.</string>
+    <string name="batch_invalid_pattern">Ongeldig patroon</string>
+    <string name="batch_match_count">%d nummers komen overeen</string>
+    <string name="batch_new_title">Titel wordt %s</string>
+    <string name="batch_nothing_to_change">Vul eerst een veld in of kies een hoes</string>
+    <string name="batch_pattern_hint">Patroon dat wordt vergeleken met het bestandspad, bijv. Story (\\d+)\\.mp3</string>
+    <string name="batch_processing">%1$d van %2$d schrijven</string>
+    <string name="batch_result">%1$d van %2$d nummers bijgewerkt</string>
+    <string name="batch_tab">Batch</string>
+    <string name="batch_tag_editor">Tag-editor in batch</string>
     <string name="biography">Biografie</string>
     <string name="black_theme_name">Gewoon zwart</string>
     <string name="blacklist">Zwarte lijst</string>
@@ -118,6 +129,7 @@
     <string name="copied_device_info_to_clipboard">Apparaatinfo is naar klembord gekopiëerd.</string>
     <string name="could_not_download_album_cover">"Kon geen matchende album cover downloaden."</string>
     <string name="could_not_scan_files">Kon %d files niet scannen.</string>
+    <string name="cover_unchanged">Hoes ongewijzigd</string>
     <string name="create_action">Aanmaken</string>
     <string name="create_new_backup">Aanmaken</string>
     <string name="credit_title">Leden en bijdragers </string>
@@ -387,6 +399,8 @@
     <string name="rate_on_google_play_summary">Vind je deze app leuk? Laat het ons weten in de Google Play Store om de ervaring te verbeteren</string>
     <string name="recent_albums">Recente albums</string>
     <string name="recent_artists">Recente artiesten</string>
+    <string name="refresh_all_audio">Alle audio-informatie vernieuwen</string>
+    <string name="refresh_all_audio_started">Audio-informatie vernieuwen…</string>
     <string name="remove_action">Verwijderen</string>
     <string name="remove_cover">Verwijder cover</string>
     <string name="remove_from_blacklist">Verwijder van zwarte lijst</string>
