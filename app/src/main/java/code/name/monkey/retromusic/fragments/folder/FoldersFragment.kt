@@ -191,6 +191,13 @@ class FoldersFragment : AbsMainActivityFragment(R.layout.fragment_folder),
         toolbar.setNavigationOnClickListener {
             findNavController().navigate(R.id.action_search, null, navOptions)
         }
+        binding.appBarLayout.addRefreshButton {
+            libraryViewModel.refreshLibrary(requireContext())
+            // A folder lists its files straight from the file system, so those are read again too.
+            if (activeCrumb != null) {
+                LoaderManager.getInstance(this).restartLoader(LOADER_ID, null, this)
+            }
+        }
         binding.appBarLayout.title = resources.getString(R.string.folders)
     }
 

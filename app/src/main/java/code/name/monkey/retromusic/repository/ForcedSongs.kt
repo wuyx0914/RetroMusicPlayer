@@ -26,6 +26,8 @@ import androidx.core.net.toUri
 import code.name.monkey.retromusic.model.Song
 import code.name.monkey.retromusic.util.PreferenceUtil
 import code.name.monkey.retromusic.util.logE
+import com.google.gson.Gson
+import com.google.gson.reflect.TypeToken
 import java.io.File
 import java.security.MessageDigest
 
@@ -43,22 +45,79 @@ object ForcedSongs {
     private const val EXTERNAL_STORAGE_AUTHORITY = "com.android.externalstorage.documents"
     private const val MAX_DEPTH = 32
 
-    /** Null after [invalidate]. Never filled from the main thread. */
+    /** The last scan, kept over process restarts. The number is the format of the file. */
+    private const val STORED = "force_scanned_songs_1.json"
+
+    private val gson = Gson()
+
+    /** Null after [invalidate] and when a process starts. Never filled from the main thread. */
     @Volatile
     private var cache: List<Song>? = null
 
+    /**
+     * Set once this process looked for [STORED] or [invalidate] ruled it out;
+     * a cache missing after that needs a scan.
+     */
+    @Volatile
+    private var restored = false
+
     fun songs(context: Context): List<Song> {
+        // Left out here and not when scanning, so the setting holds for a stored result too.
+        val minimum = PreferenceUtil.filterLength * 1000
+        return load(context).filter { it.duration >= minimum }
+    }
+
+    private fun load(context: Context): List<Song> {
         cache?.let { return it }
         synchronized(this) {
             cache?.let { return it }
             // Main-thread callers only see what an earlier background scan found.
             if (Looper.myLooper() == Looper.getMainLooper()) return emptyList()
-            return scan(context).also { cache = it }
+            if (!restored) {
+                restored = true
+                // The last scan stands until the user asks for a new one.
+                restore(context)?.let { return it.also { cache = it } }
+            }
+            return scan(context).also {
+                cache = it
+                store(context, it)
+            }
         }
     }
 
     fun invalidate() {
+        // Nothing of an earlier scan is to be shown, not even what a previous process stored.
+        restored = true
         cache = null
+    }
+
+    /** The last scan as [store] left it, or null when there is none this app may show. */
+    private fun restore(context: Context): List<Song>? = runCatching {
+        val file = File(context.filesDir, STORED)
+        if (!file.exists()) return null
+        // A restored backup carries the list but not the grants to the folders.
+        val granted = context.contentResolver.persistedUriPermissions.map { it.uri.toString() }
+        gson.fromJson<List<Song>>(
+            file.readText(),
+            object : TypeToken<List<Song>>() {}.type,
+        ).filter { song -> granted.any { song.data.startsWith(it) } }
+    }.getOrNull()
+
+    private fun store(context: Context, songs: List<Song>) {
+        try {
+            val file = File(context.filesDir, STORED)
+            if (PreferenceUtil.forcedScanDirectories.isEmpty()) {
+                // The songs of the removed folders must not come back with the next start.
+                file.delete()
+            } else {
+                // Written beside the real file first: a process killed midway leaves the last good one.
+                val temporary = File(context.filesDir, "$STORED.tmp")
+                temporary.writeText(gson.toJson(songs))
+                temporary.renameTo(file)
+            }
+        } catch (e: Exception) {
+            logE(e)
+        }
     }
 
     /** Shared-storage path of a tree or document [uri], or null for other providers. */
@@ -128,7 +187,6 @@ object ForcedSongs {
             }.getOrNull()?.let { listAudioDocuments(context, it, 0, documents) }
         }
         val songs = documents.values.mapNotNull { readSong(context, it) }
-            .filter { it.duration >= PreferenceUtil.filterLength * 1000 }
             .map { it to path(it.data.toUri()) }
         // A folder without .nomedia is already in MediaStore; don't list it twice.
         val indexed = indexedPaths(context, songs.mapNotNull { it.second })

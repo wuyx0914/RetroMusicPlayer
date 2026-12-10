@@ -276,7 +276,9 @@ class TagWriter {
                 }
                 cacheFiles[i].delete()
             }
-            // The library listens to this and rescans the force-scanned folders.
+            // The stored scan no longer matches these files: the next load of the
+            // library scans them again, and this tells open screens to load.
+            ForcedSongs.invalidate()
             LocalBroadcastManager.getInstance(context).sendBroadcast(Intent(MEDIA_STORE_CHANGED))
             written
         }

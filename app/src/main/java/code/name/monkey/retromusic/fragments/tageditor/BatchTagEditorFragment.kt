@@ -25,7 +25,6 @@ import android.net.Uri
 import android.os.Build
 import android.os.Bundle
 import android.provider.MediaStore
-import android.util.TypedValue
 import android.view.LayoutInflater
 import android.view.Menu
 import android.view.MenuInflater
@@ -39,14 +38,11 @@ import androidx.activity.result.IntentSenderRequest
 import androidx.activity.result.PickVisualMediaRequest
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.annotation.RequiresApi
-import androidx.appcompat.content.res.AppCompatResources
-import androidx.core.content.ContextCompat
 import androidx.core.view.isVisible
 import androidx.core.widget.doAfterTextChanged
 import androidx.lifecycle.lifecycleScope
 import androidx.navigation.fragment.findNavController
 import androidx.recyclerview.widget.LinearLayoutManager
-import code.name.monkey.appthemehelper.util.ToolbarContentTintHelper
 import code.name.monkey.appthemehelper.util.VersionUtils
 import code.name.monkey.retromusic.R
 import code.name.monkey.retromusic.activities.tageditor.BatchTagWriter
@@ -127,9 +123,12 @@ class BatchTagEditorFragment : AbsMainActivityFragment(R.layout.fragment_batch_t
         binding.appBarLayout.toolbar.setNavigationOnClickListener {
             findNavController().navigate(R.id.action_search, null, navOptions)
         }
-        // Before the tint below, which colors every icon the toolbar holds.
-        addRefreshButton()
-        ToolbarContentTintHelper.colorBackButton(binding.appBarLayout.toolbar)
+        binding.appBarLayout.addRefreshButton {
+            // The matches may no longer be what the pattern finds once the library was read again.
+            model.matches = emptyList()
+            showMatches(emptyList(), countIfEmpty = false)
+            libraryViewModel.refreshLibrary(requireContext())
+        }
 
         binding.matchedList.layoutManager = LinearLayoutManager(requireContext())
         binding.matchedList.adapter = adapter
@@ -197,48 +196,6 @@ class BatchTagEditorFragment : AbsMainActivityFragment(R.layout.fragment_batch_t
     override fun onCreateMenu(menu: Menu, menuInflater: MenuInflater) = Unit
 
     override fun onMenuItemSelected(menuItem: MenuItem): Boolean = false
-
-    /**
-     * The refresh icon goes beside the search icon, which is the toolbar's
-     * navigation icon. The slot next in line is the toolbar's logo: a plain
-     * child view would end up after the title instead. The toolbar exposes no
-     * view for its logo, so it is looked up among the children to make it
-     * clickable.
-     */
-    private fun addRefreshButton() {
-        val toolbar = binding.appBarLayout.toolbar
-        toolbar.logo = AppCompatResources.getDrawable(requireContext(), R.drawable.ic_refresh)
-        val description = getString(R.string.refresh_all_audio)
-        toolbar.logoDescription = description
-        // Found by its description, which no other view in this toolbar carries.
-        val logo = (0 until toolbar.childCount).map(toolbar::getChildAt)
-            .firstOrNull { it.contentDescription == description }
-            ?: return
-        val padding = (12 * resources.displayMetrics.density).toInt()
-        logo.setPadding(padding, padding, padding, padding)
-        // The toolbar tint colors the icon; the ripple comes from the theme's borderless style.
-        logo.background = TypedValue().let {
-            requireContext().theme.resolveAttribute(
-                android.R.attr.selectableItemBackgroundBorderless, it, true
-            )
-            ContextCompat.getDrawable(requireContext(), it.resourceId)
-        }
-        logo.setOnClickListener { refreshAll() }
-    }
-
-    /**
-     * Makes the library reread every song's tags. Nothing does this on its own
-     * after a batch is saved, so that saving never starts a scan.
-     */
-    private fun refreshAll() {
-        showToast(R.string.refresh_all_audio_started)
-        model.matches = emptyList()
-        showMatches(emptyList(), countIfEmpty = false)
-        viewLifecycleOwner.lifecycleScope.launch {
-            val songs = withContext(Dispatchers.IO) { songRepository.songs() }
-            BatchTagWriter.rescanAll(requireContext(), songs)
-        }
-    }
 
     /** Puts what an earlier visit left in the view model back on screen. */
     private fun restore() {

@@ -126,6 +126,10 @@ class ForcedScanPreferenceDialog : DialogFragment() {
     }
 
     private fun confirmRemove(uri: String, label: String) {
+        // Picking an item dismisses this dialog, so by the time the user confirms
+        // it is detached: what the confirmation needs is taken hold of here.
+        val contentResolver = requireContext().contentResolver
+        val libraryViewModel = libraryViewModel
         materialDialog(R.string.remove_from_forced_scan)
             .setMessage(getString(R.string.do_you_want_to_remove_from_forced_scan, label))
             .setPositiveButton(R.string.remove_action) { _, _ ->
@@ -134,14 +138,11 @@ class ForcedScanPreferenceDialog : DialogFragment() {
                     listOf(Intent.FLAG_GRANT_READ_URI_PERMISSION, Intent.FLAG_GRANT_WRITE_URI_PERMISSION)
                         .forEach { flag ->
                             runCatching {
-                                requireContext().contentResolver.releasePersistableUriPermission(
-                                    uri.toUri(),
-                                    flag
-                                )
+                                contentResolver.releasePersistableUriPermission(uri.toUri(), flag)
                             }
                         }
                 }
-                update(PreferenceUtil.forcedScanDirectories - uri)
+                update(PreferenceUtil.forcedScanDirectories - uri, libraryViewModel)
             }
             .setNegativeButton(android.R.string.cancel, null)
             .create()
@@ -149,7 +150,10 @@ class ForcedScanPreferenceDialog : DialogFragment() {
             .show()
     }
 
-    private fun update(directories: Set<String>) {
+    private fun update(
+        directories: Set<String>,
+        libraryViewModel: LibraryViewModel = this.libraryViewModel,
+    ) {
         PreferenceUtil.forcedScanDirectories = directories
         ForcedSongs.invalidate()
         // Each call runs its own IO job; the first one rescans.

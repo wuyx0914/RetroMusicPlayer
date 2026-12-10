@@ -167,6 +167,7 @@ class HomeFragment :
         binding.toolbar.setNavigationOnClickListener {
             findNavController().navigate(R.id.action_search, null, navOptions)
         }
+        binding.appBarLayout.addRefreshButton { libraryViewModel.refreshLibrary(requireContext()) }
         val hexColor = String.format("#%06X", 0xFFFFFF and accentColor())
         val appName = "Retro <font color=$hexColor>Music</font>".parseAsHtml()
         binding.appBarLayout.title = appName

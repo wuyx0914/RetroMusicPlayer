@@ -1,17 +1,13 @@
 package code.name.monkey.retromusic.activities.tageditor
 
 import android.content.Context
-import android.content.Intent
-import android.media.MediaScannerConnection
 import android.net.Uri
-import androidx.localbroadcastmanager.content.LocalBroadcastManager
 import code.name.monkey.appthemehelper.util.VersionUtils
 import code.name.monkey.retromusic.extensions.isForceScanned
 import code.name.monkey.retromusic.extensions.uri
 import code.name.monkey.retromusic.model.ArtworkInfo
 import code.name.monkey.retromusic.model.Song
 import code.name.monkey.retromusic.repository.ForcedSongs
-import code.name.monkey.retromusic.service.MusicService.Companion.MEDIA_STORE_CHANGED
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import org.jaudiotagger.tag.FieldKey
@@ -91,9 +87,10 @@ object BatchTagWriter {
 
     /**
      * Copies every edited copy over its song. The app does not rescan anything on
-     * its own afterwards: refreshing the library is left to the user through
-     * [rescanAll]. MediaStore still notices a write that went through one of its
-     * URIs by itself, so only songs from force-scanned folders wait for that.
+     * its own afterwards: refreshing the library is left to the user through the
+     * refresh button (`LibraryViewModel.refreshLibrary`). MediaStore still notices
+     * a write that went through one of its URIs by itself, so only songs from
+     * force-scanned folders wait for that.
      *
      * @return how many songs were written
      */
@@ -106,18 +103,4 @@ object BatchTagWriter {
             }
             written
         }
-
-    /**
-     * Makes MediaStore read the tags of every song again and makes the library
-     * reload what it has. Songs from force-scanned folders are not in MediaStore:
-     * their cached tags are simply dropped, so the reload reads them afresh.
-     */
-    fun rescanAll(context: Context, songs: List<Song>) {
-        val paths = songs.filterNot { it.isForceScanned }.map { it.data }
-        if (paths.isNotEmpty()) {
-            MediaScannerConnection.scanFile(context, paths.toTypedArray(), null, null)
-        }
-        // The library listens to this: it drops the force-scanned cache and reloads.
-        LocalBroadcastManager.getInstance(context).sendBroadcast(Intent(MEDIA_STORE_CHANGED))
-    }
 }

@@ -16,11 +16,13 @@ package code.name.monkey.retromusic.fragments
 
 import android.animation.ValueAnimator
 import android.content.Context
+import android.media.MediaScannerConnection
 import androidx.core.animation.doOnEnd
 import androidx.lifecycle.*
 import code.name.monkey.retromusic.*
 import code.name.monkey.retromusic.db.*
 import code.name.monkey.retromusic.extensions.FORCED_SONG_MAX_ID
+import code.name.monkey.retromusic.extensions.isForceScanned
 import code.name.monkey.retromusic.extensions.showToast
 import code.name.monkey.retromusic.fragments.ReloadType.*
 import code.name.monkey.retromusic.fragments.search.Filter
@@ -38,9 +40,11 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.isActive
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.suspendCancellableCoroutine
 import kotlinx.coroutines.withContext
 import java.io.File
 import java.util.concurrent.atomic.AtomicInteger
+import kotlin.coroutines.resume
 
 class LibraryViewModel(
     private val repository: RealRepository,
@@ -60,6 +64,7 @@ class LibraryViewModel(
     private val playCountSongsData = MutableLiveData<List<Song>>()
     private var previousSongHistory = ArrayList<HistoryEntity>()
     private var libraryContentJob: Job? = null
+    private var refreshJob: Job? = null
     private val searchRequestId = AtomicInteger()
     val paletteColor: LiveData<Int> = _paletteColor
 
@@ -152,9 +157,6 @@ class LibraryViewModel(
         }
 
     fun forceReload(reloadType: ReloadType) = viewModelScope.launch(IO) {
-        // Reloading songs is the library's refresh gesture: pick up changes in
-        // force-scanned folders, which send no MediaStore notifications.
-        if (reloadType == ReloadType.Songs) ForcedSongs.invalidate()
         when (reloadType) {
             Songs -> fetchSongs()
             Albums -> fetchAlbums()
@@ -167,14 +169,36 @@ class LibraryViewModel(
         }
     }
 
+    /**
+     * What the refresh button does, and next to picking a folder the only thing
+     * that scans the force-scanned folders again. MediaStore rereads its songs
+     * first; every section is loaded once both are done. A start of the app
+     * shows the stored result instead.
+     */
+    fun refreshLibrary(context: Context) {
+        // Scanning a large library takes a while; taps in the meantime would only queue another scan.
+        if (refreshJob?.isActive == true) return
+        refreshJob = viewModelScope.launch(IO) {
+            val paths = repository.allSongs().filterNot { it.isForceScanned }.map { it.data }
+            if (paths.isNotEmpty()) {
+                suspendCancellableCoroutine<Unit> { continuation ->
+                    val left = AtomicInteger(paths.size)
+                    MediaScannerConnection.scanFile(context, paths.toTypedArray(), null) { _, _ ->
+                        if (left.decrementAndGet() == 0) continuation.resume(Unit)
+                    }
+                }
+            }
+            ForcedSongs.invalidate()
+            withContext(Main) { loadLibraryContent() }
+        }
+    }
+
     fun updateColor(newColor: Int) {
         _paletteColor.postValue(newColor)
     }
 
     override fun onMediaStoreChanged() {
         logD("onMediaStoreChanged")
-        // A removed .nomedia makes its folder MediaStore's again; rescan to drop the duplicates.
-        ForcedSongs.invalidate()
         loadLibraryContent()
     }
 
