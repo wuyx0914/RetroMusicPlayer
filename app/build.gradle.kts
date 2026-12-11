@@ -47,6 +47,10 @@ android {
                 "proguard-rules.pro"
             )
             signingConfig = theSigningConfig
+            // The speech recognizer ships native libraries for four ABIs; release keeps the one phones run on.
+            ndk {
+                abiFilters += listOf("arm64-v8a")
+            }
         }
         getByName("debug") {
             signingConfig = theSigningConfig
@@ -68,6 +72,10 @@ android {
     buildFeatures {
         viewBinding = true
         buildConfig = true
+    }
+    androidResources {
+        // Speech models are read whole on every run; compressing them would only slow that down.
+        noCompress += listOf("onnx")
     }
     packaging {
         resources {
@@ -173,6 +181,9 @@ dependencies {
     implementation(libs.tankery.circularSeekBar)
 
     implementation(libs.androidx.exoplayer)
+
+    // On-device speech recognition for generated lyrics (Apache-2.0), prebuilt by github.com/k2-fsa/sherpa-onnx
+    implementation(files("libs/sherpa-onnx-2.0.4.aar"))
 }
 
 fun getProperties(fileName: String): Properties? {

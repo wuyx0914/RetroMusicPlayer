@@ -532,4 +532,22 @@
     <string name="scan_complete">Scan complete: %1$d media items found.</string>
     <string name="pref_save_last_directory_summary">When switching to folder view, restore last used directory</string>
     <string name="pref_save_last_directory_title">Save Last Directory</string>
+    <string name="action_generate_lyrics">Создать текст песни</string>
+    <string name="generate_lyrics_eta">Осталось около %1$s</string>
+    <string name="generate_lyrics_failed">Не удалось создать текст песни</string>
+    <string name="generate_lyrics_no_speech">В этом аудио не найдена речь</string>
+    <string name="generate_lyrics_not_saved">Текст песни создан, но не сохранён</string>
+    <string name="generate_lyrics_preparing">Загрузка модели речи…</string>
+    <string name="generate_lyrics_replace_warning">Существующий текст песни будет заменён.</string>
+    <string name="generate_lyrics_saved">Текст песни сохранён: %1$d строк</string>
+    <string name="speech_model_title">Речевая модель</string>
+    <string name="speech_model_summary_missing">Не скачана. Нажмите, чтобы скачать (%1$s).</string>
+    <string name="speech_model_summary_ready">Скачана. Нажмите, чтобы скачать заново.</string>
+    <string name="speech_model_source_title">Источник скачивания</string>
+    <string name="speech_model_downloading">Скачивание речевой модели…</string>
+    <string name="speech_model_download_failed">Не удалось скачать речевую модель</string>
+    <string name="speech_model_downloaded">Речевая модель скачана</string>
+    <string name="speech_model_needed">Речевая модель ещё не скачана. Скачайте её в настройках.</string>
+    <string name="speech_model_go_to_settings">Открыть настройки</string>
+    <string name="speech_model_progress">%1$s / %2$s</string>
 </resources>

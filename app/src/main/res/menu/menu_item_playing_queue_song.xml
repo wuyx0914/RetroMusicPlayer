@@ -30,6 +30,10 @@
         android:title="@string/action_tag_editor"
         app:showAsAction="never" />
     <item
+        android:id="@+id/action_generate_lyrics"
+        android:title="@string/action_generate_lyrics"
+        app:showAsAction="never" />
+    <item
         android:id="@+id/action_details"
         android:title="@string/action_details"
         app:showAsAction="never" />

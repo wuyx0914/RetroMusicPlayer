@@ -528,4 +528,22 @@
     <string name="scan_complete">Scan complete: %1$d media items found.</string>
     <string name="pref_save_last_directory_summary">When switching to folder view, restore last used directory</string>
     <string name="pref_save_last_directory_title">Save Last Directory</string>
+    <string name="action_generate_lyrics">Generera låttext</string>
+    <string name="generate_lyrics_eta">Cirka %1$s kvar</string>
+    <string name="generate_lyrics_failed">Låttexten kunde inte genereras</string>
+    <string name="generate_lyrics_no_speech">Inget tal hittades i det här ljudet</string>
+    <string name="generate_lyrics_not_saved">Låttexten genererades men sparades inte</string>
+    <string name="generate_lyrics_preparing">Läser in talmodellen…</string>
+    <string name="generate_lyrics_replace_warning">Den befintliga låttexten ersätts.</string>
+    <string name="generate_lyrics_saved">Låttext sparad: %1$d rader</string>
+    <string name="speech_model_title">Talmodell</string>
+    <string name="speech_model_summary_missing">Inte nedladdad. Tryck för att ladda ned (%1$s).</string>
+    <string name="speech_model_summary_ready">Nedladdad. Tryck för att ladda ned igen.</string>
+    <string name="speech_model_source_title">Nedladdningskälla</string>
+    <string name="speech_model_downloading">Laddar ned talmodellen…</string>
+    <string name="speech_model_download_failed">Talmodellen kunde inte laddas ned</string>
+    <string name="speech_model_downloaded">Talmodellen har laddats ned</string>
+    <string name="speech_model_needed">Talmodellen är inte nedladdad än. Ladda ned den i inställningarna.</string>
+    <string name="speech_model_go_to_settings">Öppna inställningarna</string>
+    <string name="speech_model_progress">%1$s / %2$s</string>
 </resources>

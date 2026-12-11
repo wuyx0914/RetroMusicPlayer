@@ -528,4 +528,22 @@
     <string name="scan_complete">Scan complete: %1$d media items found.</string>
     <string name="pref_save_last_directory_summary">When switching to folder view, restore last used directory</string>
     <string name="pref_save_last_directory_title">Save Last Directory</string>
+    <string name="action_generate_lyrics">Genera la lletra</string>
+    <string name="generate_lyrics_eta">Queden aproximadament %1$s</string>
+    <string name="generate_lyrics_failed">No s\'ha pogut generar la lletra</string>
+    <string name="generate_lyrics_no_speech">No s\'ha trobat cap veu en aquest àudio</string>
+    <string name="generate_lyrics_not_saved">La lletra s\'ha generat, però no s\'ha desat</string>
+    <string name="generate_lyrics_preparing">S\'està carregant el model de veu…</string>
+    <string name="generate_lyrics_replace_warning">La lletra existent se substituirà.</string>
+    <string name="generate_lyrics_saved">Lletra desada: %1$d línies</string>
+    <string name="speech_model_title">Model de veu</string>
+    <string name="speech_model_summary_missing">No s\'ha descarregat. Toca per descarregar (%1$s).</string>
+    <string name="speech_model_summary_ready">Descarregat. Toca per tornar-lo a descarregar.</string>
+    <string name="speech_model_source_title">Origen de la baixada</string>
+    <string name="speech_model_downloading">S\'està descarregant el model de veu…</string>
+    <string name="speech_model_download_failed">No s\'ha pogut descarregar el model de veu</string>
+    <string name="speech_model_downloaded">Model de veu descarregat</string>
+    <string name="speech_model_needed">El model de veu encara no s\'ha descarregat. Baixa-ho a la configuració.</string>
+    <string name="speech_model_go_to_settings">Anar a la configuració</string>
+    <string name="speech_model_progress">%1$s / %2$s</string>
 </resources>

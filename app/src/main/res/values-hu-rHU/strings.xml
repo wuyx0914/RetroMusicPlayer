@@ -528,4 +528,22 @@
     <string name="scan_complete">Szkennelés kész: %1$d média észlelve.</string>
     <string name="pref_save_last_directory_summary">When switching to folder view, restore last used directory</string>
     <string name="pref_save_last_directory_title">Save Last Directory</string>
+    <string name="action_generate_lyrics">Dalszöveg létrehozása</string>
+    <string name="generate_lyrics_eta">Körülbelül %1$s van hátra</string>
+    <string name="generate_lyrics_failed">A dalszöveget nem sikerült létrehozni</string>
+    <string name="generate_lyrics_no_speech">Nem található beszéd ebben a hangban</string>
+    <string name="generate_lyrics_not_saved">A dalszöveg létrejött, de nem lett mentve</string>
+    <string name="generate_lyrics_preparing">Beszédmodell betöltése…</string>
+    <string name="generate_lyrics_replace_warning">A meglévő dalszöveg lecserélődik.</string>
+    <string name="generate_lyrics_saved">Dalszöveg mentve: %1$d sor</string>
+    <string name="speech_model_title">Beszédmodell</string>
+    <string name="speech_model_summary_missing">Nincs letöltve. Koppints a letöltéshez (%1$s).</string>
+    <string name="speech_model_summary_ready">Letöltve. Koppints az újbóli letöltéshez.</string>
+    <string name="speech_model_source_title">Letöltési forrás</string>
+    <string name="speech_model_downloading">Beszédmodell letöltése…</string>
+    <string name="speech_model_download_failed">A beszédmodellt nem sikerült letölteni</string>
+    <string name="speech_model_downloaded">Beszédmodell letöltve</string>
+    <string name="speech_model_needed">A beszédmodell még nincs letöltve. Töltse le a beállításokban.</string>
+    <string name="speech_model_go_to_settings">Beállítások megnyitása</string>
+    <string name="speech_model_progress">%1$s / %2$s</string>
 </resources>

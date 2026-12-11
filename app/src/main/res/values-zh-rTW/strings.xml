@@ -526,4 +526,22 @@
     <string name="scan_complete">掃描完成: 尋找到%1$d個媒體檔案。</string>
     <string name="pref_save_last_directory_summary">切換到資料夾檢視時，還原上次使用的資料夾</string>
     <string name="pref_save_last_directory_title">儲存上次使用的資料夾</string>
+    <string name="action_generate_lyrics">產生歌詞</string>
+    <string name="generate_lyrics_eta">預計剩餘 %1$s</string>
+    <string name="generate_lyrics_failed">歌詞產生失敗</string>
+    <string name="generate_lyrics_no_speech">這段音訊裡沒有偵測到人聲</string>
+    <string name="generate_lyrics_not_saved">歌詞已產生，但沒有儲存</string>
+    <string name="generate_lyrics_preparing">正在載入語音模型…</string>
+    <string name="generate_lyrics_replace_warning">現有的歌詞將會被取代。</string>
+    <string name="generate_lyrics_saved">歌詞已儲存，共 %1$d 行</string>
+    <string name="speech_model_title">語音模型</string>
+    <string name="speech_model_summary_missing">尚未下載。點一下以下載（%1$s）。</string>
+    <string name="speech_model_summary_ready">已下載。點一下重新下載。</string>
+    <string name="speech_model_source_title">下載來源</string>
+    <string name="speech_model_downloading">正在下載語音模型…</string>
+    <string name="speech_model_download_failed">語音模型下載失敗</string>
+    <string name="speech_model_downloaded">語音模型已下載</string>
+    <string name="speech_model_needed">還沒有下載語音模型，請先在設定裡下載。</string>
+    <string name="speech_model_go_to_settings">前往設定</string>
+    <string name="speech_model_progress">%1$s / %2$s</string>
 </resources>

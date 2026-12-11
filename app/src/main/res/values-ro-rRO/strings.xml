@@ -530,4 +530,22 @@
     <string name="scan_complete">Scanare completă: s-au găsit %1$d elemente media.</string>
     <string name="pref_save_last_directory_summary">Când se trece la vizualizarea folderului, se restabilește ultimul director folosit</string>
     <string name="pref_save_last_directory_title">Salvează ultimul director</string>
+    <string name="action_generate_lyrics">Generează versurile</string>
+    <string name="generate_lyrics_eta">Au mai rămas aprox. %1$s</string>
+    <string name="generate_lyrics_failed">Versurile nu au putut fi generate</string>
+    <string name="generate_lyrics_no_speech">Nu a fost găsită vorbire în acest audio</string>
+    <string name="generate_lyrics_not_saved">Versurile au fost generate, dar nu au fost salvate</string>
+    <string name="generate_lyrics_preparing">Se încarcă modelul de vorbire…</string>
+    <string name="generate_lyrics_replace_warning">Versurile existente vor fi înlocuite.</string>
+    <string name="generate_lyrics_saved">Versuri salvate: %1$d rânduri</string>
+    <string name="speech_model_title">Model vocal</string>
+    <string name="speech_model_summary_missing">Nedescărcat. Atingeți pentru a descărca (%1$s).</string>
+    <string name="speech_model_summary_ready">Descărcat. Atingeți pentru a descărca din nou.</string>
+    <string name="speech_model_source_title">Sursă de descărcare</string>
+    <string name="speech_model_downloading">Se descarcă modelul vocal…</string>
+    <string name="speech_model_download_failed">Modelul vocal nu a putut fi descărcat</string>
+    <string name="speech_model_downloaded">Model vocal descărcat</string>
+    <string name="speech_model_needed">Modelul vocal nu este încă descărcat. Descarcă-l din setări.</string>
+    <string name="speech_model_go_to_settings">Deschide setările</string>
+    <string name="speech_model_progress">%1$s / %2$s</string>
 </resources>

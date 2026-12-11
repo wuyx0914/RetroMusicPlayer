@@ -77,3 +77,6 @@
 -keep class com.google.gson.reflect.TypeToken
 -keep class * extends com.google.gson.reflect.TypeToken
 -keep public class * implements java.lang.reflect.Type
+
+# sherpa-onnx: its JNI code looks these classes and members up by name and signature.
+-keep class com.k2fsa.sherpa.onnx.** { *; }

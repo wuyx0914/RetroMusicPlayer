@@ -527,4 +527,22 @@
     <string name="scan_complete">扫描完成：找到 %1$d 个媒体项目。</string>
     <string name="pref_save_last_directory_summary">切换到文件夹视图时恢复上次使用的目录</string>
     <string name="pref_save_last_directory_title">保存上次目录</string>
+    <string name="action_generate_lyrics">生成歌词</string>
+    <string name="generate_lyrics_eta">预计剩余 %1$s</string>
+    <string name="generate_lyrics_failed">歌词生成失败</string>
+    <string name="generate_lyrics_no_speech">这段音频里没有检测到人声</string>
+    <string name="generate_lyrics_not_saved">歌词已生成，但没有保存</string>
+    <string name="generate_lyrics_preparing">正在加载语音模型…</string>
+    <string name="generate_lyrics_replace_warning">已有的歌词将被替换。</string>
+    <string name="generate_lyrics_saved">歌词已保存，共 %1$d 行</string>
+    <string name="speech_model_title">语音模型</string>
+    <string name="speech_model_summary_missing">未下载。点此下载（%1$s）。</string>
+    <string name="speech_model_summary_ready">已下载。点此重新下载。</string>
+    <string name="speech_model_source_title">下载源</string>
+    <string name="speech_model_downloading">正在下载语音模型…</string>
+    <string name="speech_model_download_failed">语音模型下载失败</string>
+    <string name="speech_model_downloaded">语音模型已下载</string>
+    <string name="speech_model_needed">还没有下载语音模型，请先在设置里下载。</string>
+    <string name="speech_model_go_to_settings">去设置</string>
+    <string name="speech_model_progress">%1$s / %2$s</string>
 </resources>

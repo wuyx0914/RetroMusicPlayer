@@ -528,4 +528,22 @@
     <string name="scan_complete">Scan complete: %1$d media items found.</string>
     <string name="pref_save_last_directory_summary">When switching to folder view, restore last used directory</string>
     <string name="pref_save_last_directory_title">Save Last Directory</string>
+    <string name="action_generate_lyrics">Songtekst genereren</string>
+    <string name="generate_lyrics_eta">Nog ongeveer %1$s</string>
+    <string name="generate_lyrics_failed">Songtekst kon niet worden gegenereerd</string>
+    <string name="generate_lyrics_no_speech">Geen spraak gevonden in deze audio</string>
+    <string name="generate_lyrics_not_saved">De songtekst is gegenereerd maar niet opgeslagen</string>
+    <string name="generate_lyrics_preparing">Spraakmodel laden…</string>
+    <string name="generate_lyrics_replace_warning">De bestaande songtekst wordt vervangen.</string>
+    <string name="generate_lyrics_saved">Songtekst opgeslagen: %1$d regels</string>
+    <string name="speech_model_title">Spraakmodel</string>
+    <string name="speech_model_summary_missing">Niet gedownload. Tik om te downloaden (%1$s).</string>
+    <string name="speech_model_summary_ready">Gedownload. Tik om opnieuw te downloaden.</string>
+    <string name="speech_model_source_title">Downloadbron</string>
+    <string name="speech_model_downloading">Spraakmodel downloaden…</string>
+    <string name="speech_model_download_failed">Spraakmodel kon niet worden gedownload</string>
+    <string name="speech_model_downloaded">Spraakmodel gedownload</string>
+    <string name="speech_model_needed">Het spraakmodel is nog niet gedownload. Download het in de instellingen.</string>
+    <string name="speech_model_go_to_settings">Naar instellingen</string>
+    <string name="speech_model_progress">%1$s / %2$s</string>
 </resources>

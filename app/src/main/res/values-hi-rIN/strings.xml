@@ -528,4 +528,22 @@
     <string name="scan_complete">Scan complete: %1$d media items found.</string>
     <string name="pref_save_last_directory_summary">When switching to folder view, restore last used directory</string>
     <string name="pref_save_last_directory_title">Save Last Directory</string>
+    <string name="action_generate_lyrics">गीत के बोल बनाएँ</string>
+    <string name="generate_lyrics_eta">लगभग %1$s शेष</string>
+    <string name="generate_lyrics_failed">गीत के बोल नहीं बनाए जा सके</string>
+    <string name="generate_lyrics_no_speech">इस ऑडियो में कोई बोली नहीं मिली</string>
+    <string name="generate_lyrics_not_saved">गीत के बोल बन गए, पर सहेजे नहीं गए</string>
+    <string name="generate_lyrics_preparing">बोली मॉडल लोड हो रहा है…</string>
+    <string name="generate_lyrics_replace_warning">मौजूदा बोल बदल दिए जाएँगे।</string>
+    <string name="generate_lyrics_saved">बोल सहेजे गए: %1$d पंक्तियाँ</string>
+    <string name="speech_model_title">वाक् मॉडल</string>
+    <string name="speech_model_summary_missing">डाउनलोड नहीं हुआ। डाउनलोड करने के लिए टैप करें (%1$s)।</string>
+    <string name="speech_model_summary_ready">डाउनलोड हो गया। फिर से डाउनलोड करने के लिए टैप करें।</string>
+    <string name="speech_model_source_title">डाउनलोड स्रोत</string>
+    <string name="speech_model_downloading">वाक् मॉडल डाउनलोड हो रहा है…</string>
+    <string name="speech_model_download_failed">वाक् मॉडल डाउनलोड नहीं हो सका</string>
+    <string name="speech_model_downloaded">वाक् मॉडल डाउनलोड हो गया</string>
+    <string name="speech_model_needed">वाक् मॉडल अभी डाउनलोड नहीं हुआ है। इसे सेटिंग में डाउनलोड करें।</string>
+    <string name="speech_model_go_to_settings">सेटिंग पर जाएँ</string>
+    <string name="speech_model_progress">%1$s / %2$s</string>
 </resources>

@@ -528,4 +528,22 @@
     <string name="scan_complete">Scan complete: %1$d media items found.</string>
     <string name="pref_save_last_directory_summary">When switching to folder view, restore last used directory</string>
     <string name="pref_save_last_directory_title">Save Last Directory</string>
+    <string name="action_generate_lyrics">Δημιουργία στίχων</string>
+    <string name="generate_lyrics_eta">Απομένουν περίπου %1$s</string>
+    <string name="generate_lyrics_failed">Δεν ήταν δυνατή η δημιουργία στίχων</string>
+    <string name="generate_lyrics_no_speech">Δεν βρέθηκε ομιλία σε αυτόν τον ήχο</string>
+    <string name="generate_lyrics_not_saved">Οι στίχοι δημιουργήθηκαν αλλά δεν αποθηκεύτηκαν</string>
+    <string name="generate_lyrics_preparing">Φόρτωση μοντέλου ομιλίας…</string>
+    <string name="generate_lyrics_replace_warning">Οι υπάρχοντες στίχοι θα αντικατασταθούν.</string>
+    <string name="generate_lyrics_saved">Οι στίχοι αποθηκεύτηκαν: %1$d γραμμές</string>
+    <string name="speech_model_title">Μοντέλο ομιλίας</string>
+    <string name="speech_model_summary_missing">Δεν έχει ληφθεί. Πατήστε για λήψη (%1$s).</string>
+    <string name="speech_model_summary_ready">Λήφθηκε. Πατήστε για να ληφθεί ξανά.</string>
+    <string name="speech_model_source_title">Πηγή λήψης</string>
+    <string name="speech_model_downloading">Λήψη μοντέλου ομιλίας…</string>
+    <string name="speech_model_download_failed">Δεν ήταν δυνατή η λήψη του μοντέλου ομιλίας</string>
+    <string name="speech_model_downloaded">Το μοντέλο ομιλίας λήφθηκε</string>
+    <string name="speech_model_needed">Το μοντέλο ομιλίας δεν έχει ληφθεί ακόμη. Λάβετε το από τις ρυθμίσεις.</string>
+    <string name="speech_model_go_to_settings">Μετάβαση στις ρυθμίσεις</string>
+    <string name="speech_model_progress">%1$s / %2$s</string>
 </resources>

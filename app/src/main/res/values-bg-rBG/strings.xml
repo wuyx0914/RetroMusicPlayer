@@ -529,4 +529,22 @@
     <string name="scan_complete">Scan complete: %1$d media items found.</string>
     <string name="pref_save_last_directory_summary">When switching to folder view, restore last used directory</string>
     <string name="pref_save_last_directory_title">Save Last Directory</string>
+    <string name="action_generate_lyrics">Генериране на текста</string>
+    <string name="generate_lyrics_eta">Остават около %1$s</string>
+    <string name="generate_lyrics_failed">Текстът не можа да бъде генериран</string>
+    <string name="generate_lyrics_no_speech">В този звук не беше открита реч</string>
+    <string name="generate_lyrics_not_saved">Текстът беше генериран, но не беше запазен</string>
+    <string name="generate_lyrics_preparing">Зареждане на речевия модел…</string>
+    <string name="generate_lyrics_replace_warning">Съществуващият текст ще бъде заменен.</string>
+    <string name="generate_lyrics_saved">Текстът е запазен: %1$d реда</string>
+    <string name="speech_model_title">Речеви модел</string>
+    <string name="speech_model_summary_missing">Не е изтеглен. Докоснете, за да изтеглите (%1$s).</string>
+    <string name="speech_model_summary_ready">Изтеглен. Докоснете, за да изтеглите отново.</string>
+    <string name="speech_model_source_title">Източник за изтегляне</string>
+    <string name="speech_model_downloading">Изтегляне на речевия модел…</string>
+    <string name="speech_model_download_failed">Речевият модел не можа да бъде изтеглен</string>
+    <string name="speech_model_downloaded">Речевият модел е изтеглен</string>
+    <string name="speech_model_needed">Речевият модел все още не е изтеглен. Изтеглете го в настройките.</string>
+    <string name="speech_model_go_to_settings">Към настройките</string>
+    <string name="speech_model_progress">%1$s / %2$s</string>
 </resources>

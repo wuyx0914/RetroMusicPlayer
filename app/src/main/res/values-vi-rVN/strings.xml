@@ -527,4 +527,22 @@ tiếp tục xảy ra hãy \"Xóa dữ liệu ứng dụng\"</string>
     <string name="scan_complete">Scan complete: %1$d media items found.</string>
     <string name="pref_save_last_directory_summary">When switching to folder view, restore last used directory</string>
     <string name="pref_save_last_directory_title">Save Last Directory</string>
+    <string name="action_generate_lyrics">Tạo lời bài hát</string>
+    <string name="generate_lyrics_eta">Còn khoảng %1$s</string>
+    <string name="generate_lyrics_failed">Không thể tạo lời bài hát</string>
+    <string name="generate_lyrics_no_speech">Không tìm thấy giọng nói trong âm thanh này</string>
+    <string name="generate_lyrics_not_saved">Đã tạo lời bài hát nhưng chưa lưu</string>
+    <string name="generate_lyrics_preparing">Đang tải mô hình giọng nói…</string>
+    <string name="generate_lyrics_replace_warning">Lời bài hát hiện có sẽ bị thay thế.</string>
+    <string name="generate_lyrics_saved">Đã lưu lời bài hát: %1$d dòng</string>
+    <string name="speech_model_title">Mô hình giọng nói</string>
+    <string name="speech_model_summary_missing">Chưa tải xuống. Nhấn để tải xuống (%1$s).</string>
+    <string name="speech_model_summary_ready">Đã tải xuống. Nhấn để tải xuống lại.</string>
+    <string name="speech_model_source_title">Nguồn tải xuống</string>
+    <string name="speech_model_downloading">Đang tải xuống mô hình giọng nói…</string>
+    <string name="speech_model_download_failed">Không thể tải xuống mô hình giọng nói</string>
+    <string name="speech_model_downloaded">Đã tải xuống mô hình giọng nói</string>
+    <string name="speech_model_needed">Mô hình giọng nói chưa được tải xuống. Hãy tải xuống trong phần cài đặt.</string>
+    <string name="speech_model_go_to_settings">Đi đến cài đặt</string>
+    <string name="speech_model_progress">%1$s / %2$s</string>
 </resources>

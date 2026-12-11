@@ -529,4 +529,22 @@
     <string name="scan_complete">Scan complete: %1$d media items found.</string>
     <string name="pref_save_last_directory_summary">When switching to folder view, restore last used directory</string>
     <string name="pref_save_last_directory_title">Save Last Directory</string>
+    <string name="action_generate_lyrics">ಸಾಹಿತ್ಯವನ್ನು ರಚಿಸಿ</string>
+    <string name="generate_lyrics_eta">ಸುಮಾರು %1$s ಉಳಿದಿದೆ</string>
+    <string name="generate_lyrics_failed">ಸಾಹಿತ್ಯವನ್ನು ರಚಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ</string>
+    <string name="generate_lyrics_no_speech">ಈ ಆಡಿಯೊದಲ್ಲಿ ಯಾವುದೇ ಮಾತು ಕಂಡುಬಂದಿಲ್ಲ</string>
+    <string name="generate_lyrics_not_saved">ಸಾಹಿತ್ಯವನ್ನು ರಚಿಸಲಾಗಿದೆ ಆದರೆ ಉಳಿಸಲಾಗಿಲ್ಲ</string>
+    <string name="generate_lyrics_preparing">ಮಾತಿನ ಮಾದರಿಯನ್ನು ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ…</string>
+    <string name="generate_lyrics_replace_warning">ಅಸ್ತಿತ್ವದಲ್ಲಿರುವ ಸಾಹಿತ್ಯವನ್ನು ಬದಲಾಯಿಸಲಾಗುತ್ತದೆ.</string>
+    <string name="generate_lyrics_saved">ಸಾಹಿತ್ಯವನ್ನು ಉಳಿಸಲಾಗಿದೆ: %1$d ಸಾಲುಗಳು</string>
+    <string name="speech_model_title">ಧ್ವನಿ ಮಾದರಿ</string>
+    <string name="speech_model_summary_missing">ಡೌನ್‌ಲೋಡ್ ಆಗಿಲ್ಲ. ಡೌನ್‌ಲೋಡ್ ಮಾಡಲು ಟ್ಯಾಪ್ ಮಾಡಿ (%1$s).</string>
+    <string name="speech_model_summary_ready">ಡೌನ್‌ಲೋಡ್ ಆಗಿದೆ. ಮತ್ತೆ ಡೌನ್‌ಲೋಡ್ ಮಾಡಲು ಟ್ಯಾಪ್ ಮಾಡಿ.</string>
+    <string name="speech_model_source_title">ಡೌನ್‌ಲೋಡ್ ಮೂಲ</string>
+    <string name="speech_model_downloading">ಧ್ವನಿ ಮಾದರಿಯನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ…</string>
+    <string name="speech_model_download_failed">ಧ್ವನಿ ಮಾದರಿಯನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ</string>
+    <string name="speech_model_downloaded">ಧ್ವನಿ ಮಾದರಿಯನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಲಾಗಿದೆ</string>
+    <string name="speech_model_needed">ಧ್ವನಿ ಮಾದರಿಯನ್ನು ಇನ್ನೂ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿಲ್ಲ. ಅದನ್ನು ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ.</string>
+    <string name="speech_model_go_to_settings">ಸೆಟ್ಟಿಂಗ್‌ಗಳಿಗೆ ಹೋಗಿ</string>
+    <string name="speech_model_progress">%1$s / %2$s</string>
 </resources>

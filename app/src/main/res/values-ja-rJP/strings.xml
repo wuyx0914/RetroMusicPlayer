@@ -527,4 +527,22 @@
     <string name="scan_complete">スキャン完了: %1$d 件のメディアアイテムが見つかりました。</string>
     <string name="pref_save_last_directory_summary">フォルダビューに切り替えると、最後に使用したディレクトリが復元されます</string>
     <string name="pref_save_last_directory_title">最終ディレクトリを保存</string>
+    <string name="action_generate_lyrics">歌詞を生成</string>
+    <string name="generate_lyrics_eta">残り約 %1$s</string>
+    <string name="generate_lyrics_failed">歌詞を生成できませんでした</string>
+    <string name="generate_lyrics_no_speech">この音声には話し声が見つかりませんでした</string>
+    <string name="generate_lyrics_not_saved">歌詞は生成されましたが、保存されませんでした</string>
+    <string name="generate_lyrics_preparing">音声モデルを読み込み中…</string>
+    <string name="generate_lyrics_replace_warning">既存の歌詞は置き換えられます。</string>
+    <string name="generate_lyrics_saved">歌詞を保存しました: %1$d 行</string>
+    <string name="speech_model_title">音声モデル</string>
+    <string name="speech_model_summary_missing">未ダウンロード。タップしてダウンロード（%1$s）。</string>
+    <string name="speech_model_summary_ready">ダウンロード済み。タップすると再ダウンロードします。</string>
+    <string name="speech_model_source_title">ダウンロード元</string>
+    <string name="speech_model_downloading">音声モデルをダウンロード中…</string>
+    <string name="speech_model_download_failed">音声モデルをダウンロードできませんでした</string>
+    <string name="speech_model_downloaded">音声モデルをダウンロードしました</string>
+    <string name="speech_model_needed">音声モデルがまだダウンロードされていません。設定でダウンロードしてください。</string>
+    <string name="speech_model_go_to_settings">設定へ移動</string>
+    <string name="speech_model_progress">%1$s / %2$s</string>
 </resources>

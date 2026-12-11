@@ -528,4 +528,22 @@
     <string name="scan_complete">Scan complete: %1$d media items found.</string>
     <string name="pref_save_last_directory_summary">When switching to folder view, restore last used directory</string>
     <string name="pref_save_last_directory_title">Save Last Directory</string>
+    <string name="action_generate_lyrics">Gumawa ng lyrics</string>
+    <string name="generate_lyrics_eta">Mga %1$s na ang natitira</string>
+    <string name="generate_lyrics_failed">Hindi nagawa ang lyrics</string>
+    <string name="generate_lyrics_no_speech">Walang nahanap na pananalita sa audio na ito</string>
+    <string name="generate_lyrics_not_saved">Nagawa ang lyrics ngunit hindi na-save</string>
+    <string name="generate_lyrics_preparing">Ini-load ang speech model…</string>
+    <string name="generate_lyrics_replace_warning">Papalitan ang kasalukuyang lyrics.</string>
+    <string name="generate_lyrics_saved">Na-save ang lyrics: %1$d linya</string>
+    <string name="speech_model_title">Model ng pananalita</string>
+    <string name="speech_model_summary_missing">Hindi pa na-download. I-tap para i-download (%1$s).</string>
+    <string name="speech_model_summary_ready">Na-download na. I-tap para i-download muli.</string>
+    <string name="speech_model_source_title">Pinagmulan ng download</string>
+    <string name="speech_model_downloading">Dinadownload ang model ng pananalita…</string>
+    <string name="speech_model_download_failed">Hindi ma-download ang model ng pananalita</string>
+    <string name="speech_model_downloaded">Na-download na ang model ng pananalita</string>
+    <string name="speech_model_needed">Hindi pa na-download ang model ng pananalita. I-download ito sa mga setting.</string>
+    <string name="speech_model_go_to_settings">Pumunta sa mga setting</string>
+    <string name="speech_model_progress">%1$s / %2$s</string>
 </resources>

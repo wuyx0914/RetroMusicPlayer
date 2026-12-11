@@ -528,4 +528,22 @@
     <string name="scan_complete">Scan complete: %1$d media items found.</string>
     <string name="pref_save_last_directory_summary">When switching to folder view, restore last used directory</string>
     <string name="pref_save_last_directory_title">Save Last Directory</string>
+    <string name="action_generate_lyrics">பாடல் வரிகளை உருவாக்கு</string>
+    <string name="generate_lyrics_eta">சுமார் %1$s மீதம்</string>
+    <string name="generate_lyrics_failed">பாடல் வரிகளை உருவாக்க முடியவில்லை</string>
+    <string name="generate_lyrics_no_speech">இந்த ஆடியோவில் பேச்சு எதுவும் காணப்படவில்லை</string>
+    <string name="generate_lyrics_not_saved">பாடல் வரிகள் உருவாக்கப்பட்டன, ஆனால் சேமிக்கப்படவில்லை</string>
+    <string name="generate_lyrics_preparing">பேச்சு மாடல் ஏற்றப்படுகிறது…</string>
+    <string name="generate_lyrics_replace_warning">ஏற்கனவே உள்ள பாடல் வரிகள் மாற்றப்படும்.</string>
+    <string name="generate_lyrics_saved">பாடல் வரிகள் சேமிக்கப்பட்டன: %1$d வரிகள்</string>
+    <string name="speech_model_title">பேச்சு மாடல்</string>
+    <string name="speech_model_summary_missing">பதிவிறக்கப்படவில்லை. பதிவிறக்க தட்டவும் (%1$s).</string>
+    <string name="speech_model_summary_ready">பதிவிறக்கப்பட்டது. மீண்டும் பதிவிறக்க தட்டவும்.</string>
+    <string name="speech_model_source_title">பதிவிறக்க மூலம்</string>
+    <string name="speech_model_downloading">பேச்சு மாடல் பதிவிறக்கப்படுகிறது…</string>
+    <string name="speech_model_download_failed">பேச்சு மாடலைப் பதிவிறக்க முடியவில்லை</string>
+    <string name="speech_model_downloaded">பேச்சு மாடல் பதிவிறக்கப்பட்டது</string>
+    <string name="speech_model_needed">பேச்சு மாடல் இன்னும் பதிவிறக்கப்படவில்லை. அமைப்புகளில் பதிவிறக்கவும்.</string>
+    <string name="speech_model_go_to_settings">அமைப்புகளுக்குச் செல்லவும்</string>
+    <string name="speech_model_progress">%1$s / %2$s</string>
 </resources>

@@ -82,7 +82,12 @@
 
     <fragment
         android:id="@+id/settings_fragment"
-        android:name="code.name.monkey.retromusic.fragments.settings.SettingsFragment" />
+        android:name="code.name.monkey.retromusic.fragments.settings.SettingsFragment">
+        <argument
+            android:name="open_other_settings"
+            android:defaultValue="false"
+            app:argType="boolean" />
+    </fragment>
 
     <fragment
         android:id="@+id/action_album"

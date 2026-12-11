@@ -528,4 +528,22 @@
     <string name="scan_complete">Scan complete: %1$d media items found.</string>
     <string name="pref_save_last_directory_summary">When switching to folder view, restore last used directory</string>
     <string name="pref_save_last_directory_title">Save Last Directory</string>
+    <string name="action_generate_lyrics">دروستکردنی تێکستی گۆرانە</string>
+    <string name="generate_lyrics_eta">نزیکەی %1$s ماوە</string>
+    <string name="generate_lyrics_failed">تێکستەکە نەدرا دروست بکرێت</string>
+    <string name="generate_lyrics_no_speech">هیچ قسەیەک لەم دەنگە نەدۆزرایەوە</string>
+    <string name="generate_lyrics_not_saved">تێکستەکە دروست کرا بەڵام نەپارێزرا</string>
+    <string name="generate_lyrics_preparing">مۆدێلی قسە بار دەکرێت…</string>
+    <string name="generate_lyrics_replace_warning">تێکستی ئێستا دەگۆڕدرێت.</string>
+    <string name="generate_lyrics_saved">تێکست پارێزرا: %1$d دێڕ</string>
+    <string name="speech_model_title">مۆدێلی قسە</string>
+    <string name="speech_model_summary_missing">داگیرێنراوە نییە. بۆ داگرتن دەست لێدەرەوە (%1$s).</string>
+    <string name="speech_model_summary_ready">داگیرێنراوە. بۆ داگرتنەوە دەست لێدەرەوە.</string>
+    <string name="speech_model_source_title">سەرچاوەی داگرتن</string>
+    <string name="speech_model_downloading">مۆدێلی قسە دەگیرێت…</string>
+    <string name="speech_model_download_failed">مۆدێلی قسە نەگیرا</string>
+    <string name="speech_model_downloaded">مۆدێلی قسە داگیرێنرا</string>
+    <string name="speech_model_needed">مۆدێلی قسە هێشتا نەگیراوە. لە ڕێکخستنەکان دایبگرە.</string>
+    <string name="speech_model_go_to_settings">بۆ ڕێکخستنەکان</string>
+    <string name="speech_model_progress">%1$s / %2$s</string>
 </resources>

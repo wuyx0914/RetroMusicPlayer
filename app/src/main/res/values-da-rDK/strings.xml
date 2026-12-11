@@ -528,4 +528,22 @@
     <string name="scan_complete">Scan complete: %1$d media items found.</string>
     <string name="pref_save_last_directory_summary">When switching to folder view, restore last used directory</string>
     <string name="pref_save_last_directory_title">Save Last Directory</string>
+    <string name="action_generate_lyrics">Generer sangtekst</string>
+    <string name="generate_lyrics_eta">Ca. %1$s tilbage</string>
+    <string name="generate_lyrics_failed">Sangteksten kunne ikke genereres</string>
+    <string name="generate_lyrics_no_speech">Der blev ikke fundet tale i denne lyd</string>
+    <string name="generate_lyrics_not_saved">Sangteksten blev genereret, men ikke gemt</string>
+    <string name="generate_lyrics_preparing">Indlæser talemodellen…</string>
+    <string name="generate_lyrics_replace_warning">Den eksisterende sangtekst bliver erstattet.</string>
+    <string name="generate_lyrics_saved">Sangtekst gemt: %1$d linjer</string>
+    <string name="speech_model_title">Talemodel</string>
+    <string name="speech_model_summary_missing">Ikke downloadet. Tryk for at downloade (%1$s).</string>
+    <string name="speech_model_summary_ready">Downloadet. Tryk for at downloade igen.</string>
+    <string name="speech_model_source_title">Downloadkilde</string>
+    <string name="speech_model_downloading">Downloader talemodellen…</string>
+    <string name="speech_model_download_failed">Talemodellen kunne ikke downloades</string>
+    <string name="speech_model_downloaded">Talemodellen er downloadet</string>
+    <string name="speech_model_needed">Talemodellen er ikke downloadet endnu. Download den i indstillingerne.</string>
+    <string name="speech_model_go_to_settings">Gå til indstillinger</string>
+    <string name="speech_model_progress">%1$s / %2$s</string>
 </resources>

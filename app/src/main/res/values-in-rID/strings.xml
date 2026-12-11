@@ -526,4 +526,22 @@
     <string name="scan_complete">Scan complete: %1$d media items found.</string>
     <string name="pref_save_last_directory_summary">When switching to folder view, restore last used directory</string>
     <string name="pref_save_last_directory_title">Save Last Directory</string>
+    <string name="action_generate_lyrics">Buat lirik</string>
+    <string name="generate_lyrics_eta">Sekitar %1$s lagi</string>
+    <string name="generate_lyrics_failed">Lirik tidak dapat dibuat</string>
+    <string name="generate_lyrics_no_speech">Tidak ditemukan ucapan di audio ini</string>
+    <string name="generate_lyrics_not_saved">Lirik dibuat, tetapi tidak disimpan</string>
+    <string name="generate_lyrics_preparing">Memuat model ucapan…</string>
+    <string name="generate_lyrics_replace_warning">Lirik yang ada akan diganti.</string>
+    <string name="generate_lyrics_saved">Lirik disimpan: %1$d baris</string>
+    <string name="speech_model_title">Model suara</string>
+    <string name="speech_model_summary_missing">Belum diunduh. Ketuk untuk mengunduh (%1$s).</string>
+    <string name="speech_model_summary_ready">Sudah diunduh. Ketuk untuk mengunduh lagi.</string>
+    <string name="speech_model_source_title">Sumber unduhan</string>
+    <string name="speech_model_downloading">Mengunduh model suara…</string>
+    <string name="speech_model_download_failed">Model suara tidak dapat diunduh</string>
+    <string name="speech_model_downloaded">Model suara berhasil diunduh</string>
+    <string name="speech_model_needed">Model suara belum diunduh. Unduh di setelan.</string>
+    <string name="speech_model_go_to_settings">Buka setelan</string>
+    <string name="speech_model_progress">%1$s / %2$s</string>
 </resources>

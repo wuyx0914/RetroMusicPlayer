@@ -32,9 +32,30 @@ class SettingsFragment : Fragment(R.layout.fragment_settings), ColorCallback {
     private var _binding: FragmentSettingsBinding? = null
     private val binding get() = _binding!!
 
+    /** Set once by "Generate lyrics", which sends the user here for the speech model. */
+    private var openOtherSettings = false
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        openOtherSettings = SettingsFragmentArgs.fromBundle(requireArguments()).openOtherSettings
+    }
+
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         _binding = FragmentSettingsBinding.bind(view)
         setupToolbar()
+    }
+
+    override fun onResume() {
+        super.onResume()
+        // The settings pages live in a nested navigation host, which is only ready once this
+        // screen has resumed.
+        if (openOtherSettings) {
+            openOtherSettings = false
+            val controller = findNavController(R.id.contentFrame)
+            if (controller.currentDestination?.id != R.id.otherSettingsFragment) {
+                controller.navigate(R.id.otherSettingsFragment)
+            }
+        }
     }
 
     private fun setupToolbar() {

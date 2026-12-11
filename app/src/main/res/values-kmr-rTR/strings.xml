@@ -530,4 +530,22 @@ têne guhertin</string>
     <string name="scan_complete">Scan complete: %1$d media items found.</string>
     <string name="pref_save_last_directory_summary">When switching to folder view, restore last used directory</string>
     <string name="pref_save_last_directory_title">Save Last Directory</string>
+    <string name="action_generate_lyrics">Generate lyrics</string>
+    <string name="generate_lyrics_eta">About %1$s left</string>
+    <string name="generate_lyrics_failed">Couldn\'t generate the lyrics</string>
+    <string name="generate_lyrics_no_speech">No speech was found in this audio</string>
+    <string name="generate_lyrics_not_saved">The lyrics were generated but not saved</string>
+    <string name="generate_lyrics_preparing">Loading the speech model…</string>
+    <string name="generate_lyrics_replace_warning">The existing lyrics will be replaced.</string>
+    <string name="generate_lyrics_saved">Lyrics saved: %1$d lines</string>
+    <string name="speech_model_title">Speech model</string>
+    <string name="speech_model_summary_missing">Not downloaded. Tap to download (%1$s).</string>
+    <string name="speech_model_summary_ready">Downloaded. Tap to download it again.</string>
+    <string name="speech_model_source_title">Download source</string>
+    <string name="speech_model_downloading">Downloading speech model…</string>
+    <string name="speech_model_download_failed">Couldn\'t download the speech model</string>
+    <string name="speech_model_downloaded">Speech model downloaded</string>
+    <string name="speech_model_needed">The speech model is not downloaded yet. Download it in the settings.</string>
+    <string name="speech_model_go_to_settings">Go to settings</string>
+    <string name="speech_model_progress">%1$s / %2$s</string>
 </resources>

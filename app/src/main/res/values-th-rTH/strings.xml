@@ -526,4 +526,22 @@
     <string name="scan_complete">Scan complete: %1$d media items found.</string>
     <string name="pref_save_last_directory_summary">When switching to folder view, restore last used directory</string>
     <string name="pref_save_last_directory_title">Save Last Directory</string>
+    <string name="action_generate_lyrics">สร้างเนื้อเพลง</string>
+    <string name="generate_lyrics_eta">เหลือประมาณ %1$s</string>
+    <string name="generate_lyrics_failed">ไม่สามารถสร้างเนื้อเพลงได้</string>
+    <string name="generate_lyrics_no_speech">ไม่พบเสียงพูดในไฟล์เสียงนี้</string>
+    <string name="generate_lyrics_not_saved">สร้างเนื้อเพลงแล้ว แต่ไม่ได้บันทึก</string>
+    <string name="generate_lyrics_preparing">กำลังโหลดโมเดลเสียงพูด…</string>
+    <string name="generate_lyrics_replace_warning">เนื้อเพลงที่มีอยู่จะถูกแทนที่</string>
+    <string name="generate_lyrics_saved">บันทึกเนื้อเพลงแล้ว: %1$d บรรทัด</string>
+    <string name="speech_model_title">โมเดลเสียงพูด</string>
+    <string name="speech_model_summary_missing">ยังไม่ได้ดาวน์โหลด แตะเพื่อดาวน์โหลด (%1$s)</string>
+    <string name="speech_model_summary_ready">ดาวน์โหลดแล้ว แตะเพื่อดาวน์โหลดอีกครั้ง</string>
+    <string name="speech_model_source_title">แหล่งดาวน์โหลด</string>
+    <string name="speech_model_downloading">กำลังดาวน์โหลดโมเดลเสียงพูด…</string>
+    <string name="speech_model_download_failed">ไม่สามารถดาวน์โหลดโมเดลเสียงพูดได้</string>
+    <string name="speech_model_downloaded">ดาวน์โหลดโมเดลเสียงพูดแล้ว</string>
+    <string name="speech_model_needed">ยังไม่ได้ดาวน์โหลดโมเดลเสียงพูด โปรดดาวน์โหลดในการตั้งค่า</string>
+    <string name="speech_model_go_to_settings">ไปที่การตั้งค่า</string>
+    <string name="speech_model_progress">%1$s / %2$s</string>
 </resources>

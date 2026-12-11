@@ -532,4 +532,22 @@
     <string name="scan_complete">Skanowanie zakończone: Znaleziono %1$d elementów multimedialnych.</string>
     <string name="pref_save_last_directory_summary">Podczas przełączania na widok folderu przywróć ostatnio używany katalog</string>
     <string name="pref_save_last_directory_title">Zapisz ostatni katalog</string>
+    <string name="action_generate_lyrics">Wygeneruj tekst</string>
+    <string name="generate_lyrics_eta">Pozostało około %1$s</string>
+    <string name="generate_lyrics_failed">Nie udało się wygenerować tekstu</string>
+    <string name="generate_lyrics_no_speech">W tym dźwięku nie znaleziono mowy</string>
+    <string name="generate_lyrics_not_saved">Tekst został wygenerowany, ale nie zapisany</string>
+    <string name="generate_lyrics_preparing">Ładowanie modelu mowy…</string>
+    <string name="generate_lyrics_replace_warning">Istniejący tekst zostanie zastąpiony.</string>
+    <string name="generate_lyrics_saved">Zapisano tekst: %1$d wierszy</string>
+    <string name="speech_model_title">Model mowy</string>
+    <string name="speech_model_summary_missing">Nie pobrano. Dotknij, aby pobrać (%1$s).</string>
+    <string name="speech_model_summary_ready">Pobrano. Dotknij, aby pobrać ponownie.</string>
+    <string name="speech_model_source_title">Źródło pobierania</string>
+    <string name="speech_model_downloading">Pobieranie modelu mowy…</string>
+    <string name="speech_model_download_failed">Nie udało się pobrać modelu mowy</string>
+    <string name="speech_model_downloaded">Model mowy pobrany</string>
+    <string name="speech_model_needed">Model mowy nie jest jeszcze pobrany. Pobierz go w ustawieniach.</string>
+    <string name="speech_model_go_to_settings">Przejdź do ustawień</string>
+    <string name="speech_model_progress">%1$s / %2$s</string>
 </resources>

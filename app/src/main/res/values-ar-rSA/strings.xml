@@ -539,4 +539,22 @@
     <string name="scan_complete">اكتمل المسح: %1$d تم العثور على وسائط صوتية.</string>
     <string name="pref_save_last_directory_summary">When switching to folder view, restore last used directory</string>
     <string name="pref_save_last_directory_title">Save Last Directory</string>
+    <string name="action_generate_lyrics">إنشاء كلمات الأغنية</string>
+    <string name="generate_lyrics_eta">يتبقى نحو %1$s</string>
+    <string name="generate_lyrics_failed">تعذّر إنشاء كلمات الأغنية</string>
+    <string name="generate_lyrics_no_speech">لم يتم العثور على كلام في هذا الصوت</string>
+    <string name="generate_lyrics_not_saved">تم إنشاء الكلمات لكن لم يتم حفظها</string>
+    <string name="generate_lyrics_preparing">جارٍ تحميل نموذج التعرف على الكلام…</string>
+    <string name="generate_lyrics_replace_warning">ستتم استبدال كلمات الأغنية الحالية.</string>
+    <string name="generate_lyrics_saved">تم حفظ الكلمات، عدد الأسطر: %1$d</string>
+    <string name="speech_model_title">نموذج الكلام</string>
+    <string name="speech_model_summary_missing">لم يتم التنزيل. انقر للتنزيل (%1$s).</string>
+    <string name="speech_model_summary_ready">تم التنزيل. انقر للتنزيل مجددًا.</string>
+    <string name="speech_model_source_title">مصدر التنزيل</string>
+    <string name="speech_model_downloading">جارٍ تنزيل نموذج الكلام…</string>
+    <string name="speech_model_download_failed">تعذّر تنزيل نموذج الكلام</string>
+    <string name="speech_model_downloaded">تم تنزيل نموذج الكلام</string>
+    <string name="speech_model_needed">لم يتم تنزيل نموذج الكلام بعد. نزّله من الإعدادات.</string>
+    <string name="speech_model_go_to_settings">الانتقال إلى الإعدادات</string>
+    <string name="speech_model_progress">%1$s / %2$s</string>
 </resources>

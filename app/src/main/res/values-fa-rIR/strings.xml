@@ -528,4 +528,22 @@
     <string name="scan_complete">Scan complete: %1$d media items found.</string>
     <string name="pref_save_last_directory_summary">هنگام تغییر به نمای پوشه، آخرین فهرست استفاده شده را بازیابی کنید</string>
     <string name="pref_save_last_directory_title">ذخیره آخرین فهرست</string>
+    <string name="action_generate_lyrics">ایجاد متن ترانه</string>
+    <string name="generate_lyrics_eta">حدود %1$s باقی مانده</string>
+    <string name="generate_lyrics_failed">متن ترانه ایجاد نشد</string>
+    <string name="generate_lyrics_no_speech">در این صوت هیچ گفتاری پیدا نشد</string>
+    <string name="generate_lyrics_not_saved">متن ترانه ایجاد شد اما ذخیره نشد</string>
+    <string name="generate_lyrics_preparing">در حال بارگذاری مدل گفتار…</string>
+    <string name="generate_lyrics_replace_warning">متن ترانهٔ موجود جایگزین خواهد شد.</string>
+    <string name="generate_lyrics_saved">متن ترانه ذخیره شد: %1$d خط</string>
+    <string name="speech_model_title">مدل گفتار</string>
+    <string name="speech_model_summary_missing">دانلود نشده. برای دانلود ضربه بزنید (%1$s).</string>
+    <string name="speech_model_summary_ready">دانلود شده. برای دانلود دوباره ضربه بزنید.</string>
+    <string name="speech_model_source_title">منبع دانلود</string>
+    <string name="speech_model_downloading">در حال دانلود مدل گفتار…</string>
+    <string name="speech_model_download_failed">مدل گفتار دانلود نشد</string>
+    <string name="speech_model_downloaded">مدل گفتار دانلود شد</string>
+    <string name="speech_model_needed">مدل گفتار هنوز دانلود نشده است. آن را از تنظیمات دانلود کنید.</string>
+    <string name="speech_model_go_to_settings">رفتن به تنظیمات</string>
+    <string name="speech_model_progress">%1$s / %2$s</string>
 </resources>

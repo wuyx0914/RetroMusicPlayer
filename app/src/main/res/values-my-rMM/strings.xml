@@ -526,4 +526,22 @@
     <string name="scan_complete">Scan complete: %1$d media items found.</string>
     <string name="pref_save_last_directory_summary">When switching to folder view, restore last used directory</string>
     <string name="pref_save_last_directory_title">Save Last Directory</string>
+    <string name="action_generate_lyrics">သီချင်းစာသား ပြုလုပ်မည်</string>
+    <string name="generate_lyrics_eta">%1$s ခန့် ကျန်သည်</string>
+    <string name="generate_lyrics_failed">သီချင်းစာသား ပြုလုပ်၍ မရချေ</string>
+    <string name="generate_lyrics_no_speech">ဤအသံတွင် စကားသံ မတွေ့ပါ</string>
+    <string name="generate_lyrics_not_saved">သီချင်းစာသား ပြုလုပ်ပြီးသော်လည်း မသိမ်းဆည်းထားပါ</string>
+    <string name="generate_lyrics_preparing">စကားသံမော်ဒယ်ကို တင်နေသည်…</string>
+    <string name="generate_lyrics_replace_warning">ရှိပြီးသား စာသားကို အစားထိုးမည်။</string>
+    <string name="generate_lyrics_saved">စာသား သိမ်းဆည်းပြီး - %1$d ကြောင်း</string>
+    <string name="speech_model_title">စကားသံမော်ဒယ်</string>
+    <string name="speech_model_summary_missing">မဆွဲချထားပါ။ ဆွဲချရန် တို့ပါ (%1$s)။</string>
+    <string name="speech_model_summary_ready">ဆွဲချထားပြီးပါပြီ။ ထပ်ဆွဲချရန် တို့ပါ။</string>
+    <string name="speech_model_source_title">ဆွဲချမည့်ဇစ်ရ်</string>
+    <string name="speech_model_downloading">စကားသံမော်ဒယ်ကို ဆွဲချနေသည်…</string>
+    <string name="speech_model_download_failed">စကားသံမော်ဒယ်ကို ဆွဲချ၍ မရချေ</string>
+    <string name="speech_model_downloaded">စကားသံမော်ဒယ်ကို ဆွဲချပြီးပါပြီ</string>
+    <string name="speech_model_needed">စကားသံမော်ဒယ်ကို မဆွဲချရသေးပါ။ ဆက်တင်များတွင် ဆွဲချပါ။</string>
+    <string name="speech_model_go_to_settings">ဆက်တင်များသို့ သွားမည်</string>
+    <string name="speech_model_progress">%1$s / %2$s</string>
 </resources>

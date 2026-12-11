@@ -406,4 +406,22 @@
     <string name="year">ఇయర్</string>
     <string name="you_have_to_select_at_least_one_category">మీరు కనీసం ఒక వర్గాన్ని ఎంచుకోవాలి.</string>
     <string name="you_will_be_forwarded_to_the_issue_tracker_website">మీరు ఇష్యూ ట్రాకర్ వెబ్‌సైట్‌కు ఫార్వార్డ్ చేయబడతారు.</string>
+    <string name="action_generate_lyrics">సాహిత్యాన్ని సృష్టించు</string>
+    <string name="generate_lyrics_eta">దాదాపు %1$s మిగిలి ఉంది</string>
+    <string name="generate_lyrics_failed">సాహిత్యాన్ని సృష్టించలేకపోయాము</string>
+    <string name="generate_lyrics_no_speech">ఈ ఆడియోలో మాట ఏమీ కనుగొనబడలేదు</string>
+    <string name="generate_lyrics_not_saved">సాహిత్యం సృష్టించబడింది, కానీ సేవ్ చేయలేదు</string>
+    <string name="generate_lyrics_preparing">మాట మోడల్ లోడ్ అవుతోంది…</string>
+    <string name="generate_lyrics_replace_warning">ఉన్న సాహిత్యం భర్తీ చేయబడుతుంది.</string>
+    <string name="generate_lyrics_saved">సాహిత్యం సేవ్ చేయబడింది: %1$d పంక్తులు</string>
+    <string name="speech_model_title">వాక్కు మోడల్</string>
+    <string name="speech_model_summary_missing">డౌన్‌లోడ్ కాలేదు. డౌన్‌లోడ్ చేయడానికి నొక్కండి (%1$s).</string>
+    <string name="speech_model_summary_ready">డౌన్‌లోడ్ అయింది. మళ్ళీ డౌన్‌లోడ్ చేయడానికి నొక్కండి.</string>
+    <string name="speech_model_source_title">డౌన్‌లోడ్ మూలం</string>
+    <string name="speech_model_downloading">వాక్కు మోడల్ డౌన్‌లోడ్ అవుతోంది…</string>
+    <string name="speech_model_download_failed">వాక్కు మోడల్‌ను డౌన్‌లోడ్ చేయలేకపోయాము</string>
+    <string name="speech_model_downloaded">వాక్కు మోడల్ డౌన్‌లోడ్ అయింది</string>
+    <string name="speech_model_needed">వాక్కు మోడల్ ఇంకా డౌన్‌లోడ్ కాలేదు. సెట్టింగ్‌లలో దాన్ని డౌన్‌లోడ్ చేయండి.</string>
+    <string name="speech_model_go_to_settings">సెట్టింగ్‌లకు వెళ్ళు</string>
+    <string name="speech_model_progress">%1$s / %2$s</string>
 </resources>

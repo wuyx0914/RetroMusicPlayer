@@ -528,4 +528,22 @@
     <string name="scan_complete">ସ୍କାନ୍ ସମ୍ପୂର୍ଣ୍ଣ: %1$d ମିଡିଆ ଆଇଟମ୍ ମିଳିଲା।</string>
     <string name="pref_save_last_directory_summary">ଫୋଲ୍ଡର୍ ଭ୍ୟୁକୁ ଯିବାବେଳେ, ଶେଷ ବ୍ୟବହୃତ ଡିରେକ୍ଟୋରୀ ରିଷ୍ଟୋର୍ କରନ୍ତୁ</string>
     <string name="pref_save_last_directory_title">ଶେଷ ଡିରେକ୍ଟୋରୀ ସଞ୍ଚୟ କରନ୍ତୁ</string>
+    <string name="action_generate_lyrics">ଗୀତର ପାଠ୍ଯ ସୃଷ୍ଟି କରନ୍ତୁ</string>
+    <string name="generate_lyrics_eta">ପ୍ରାୟ %1$s ବାକି ଅଛି</string>
+    <string name="generate_lyrics_failed">ଗୀତର ପାଠ୍ଯ ସୃଷ୍ଟି ହୋଇପାରିଲା ନାହିଁ</string>
+    <string name="generate_lyrics_no_speech">ଏହି ଅଡିଓରେ କୌଣସି କଥା ମିଳିଲା ନାହିଁ</string>
+    <string name="generate_lyrics_not_saved">ଗୀତର ପାଠ୍ଯ ସୃଷ୍ଟି ହେଲା, କିନ୍ତୁ ସାଇତହେଲା ନାହିଁ</string>
+    <string name="generate_lyrics_preparing">କଥା ମଡେଲ ଲୋଡ୍ ହେଉଛି…</string>
+    <string name="generate_lyrics_replace_warning">ସ୍ଥିତବାନ ପାଠ୍ଯ ବଦଳାଇଦିଆଯିବ।</string>
+    <string name="generate_lyrics_saved">ପାଠ୍ଯ ସାଇତହେଲା: %1$d ଧାଡ଼ି</string>
+    <string name="speech_model_title">କଥା ମଡେଲ</string>
+    <string name="speech_model_summary_missing">ଡାଉନଲୋଡ୍ ହୋଇନାହିଁ। ଡାଉନଲୋଡ୍ କରିବାକୁ ଟ୍ୟାପ୍ କରନ୍ତୁ (%1$s)।</string>
+    <string name="speech_model_summary_ready">ଡାଉନଲୋଡ୍ ହୋଇଛି। ପୁଣିଥରେ ଡାଉନଲୋଡ୍ କରିବାକୁ ଟ୍ୟାପ୍ କରନ୍ତୁ।</string>
+    <string name="speech_model_source_title">ଡାଉନଲୋଡ୍ ସ୍ରୋତ</string>
+    <string name="speech_model_downloading">କଥା ମଡେଲ ଡାଉନଲୋଡ୍ ହେଉଛି…</string>
+    <string name="speech_model_download_failed">କଥା ମଡେଲ ଡାଉନଲୋଡ୍ ହୋଇପାରିଲା ନାହିଁ</string>
+    <string name="speech_model_downloaded">କଥା ମଡେଲ ଡାଉନଲୋଡ୍ ହୋଇଛି</string>
+    <string name="speech_model_needed">କଥା ମଡେଲ ଏପର୍ଯ୍ୟନ୍ତ ଡାଉନଲୋଡ୍ ହୋଇନାହିଁ। ଏହାକୁ ସେଟିଂସରେ ଡାଉନଲୋଡ୍ କରନ୍ତୁ।</string>
+    <string name="speech_model_go_to_settings">ସେଟିଂସକୁ ଯାଆନ୍ତୁ</string>
+    <string name="speech_model_progress">%1$s / %2$s</string>
 </resources>

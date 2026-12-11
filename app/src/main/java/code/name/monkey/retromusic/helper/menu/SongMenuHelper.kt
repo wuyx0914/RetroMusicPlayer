@@ -20,6 +20,8 @@ import android.view.View
 import androidx.appcompat.widget.PopupMenu
 import androidx.core.os.bundleOf
 import androidx.fragment.app.FragmentActivity
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.lifecycleScope
 import androidx.navigation.findNavController
 import code.name.monkey.retromusic.EXTRA_ALBUM_ID
 import code.name.monkey.retromusic.EXTRA_ARTIST_ID
@@ -28,6 +30,7 @@ import code.name.monkey.retromusic.activities.tageditor.AbsTagEditorActivity
 import code.name.monkey.retromusic.activities.tageditor.SongTagEditorActivity
 import code.name.monkey.retromusic.dialogs.AddToPlaylistDialog
 import code.name.monkey.retromusic.dialogs.DeleteSongsDialog
+import code.name.monkey.retromusic.dialogs.GenerateLyricsDialog
 import code.name.monkey.retromusic.dialogs.SongDetailDialog
 import code.name.monkey.retromusic.extensions.isForceScanned
 import code.name.monkey.retromusic.fragments.LibraryViewModel
@@ -37,6 +40,7 @@ import code.name.monkey.retromusic.interfaces.IPaletteColorHolder
 import code.name.monkey.retromusic.model.Song
 import code.name.monkey.retromusic.providers.BlacklistStore
 import code.name.monkey.retromusic.repository.RealRepository
+import code.name.monkey.retromusic.util.LyricUtil
 import code.name.monkey.retromusic.util.MusicUtil
 import code.name.monkey.retromusic.util.RingtoneManager
 import kotlinx.coroutines.CoroutineScope
@@ -103,6 +107,20 @@ object SongMenuHelper : KoinComponent {
                         (activity as IPaletteColorHolder).paletteColor
                     )
                 activity.startActivity(tagEditorIntent)
+                return true
+            }
+            R.id.action_generate_lyrics -> {
+                // Reading the lyrics of a force-scanned song copies the whole file first.
+                activity.lifecycleScope.launch(Dispatchers.IO) {
+                    val replacesLyrics = LyricUtil.getSyncedLyricsFile(song) != null ||
+                        !LyricUtil.getEmbeddedLyrics(song.data).isNullOrEmpty()
+                    withContext(Dispatchers.Main) {
+                        if (activity.lifecycle.currentState.isAtLeast(Lifecycle.State.STARTED)) {
+                            GenerateLyricsDialog.create(song, replacesLyrics)
+                                .show(activity.supportFragmentManager, "GENERATE_LYRICS")
+                        }
+                    }
+                }
                 return true
             }
             R.id.action_details -> {

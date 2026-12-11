@@ -530,4 +530,22 @@
     <string name="scan_complete">Scan complete: %1$d media items found.</string>
     <string name="pref_save_last_directory_summary">When switching to folder view, restore last used directory</string>
     <string name="pref_save_last_directory_title">Save Last Directory</string>
+    <string name="action_generate_lyrics">Generiši tekst</string>
+    <string name="generate_lyrics_eta">Preostalo je oko %1$s</string>
+    <string name="generate_lyrics_failed">Tekst nije moguće generisati</string>
+    <string name="generate_lyrics_no_speech">U ovom zvuku nije pronađen govor</string>
+    <string name="generate_lyrics_not_saved">Tekst je generisan, ali nije sačuvan</string>
+    <string name="generate_lyrics_preparing">Učitavanje modela govora…</string>
+    <string name="generate_lyrics_replace_warning">Postojeći tekst će biti zamenjen.</string>
+    <string name="generate_lyrics_saved">Tekst sačuvan: %1$d redova</string>
+    <string name="speech_model_title">Govorni model</string>
+    <string name="speech_model_summary_missing">Nije preuzet. Dodirnite za preuzimanje (%1$s).</string>
+    <string name="speech_model_summary_ready">Preuzet. Dodirnite za ponovno preuzimanje.</string>
+    <string name="speech_model_source_title">Izvor preuzimanja</string>
+    <string name="speech_model_downloading">Preuzimanje govornog modela…</string>
+    <string name="speech_model_download_failed">Govorni model nije moguće preuzeti</string>
+    <string name="speech_model_downloaded">Govorni model je preuzet</string>
+    <string name="speech_model_needed">Govorni model još nije preuzet. Preuzmite ga u podešavanjima.</string>
+    <string name="speech_model_go_to_settings">Idi na podešavanja</string>
+    <string name="speech_model_progress">%1$s / %2$s</string>
 </resources>

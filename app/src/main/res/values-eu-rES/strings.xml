@@ -414,4 +414,22 @@
     <string name="year">Urtea</string>
     <string name="you_have_to_select_at_least_one_category">You have to select at least one category.</string>
     <string name="you_will_be_forwarded_to_the_issue_tracker_website">Arazo bilatzaile webgunera birbidalia izango zara</string>
+    <string name="action_generate_lyrics">Sortu letrak</string>
+    <string name="generate_lyrics_eta">%1$s inguru geratzen da</string>
+    <string name="generate_lyrics_failed">Ezin izan dira letrak sortu</string>
+    <string name="generate_lyrics_no_speech">Ez da hitzaldia aurkitu audio honetan</string>
+    <string name="generate_lyrics_not_saved">Letrak sortu dira, baina ez dira gorde</string>
+    <string name="generate_lyrics_preparing">Hitzaldi-modeloa kargatzen…</string>
+    <string name="generate_lyrics_replace_warning">Dauden letrak ordeztuko dira.</string>
+    <string name="generate_lyrics_saved">Letrak gorde dira: %1$d lerro</string>
+    <string name="speech_model_title">Ahots-modeloa</string>
+    <string name="speech_model_summary_missing">Ez da deskargatu. Sakatu deskargatzeko (%1$s).</string>
+    <string name="speech_model_summary_ready">Deskargatuta. Sakatu berriro deskargatzeko.</string>
+    <string name="speech_model_source_title">Deskargaren jatorria</string>
+    <string name="speech_model_downloading">Ahots-modeloa deskargatzen…</string>
+    <string name="speech_model_download_failed">Ezin izan da ahots-modeloa deskargatu</string>
+    <string name="speech_model_downloaded">Ahots-modeloa deskargatu da</string>
+    <string name="speech_model_needed">Ahots-modeloa oraindik ez da deskargatu. Deskargatu ezarpenetan.</string>
+    <string name="speech_model_go_to_settings">Joan ezarpenetara</string>
+    <string name="speech_model_progress">%1$s / %2$s</string>
 </resources>

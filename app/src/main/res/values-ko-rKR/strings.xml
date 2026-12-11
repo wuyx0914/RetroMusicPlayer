@@ -526,4 +526,22 @@
     <string name="scan_complete">Scan complete: %1$d media items found.</string>
     <string name="pref_save_last_directory_summary">When switching to folder view, restore last used directory</string>
     <string name="pref_save_last_directory_title">Save Last Directory</string>
+    <string name="action_generate_lyrics">가사 생성</string>
+    <string name="generate_lyrics_eta">약 %1$s 남음</string>
+    <string name="generate_lyrics_failed">가사를 생성하지 못했습니다</string>
+    <string name="generate_lyrics_no_speech">이 오디오에서 음성을 찾지 못했습니다</string>
+    <string name="generate_lyrics_not_saved">가사가 생성되었지만 저장되지 않았습니다</string>
+    <string name="generate_lyrics_preparing">음성 모델을 불러오는 중…</string>
+    <string name="generate_lyrics_replace_warning">기존 가사가 대체됩니다.</string>
+    <string name="generate_lyrics_saved">가사 저장됨: %1$d줄</string>
+    <string name="speech_model_title">음성 모델</string>
+    <string name="speech_model_summary_missing">다운로드되지 않음. 탭하여 다운로드(%1$s).</string>
+    <string name="speech_model_summary_ready">다운로드됨. 탭하면 다시 다운로드합니다.</string>
+    <string name="speech_model_source_title">다운로드 소스</string>
+    <string name="speech_model_downloading">음성 모델 다운로드 중…</string>
+    <string name="speech_model_download_failed">음성 모델을 다운로드하지 못했습니다</string>
+    <string name="speech_model_downloaded">음성 모델이 다운로드되었습니다</string>
+    <string name="speech_model_needed">음성 모델이 아직 다운로드되지 않았습니다. 설정에서 다운로드하세요.</string>
+    <string name="speech_model_go_to_settings">설정으로 이동</string>
+    <string name="speech_model_progress">%1$s / %2$s</string>
 </resources>

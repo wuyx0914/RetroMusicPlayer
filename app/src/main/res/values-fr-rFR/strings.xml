@@ -528,4 +528,22 @@
     <string name="scan_complete">Analyse terminée : %1$d éléments multimédias trouvés.</string>
     <string name="pref_save_last_directory_summary">Lors du passage à la vue des dossiers, restaurer le dernier répertoire utilisé</string>
     <string name="pref_save_last_directory_title">Enregistrer le dernier répertoire</string>
+    <string name="action_generate_lyrics">Générer les paroles</string>
+    <string name="generate_lyrics_eta">Encore environ %1$s</string>
+    <string name="generate_lyrics_failed">Impossible de générer les paroles</string>
+    <string name="generate_lyrics_no_speech">Aucune voix n\'a été trouvée dans cet audio</string>
+    <string name="generate_lyrics_not_saved">Les paroles ont été générées mais pas enregistrées</string>
+    <string name="generate_lyrics_preparing">Chargement du modèle de voix…</string>
+    <string name="generate_lyrics_replace_warning">Les paroles existantes seront remplacées.</string>
+    <string name="generate_lyrics_saved">Paroles enregistrées : %1$d lignes</string>
+    <string name="speech_model_title">Modèle vocal</string>
+    <string name="speech_model_summary_missing">Non téléchargé. Appuyez pour télécharger (%1$s).</string>
+    <string name="speech_model_summary_ready">Téléchargé. Appuyez pour le télécharger à nouveau.</string>
+    <string name="speech_model_source_title">Source de téléchargement</string>
+    <string name="speech_model_downloading">Téléchargement du modèle vocal…</string>
+    <string name="speech_model_download_failed">Impossible de télécharger le modèle vocal</string>
+    <string name="speech_model_downloaded">Modèle vocal téléchargé</string>
+    <string name="speech_model_needed">Le modèle vocal n\'est pas encore téléchargé. Téléchargez-le dans les paramètres.</string>
+    <string name="speech_model_go_to_settings">Ouvrir les paramètres</string>
+    <string name="speech_model_progress">%1$s / %2$s</string>
 </resources>

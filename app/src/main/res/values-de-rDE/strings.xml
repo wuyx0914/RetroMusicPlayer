@@ -528,4 +528,22 @@
     <string name="scan_complete">Scan abgeschlossen: %1$d Medienelemente gefunden.</string>
     <string name="pref_save_last_directory_summary">Stelle das zuletzt verwendete Verzeichnis nach dem wechsel der Ordneransicht wieder her</string>
     <string name="pref_save_last_directory_title">Letztes Verzeichnis speichern.</string>
+    <string name="action_generate_lyrics">Liedtext generieren</string>
+    <string name="generate_lyrics_eta">Noch etwa %1$s</string>
+    <string name="generate_lyrics_failed">Liedtext konnte nicht generiert werden</string>
+    <string name="generate_lyrics_no_speech">In diesem Audio wurde keine Sprache gefunden</string>
+    <string name="generate_lyrics_not_saved">Der Liedtext wurde generiert, aber nicht gespeichert</string>
+    <string name="generate_lyrics_preparing">Sprachmodell wird geladen…</string>
+    <string name="generate_lyrics_replace_warning">Der vorhandene Liedtext wird ersetzt.</string>
+    <string name="generate_lyrics_saved">Liedtext gespeichert: %1$d Zeilen</string>
+    <string name="speech_model_title">Sprachmodell</string>
+    <string name="speech_model_summary_missing">Nicht heruntergeladen. Zum Herunterladen tippen (%1$s).</string>
+    <string name="speech_model_summary_ready">Heruntergeladen. Zum erneuten Herunterladen tippen.</string>
+    <string name="speech_model_source_title">Downloadquelle</string>
+    <string name="speech_model_downloading">Sprachmodell wird heruntergeladen…</string>
+    <string name="speech_model_download_failed">Sprachmodell konnte nicht heruntergeladen werden</string>
+    <string name="speech_model_downloaded">Sprachmodell heruntergeladen</string>
+    <string name="speech_model_needed">Das Sprachmodell ist noch nicht heruntergeladen. Laden Sie es in den Einstellungen herunter.</string>
+    <string name="speech_model_go_to_settings">Zu den Einstellungen</string>
+    <string name="speech_model_progress">%1$s / %2$s</string>
 </resources>

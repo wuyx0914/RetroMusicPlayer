@@ -11,6 +11,8 @@ import code.name.monkey.retromusic.fragments.artists.ArtistDetailsViewModel
 import code.name.monkey.retromusic.fragments.genres.GenreDetailsViewModel
 import code.name.monkey.retromusic.fragments.playlists.PlaylistDetailsViewModel
 import code.name.monkey.retromusic.fragments.tageditor.BatchTagEditorViewModel
+import code.name.monkey.retromusic.lyrics.SpeechLyricsGenerator
+import code.name.monkey.retromusic.lyrics.SpeechModel
 import code.name.monkey.retromusic.model.Genre
 import code.name.monkey.retromusic.network.provideDefaultCache
 import code.name.monkey.retromusic.network.provideLastFmRest
@@ -81,6 +83,12 @@ private val mainModule = module {
     }
     single {
         RetroWebServer(get())
+    }
+    single {
+        SpeechModel(androidContext())
+    }
+    single {
+        SpeechLyricsGenerator(androidContext(), get())
     }
 }
 private val dataModule = module {

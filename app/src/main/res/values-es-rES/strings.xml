@@ -528,4 +528,22 @@
     <string name="scan_complete">Analisis completado: %1$d elementos encontrados.</string>
     <string name="pref_save_last_directory_summary">Al cambiar a la vista de carpetas, restaurar el último directorio usado</string>
     <string name="pref_save_last_directory_title">Guardar último directorio</string>
+    <string name="action_generate_lyrics">Generar letra</string>
+    <string name="generate_lyrics_eta">Quedan unos %1$s</string>
+    <string name="generate_lyrics_failed">No se pudo generar la letra</string>
+    <string name="generate_lyrics_no_speech">No se encontró voz en este audio</string>
+    <string name="generate_lyrics_not_saved">La letra se generó pero no se guardó</string>
+    <string name="generate_lyrics_preparing">Cargando el modelo de voz…</string>
+    <string name="generate_lyrics_replace_warning">La letra existente se reemplazará.</string>
+    <string name="generate_lyrics_saved">Letra guardada: %1$d líneas</string>
+    <string name="speech_model_title">Modelo de voz</string>
+    <string name="speech_model_summary_missing">Sin descargar. Toca para descargar (%1$s).</string>
+    <string name="speech_model_summary_ready">Descargado. Toca para descargarlo de nuevo.</string>
+    <string name="speech_model_source_title">Origen de descarga</string>
+    <string name="speech_model_downloading">Descargando el modelo de voz…</string>
+    <string name="speech_model_download_failed">No se pudo descargar el modelo de voz</string>
+    <string name="speech_model_downloaded">Modelo de voz descargado</string>
+    <string name="speech_model_needed">El modelo de voz aún no está descargado. Descárgalo en los ajustes.</string>
+    <string name="speech_model_go_to_settings">Ir a los ajustes</string>
+    <string name="speech_model_progress">%1$s / %2$s</string>
 </resources>

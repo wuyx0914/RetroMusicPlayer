@@ -528,4 +528,22 @@
     <string name="scan_complete">Scan complete: %1$d media items found.</string>
     <string name="pref_save_last_directory_summary">When switching to folder view, restore last used directory</string>
     <string name="pref_save_last_directory_title">Save Last Directory</string>
+    <string name="action_generate_lyrics">വരികൾ സൃഷ്ടിക്കുക</string>
+    <string name="generate_lyrics_eta">ഏകദേശം %1$s ശേഷിക്കുന്നു</string>
+    <string name="generate_lyrics_failed">വരികൾ സൃഷ്ടിക്കാനായില്ല</string>
+    <string name="generate_lyrics_no_speech">ഈ ഓഡിയോയിൽ സംസാരം കണ്ടെത്തിയില്ല</string>
+    <string name="generate_lyrics_not_saved">വരികൾ സൃഷ്ടിച്ചു, പക്ഷേ സേവ് ചെയ്തില്ല</string>
+    <string name="generate_lyrics_preparing">സംസാര മോഡൽ ലോഡ് ചെയ്യുന്നു…</string>
+    <string name="generate_lyrics_replace_warning">നിലവിലുള്ള വരികൾ മാറ്റിസ്ഥാപിക്കും.</string>
+    <string name="generate_lyrics_saved">വരികൾ സേവ് ചെയ്തു: %1$d വരികൾ</string>
+    <string name="speech_model_title">സംസാര മോഡൽ</string>
+    <string name="speech_model_summary_missing">ഡൗൺലോഡ് ചെയ്തിട്ടില്ല. ഡൗൺലോഡ് ചെയ്യാൻ ടാപ്പ് ചെയ്യുക (%1$s).</string>
+    <string name="speech_model_summary_ready">ഡൗൺലോഡ് ചെയ്തു. വീണ്ടും ഡൗൺലോഡ് ചെയ്യാൻ ടാപ്പ് ചെയ്യുക.</string>
+    <string name="speech_model_source_title">ഡൗൺലോഡ് ഉറവിടം</string>
+    <string name="speech_model_downloading">സംസാര മോഡൽ ഡൗൺലോഡ് ചെയ്യുന്നു…</string>
+    <string name="speech_model_download_failed">സംസാര മോഡൽ ഡൗൺലോഡ് ചെയ്യാനായില്ല</string>
+    <string name="speech_model_downloaded">സംസാര മോഡൽ ഡൗൺലോഡ് ചെയ്തു</string>
+    <string name="speech_model_needed">സംസാര മോഡൽ ഇതുവരെ ഡൗൺലോഡ് ചെയ്തിട്ടില്ല. സെറ്റിംഗ്സിൽ ഡൗൺലോഡ് ചെയ്യുക.</string>
+    <string name="speech_model_go_to_settings">സെറ്റിംഗ്സിലേക്ക് പോകുക</string>
+    <string name="speech_model_progress">%1$s / %2$s</string>
 </resources>

@@ -528,4 +528,22 @@
     <string name="scan_complete">Scan complete: %1$d media items found.</string>
     <string name="pref_save_last_directory_summary">When switching to folder view, restore last used directory</string>
     <string name="pref_save_last_directory_title">Save Last Directory</string>
+    <string name="action_generate_lyrics">Gerar letra</string>
+    <string name="generate_lyrics_eta">Faltam cerca de %1$s</string>
+    <string name="generate_lyrics_failed">Não foi possível gerar a letra</string>
+    <string name="generate_lyrics_no_speech">Não foi encontrada fala neste áudio</string>
+    <string name="generate_lyrics_not_saved">A letra foi gerada, mas não foi guardada</string>
+    <string name="generate_lyrics_preparing">A carregar o modelo de fala…</string>
+    <string name="generate_lyrics_replace_warning">A letra existente será substituída.</string>
+    <string name="generate_lyrics_saved">Letra guardada: %1$d linhas</string>
+    <string name="speech_model_title">Modelo de voz</string>
+    <string name="speech_model_summary_missing">Não transferido. Toque para transferir (%1$s).</string>
+    <string name="speech_model_summary_ready">Transferido. Toque para transferir novamente.</string>
+    <string name="speech_model_source_title">Origem da transferência</string>
+    <string name="speech_model_downloading">A transferir o modelo de voz…</string>
+    <string name="speech_model_download_failed">Não foi possível transferir o modelo de voz</string>
+    <string name="speech_model_downloaded">Modelo de voz transferido</string>
+    <string name="speech_model_needed">O modelo de voz ainda não foi transferido. Transfira-o nas definições.</string>
+    <string name="speech_model_go_to_settings">Ir para as definições</string>
+    <string name="speech_model_progress">%1$s / %2$s</string>
 </resources>

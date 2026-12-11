@@ -25,6 +25,23 @@
 
     <code.name.monkey.appthemehelper.common.prefs.supportv7.ATEPreferenceCategory
         android:layout="@layout/preference_category_title"
+        android:title="@string/lyrics">
+
+        <code.name.monkey.appthemehelper.common.prefs.supportv7.ATEPreference
+            android:key="speech_model"
+            android:layout="@layout/list_item_view"
+            android:title="@string/speech_model_title"
+            app:icon="@drawable/ic_mic" />
+
+        <code.name.monkey.appthemehelper.common.prefs.supportv7.ATEPreference
+            android:key="speech_model_source"
+            android:layout="@layout/list_item_view"
+            android:title="@string/speech_model_source_title"
+            app:icon="@drawable/ic_website" />
+
+    </code.name.monkey.appthemehelper.common.prefs.supportv7.ATEPreferenceCategory>
+    <code.name.monkey.appthemehelper.common.prefs.supportv7.ATEPreferenceCategory
+        android:layout="@layout/preference_category_title"
         android:title="@string/pref_header_playlists">
 
         <code.name.monkey.appthemehelper.common.prefs.supportv7.ATEListPreference

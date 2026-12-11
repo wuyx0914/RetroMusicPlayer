@@ -532,4 +532,22 @@
     <string name="scan_complete">Sken dokončen: %1$d položek nalezeno.</string>
     <string name="pref_save_last_directory_summary">Při přepnutí do zobrazení složek, obnovit poslední použitý adresář</string>
     <string name="pref_save_last_directory_title">Uložit poslední složku</string>
+    <string name="action_generate_lyrics">Vygenerovat text</string>
+    <string name="generate_lyrics_eta">Zbývá přibližně %1$s</string>
+    <string name="generate_lyrics_failed">Text se nepodařilo vygenerovat</string>
+    <string name="generate_lyrics_no_speech">V tomto zvuku nebyla nalezena žádná řeč</string>
+    <string name="generate_lyrics_not_saved">Text byl vygenerován, ale neuložen</string>
+    <string name="generate_lyrics_preparing">Načítání modelu řeči…</string>
+    <string name="generate_lyrics_replace_warning">Stávající text bude nahrazen.</string>
+    <string name="generate_lyrics_saved">Text uložen: %1$d řádků</string>
+    <string name="speech_model_title">Řečový model</string>
+    <string name="speech_model_summary_missing">Nestáhnut. Klepnutím stáhnete (%1$s).</string>
+    <string name="speech_model_summary_ready">Staženo. Klepnutím stáhnete znovu.</string>
+    <string name="speech_model_source_title">Zdroj stahování</string>
+    <string name="speech_model_downloading">Stahování řečového modelu…</string>
+    <string name="speech_model_download_failed">Řečový model se nepodařilo stáhnout</string>
+    <string name="speech_model_downloaded">Řečový model stažen</string>
+    <string name="speech_model_needed">Řečový model ještě není stažen. Stáhněte ho v nastavení.</string>
+    <string name="speech_model_go_to_settings">Přejít do nastavení</string>
+    <string name="speech_model_progress">%1$s / %2$s</string>
 </resources>

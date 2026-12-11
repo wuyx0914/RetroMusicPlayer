@@ -13,10 +13,13 @@
  */
 package code.name.monkey.retromusic.util
 
+import android.content.Intent
 import android.util.Log
+import androidx.localbroadcastmanager.content.LocalBroadcastManager
 import code.name.monkey.retromusic.App
 import code.name.monkey.retromusic.model.Song
 import code.name.monkey.retromusic.model.lyrics.AbsSynchronizedLyrics
+import code.name.monkey.retromusic.service.MusicService.Companion.MEDIA_STORE_CHANGED
 import code.name.monkey.retromusic.repository.ForcedSongs
 import org.jaudiotagger.audio.AudioFileIO
 import org.jaudiotagger.tag.FieldKey
@@ -147,6 +150,11 @@ object LyricUtil {
             Log.i("Error", "Error Occurred")
         }
         return ""
+    }
+
+    /** Tells the player and the library that the lyrics of a song were written. */
+    fun announceLyricsChanged() {
+        LocalBroadcastManager.getInstance(App.getContext()).sendBroadcast(Intent(MEDIA_STORE_CHANGED))
     }
 
     fun getSyncedLyricsFile(song: Song): File? {

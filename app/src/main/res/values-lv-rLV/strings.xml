@@ -530,4 +530,22 @@
     <string name="scan_complete">Scan complete: %1$d media items found.</string>
     <string name="pref_save_last_directory_summary">When switching to folder view, restore last used directory</string>
     <string name="pref_save_last_directory_title">Save Last Directory</string>
+    <string name="action_generate_lyrics">Ģenerēt dziesmas tekstu</string>
+    <string name="generate_lyrics_eta">Atlicis aptuveni %1$s</string>
+    <string name="generate_lyrics_failed">Neizdevās ģenerēt dziesmas tekstu</string>
+    <string name="generate_lyrics_no_speech">Šajā audio nav atrasta runa</string>
+    <string name="generate_lyrics_not_saved">Dziesmas teksts tika ģenerēts, bet netika saglabāts</string>
+    <string name="generate_lyrics_preparing">Ielādē runas modeli…</string>
+    <string name="generate_lyrics_replace_warning">Esošais dziesmas teksts tiks aizstāts.</string>
+    <string name="generate_lyrics_saved">Dziesmas teksts saglabāts: %1$d rindas</string>
+    <string name="speech_model_title">Runas modelis</string>
+    <string name="speech_model_summary_missing">Nav lejupielādēts. Pieskarieties, lai lejupielādētu (%1$s).</string>
+    <string name="speech_model_summary_ready">Lejupielādēts. Pieskarieties, lai lejupielādētu vēlreiz.</string>
+    <string name="speech_model_source_title">Lejupielādes avots</string>
+    <string name="speech_model_downloading">Notiek runas modeļa lejupielāde…</string>
+    <string name="speech_model_download_failed">Neizdevās lejupielādēt runas modeli</string>
+    <string name="speech_model_downloaded">Runas modelis ir lejupielādēts</string>
+    <string name="speech_model_needed">Runas modelis vēl nav lejupielādēts. Lejupielādējiet to iestatījumos.</string>
+    <string name="speech_model_go_to_settings">Atvērt iestatījumus</string>
+    <string name="speech_model_progress">%1$s / %2$s</string>
 </resources>

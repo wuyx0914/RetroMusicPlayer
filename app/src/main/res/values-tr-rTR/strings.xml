@@ -528,4 +528,22 @@
     <string name="scan_complete">Tarama tamamlandı: %1$d medya öğesi bulundu.</string>
     <string name="pref_save_last_directory_summary">Klasör görünümüne geçerken son kullanılan dizini geri getir</string>
     <string name="pref_save_last_directory_title">Son Dizini Kaydet</string>
+    <string name="action_generate_lyrics">Şarkı sözü oluştur</string>
+    <string name="generate_lyrics_eta">Yaklaşık %1$s kaldı</string>
+    <string name="generate_lyrics_failed">Şarkı sözü oluşturulamadı</string>
+    <string name="generate_lyrics_no_speech">Bu ses dosyasında konuşma bulunamadı</string>
+    <string name="generate_lyrics_not_saved">Şarkı sözü oluşturuldu ancak kaydedilmedi</string>
+    <string name="generate_lyrics_preparing">Konuşma modeli yükleniyor…</string>
+    <string name="generate_lyrics_replace_warning">Mevcut şarkı sözleri değiştirilecek.</string>
+    <string name="generate_lyrics_saved">Şarkı sözleri kaydedildi: %1$d satır</string>
+    <string name="speech_model_title">Konuşma modeli</string>
+    <string name="speech_model_summary_missing">İndirilmedi. İndirmek için dokunun (%1$s).</string>
+    <string name="speech_model_summary_ready">İndirildi. Yeniden indirmek için dokunun.</string>
+    <string name="speech_model_source_title">İndirme kaynağı</string>
+    <string name="speech_model_downloading">Konuşma modeli indiriliyor…</string>
+    <string name="speech_model_download_failed">Konuşma modeli indirilemedi</string>
+    <string name="speech_model_downloaded">Konuşma modeli indirildi</string>
+    <string name="speech_model_needed">Konuşma modeli henüz indirilmedi. Ayarlardan indirin.</string>
+    <string name="speech_model_go_to_settings">Ayarlara git</string>
+    <string name="speech_model_progress">%1$s / %2$s</string>
 </resources>
