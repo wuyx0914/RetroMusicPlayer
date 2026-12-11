@@ -188,6 +188,12 @@ class PlayerAlbumCoverFragment : AbsMusicServiceFragment(R.layout.fragment_playe
         updateLyrics()
     }
 
+    override fun onMediaStoreChanged() {
+        // Lyrics written for the song that is already playing only arrive this way.
+        if (_binding == null) return
+        updateLyrics()
+    }
+
     override fun onQueueChanged() {
         updatePlayingQueue()
     }

@@ -35,7 +35,9 @@ import code.name.monkey.retromusic.glide.RetroGlideExtension.songCoverOptions
 import code.name.monkey.retromusic.glide.RetroMusicColoredTarget
 import code.name.monkey.retromusic.misc.CustomFragmentStatePagerAdapter
 import code.name.monkey.retromusic.model.Song
+import code.name.monkey.retromusic.model.lyrics.AbsSynchronizedLyrics
 import code.name.monkey.retromusic.util.MusicUtil
+import code.name.monkey.retromusic.util.LyricUtil
 import code.name.monkey.retromusic.util.PreferenceUtil
 import code.name.monkey.retromusic.util.color.MediaNotificationProcessor
 import com.bumptech.glide.Glide
@@ -128,14 +130,24 @@ class AlbumCoverPagerAdapter(
 
         private fun showLyricsDialog() {
             lifecycleScope.launch(Dispatchers.IO) {
-                val data: String? = MusicUtil.getLyrics(song)
+                val plain = MusicUtil.getLyrics(song)
+                    ?.takeUnless { AbsSynchronizedLyrics.isSynchronized(it) }
+                // Generated lyrics are synced: they belong on the lyrics page, not in a text dialog.
+                val synced = plain == null && (LyricUtil.getSyncedLyricsFile(song) != null ||
+                        LyricUtil.getEmbeddedSyncedLyrics(song.data) != null)
+                val noLyrics = getString(R.string.no_lyrics_found)
                 withContext(Dispatchers.Main) {
+                    val activity = activity ?: return@withContext
+                    if (synced) {
+                        goToLyrics(activity)
+                        return@withContext
+                    }
                     MaterialAlertDialogBuilder(
-                        requireContext(),
+                        activity,
                         com.google.android.material.R.style.ThemeOverlay_MaterialComponents_Dialog_Alert
                     ).apply {
                         setTitle(song.title)
-                        setMessage(if (data.isNullOrEmpty()) "No lyrics found" else data)
+                        setMessage(plain ?: noLyrics)
                         setNegativeButton(R.string.synced_lyrics) { _, _ ->
                             goToLyrics(requireActivity())
                         }

@@ -30,8 +30,6 @@ import code.name.monkey.retromusic.repository.SongRepository
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Dispatchers.IO
 import kotlinx.coroutines.withContext
-import org.jaudiotagger.audio.AudioFileIO
-import org.jaudiotagger.tag.FieldKey
 import org.koin.core.component.KoinComponent
 import org.koin.core.component.get
 import java.io.File
@@ -143,17 +141,14 @@ object MusicUtil : KoinComponent {
         return trackNumberToFix % 1000
     }
 
+    /** Plain lyrics: from the song's LYRICS tag, else from a .lrc or .txt file beside it; null when there are none. */
     fun getLyrics(song: Song): String? {
-        var lyrics: String? = "No lyrics found"
+        // LyricUtil also reaches songs that are only addressable through a document URI.
+        var lyrics: String? = LyricUtil.getEmbeddedLyrics(song.data)
         val file = File(song.data)
-        try {
-            lyrics = AudioFileIO.read(file).tagOrCreateDefault.getFirst(FieldKey.LYRICS)
-        } catch (e: Exception) {
-            e.printStackTrace()
-        }
-        if (lyrics == null || lyrics.trim().isEmpty() || AbsSynchronizedLyrics
-                .isSynchronized(lyrics)
-        ) {
+        if (lyrics.isNullOrBlank() || AbsSynchronizedLyrics.isSynchronized(lyrics)) {
+            // Synced text is not plain lyrics; a file beside the song may still have some.
+            lyrics = null
             val dir = file.absoluteFile.parentFile
             if (dir != null && dir.exists() && dir.isDirectory) {
                 val format = ".*%s.*\\.(lrc|txt)"

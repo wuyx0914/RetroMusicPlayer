@@ -96,6 +96,13 @@ class CoverLyricsFragment : AbsMusicServiceFragment(R.layout.fragment_cover_lyri
         }
     }
 
+    override fun onMediaStoreChanged() {
+        // Lyrics written for the song that is already playing only arrive this way.
+        if (PreferenceUtil.showLyrics) {
+            updateLyrics()
+        }
+    }
+
     private fun updateLyrics() {
         lyrics = null
         lifecycleScope.launch(Dispatchers.IO) {

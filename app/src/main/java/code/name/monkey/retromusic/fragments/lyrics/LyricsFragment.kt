@@ -94,6 +94,7 @@ class LyricsFragment : AbsMainActivityFragment(R.layout.fragment_lyrics),
             registerForActivityResult(ActivityResultContracts.StartIntentSenderForResult()) {
                 if (it.resultCode == Activity.RESULT_OK) {
                     FileUtils.copyFileToUri(requireContext(), cacheFile, song.uri)
+                    LyricUtil.announceLyricsChanged()
                 }
             }
         editSyncedLyricsLauncher =
@@ -104,6 +105,7 @@ class LyricsFragment : AbsMainActivityFragment(R.layout.fragment_lyrics),
                         os.write(syncedLyrics.toByteArray())
                         os.flush()
                     }
+                    LyricUtil.announceLyricsChanged()
                 }
             }
     }
@@ -289,6 +291,7 @@ class LyricsFragment : AbsMainActivityFragment(R.layout.fragment_lyrics),
                     }
                 } else {
                     LyricUtil.writeLrc(song, input.toString())
+                    LyricUtil.announceLyricsChanged()
                 }
             }
             positiveButton(res = R.string.save) {
